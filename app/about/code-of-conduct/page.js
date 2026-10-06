@@ -267,8 +267,9 @@ export default function CodeOfConductPage() {
                 className="bg-white border border-gray-200 overflow-hidden"
               >
                 <button
-                  className="w-full px-4 py-3 flex justify-between items-center focus:outline-none"
+                  className="w-full px-4 py-3 flex justify-between items-center text-left transition-colors hover:bg-gray-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-nyati-orange"
                   onClick={() => toggleAccordion(index)}
+                  aria-expanded={activeAccordion === index}
                 >
                   <div className="flex items-center">
                     <span className="w-8 h-8 bg-gray-100 flex items-center justify-center mr-3 text-nyati-navy">

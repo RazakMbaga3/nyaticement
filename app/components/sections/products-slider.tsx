@@ -11,6 +11,7 @@ const products = [
   {
     id: 1,
     nameKey: 'products.items.425r.name',
+    slug: 'super-42',
     defaultName: 'Nyati Super 42 (CEM II A-L 42.5R)',
     image: '/images/products/super42.jpg',
     descriptionKey: 'products.items.425r.description',
@@ -24,6 +25,7 @@ const products = [
   {
     id: 2,
     nameKey: 'products.items.425n.name',
+    slug: 'duramax-42',
     defaultName: 'Nyati Duramax 42 (CEM II B-M 42.5N)',
     image: '/images/products/duramax42.jpg',
     descriptionKey: 'products.items.425n.description',
@@ -37,6 +39,7 @@ const products = [
   {
     id: 3,
     nameKey: 'products.items.opc.name',
+    slug: 'premium-opc',
     defaultName: 'Nyati Premium OPC (CEM I OPC 42.5N)',
     image: '/images/products/premiumOPC.jpg',
     descriptionKey: 'products.items.opc.description',
@@ -50,6 +53,7 @@ const products = [
   {
     id: 4,
     nameKey: 'products.items.325n.name',
+    slug: 'max-32',
     defaultName: 'Nyati Max 32 (CEM II B-L 32.5N)',
     image: '/images/products/max32.jpg',
     descriptionKey: 'products.items.325n.description',
@@ -174,13 +178,13 @@ export default function ProductsSlider() {
                 </ul>
 
                 <Link
-                  href="/products"
-                  className="mt-auto pt-4 border-t border-gray-100 btn-outline"
+                  href={`/products#${product.slug}`}
+                  className="group/link mt-auto pt-4 border-t border-gray-100 inline-flex items-center gap-2 text-sm font-semibold text-nyati-navy transition-colors hover:text-nyati-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nyati-orange"
                 >
                   <span>{t('common.readMore')}</span>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"
+                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover/link:translate-x-1"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"

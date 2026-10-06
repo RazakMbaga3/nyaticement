@@ -65,7 +65,7 @@ export default function CTABanner() {
             </Link>
             <Link
               href="/about/brochure"
-              className="group btn-outline !border-white/30 !text-white hover:!bg-white hover:!text-nyati-navy"
+              className="group btn-outline-light"
             >
               Download Brochure
               <svg className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">

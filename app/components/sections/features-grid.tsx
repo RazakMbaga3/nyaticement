@@ -107,7 +107,7 @@ export default function FeaturesGrid() {
                 </p>
                 <Link
                   href={feature.link}
-                  className="mt-auto pt-4 border-t border-gray-100 btn-outline"
+                  className="group/link mt-auto pt-4 border-t border-gray-100 inline-flex items-center gap-2 text-sm font-semibold text-nyati-navy transition-colors hover:text-nyati-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nyati-orange"
                 >
                   <span>{t('common.readMore')}</span>
                   <svg

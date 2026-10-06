@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { motion, animate, useMotionValue, useReducedMotion, type PanInfo } from 'framer-motion'
+import { motion, AnimatePresence, animate, useMotionValue, useReducedMotion, type PanInfo } from 'framer-motion'
 import { useTranslations } from '@/app/hooks/useTranslations'
 
 interface NavDropdownItem {
@@ -51,10 +51,10 @@ const getNavLinks = (t: (key: string) => string): NavLink[] => [
     name: t('nav.products'),
     path: '/products',
     dropdown: [
-      { name: t('products.items.425r.name'), path: '/products', icon: ICONS.super42, blurb: '42.5R — fast early strength' },
-      { name: t('products.items.425n.name'), path: '/products', icon: ICONS.duramax42, blurb: '42.5N — balanced & versatile' },
-      { name: t('products.items.opc.name'), path: '/products', icon: ICONS.opc, blurb: 'CEM I — specialized strength' },
-      { name: t('products.items.325n.name'), path: '/products', icon: ICONS.max32, blurb: '32.5N — economic masonry' },
+      { name: t('products.items.425r.name'), path: '/products#super-42', icon: ICONS.super42, blurb: '42.5R — fast early strength' },
+      { name: t('products.items.425n.name'), path: '/products#duramax-42', icon: ICONS.duramax42, blurb: '42.5N — balanced & versatile' },
+      { name: t('products.items.opc.name'), path: '/products#premium-opc', icon: ICONS.opc, blurb: 'CEM I — specialized strength' },
+      { name: t('products.items.325n.name'), path: '/products#max-32', icon: ICONS.max32, blurb: '32.5N — economic masonry' },
     ]
   },
   { name: t('nav.quality'), path: '/quality-control' },
@@ -256,6 +256,10 @@ export default function Navbar() {
     return false
   }
 
+  // Dropdown items may deep-link to an anchor (e.g. /products#max-32);
+  // pathname never carries the hash, so compare against the route only.
+  const isActiveItem = (path: string) => pathname === path.split('#')[0]
+
   return (
     <>
       {/* Fixed Header — a translucent material throughout, not a hard-edged
@@ -335,7 +339,7 @@ export default function Navbar() {
                               key={idx}
                               href={item.path}
                               className={`flex items-start gap-3 p-3 transition-colors duration-150 border border-transparent
-                                ${pathname === item.path ? 'bg-nyati-orange/5 border-nyati-orange/20' : 'hover:bg-gray-50 hover:border-gray-100'}`}
+                                ${isActiveItem(item.path) ? 'bg-nyati-orange/5 border-nyati-orange/20' : 'hover:bg-gray-50 hover:border-gray-100'}`}
                               onClick={() => setActiveDropdown(null)}
                             >
                               {item.icon && (
@@ -346,7 +350,7 @@ export default function Navbar() {
                                 </span>
                               )}
                               <span className="min-w-0">
-                                <span className={`block text-sm font-bold leading-tight ${pathname === item.path ? 'text-nyati-navy' : 'text-nyati-navy'}`}>
+                                <span className="block text-sm font-bold leading-tight text-nyati-navy">
                                   {item.name}
                                 </span>
                                 {item.blurb && (
@@ -377,9 +381,10 @@ export default function Navbar() {
 
             {/* Mobile Menu Button */}
             <button
-              className="lg:hidden p-2 focus:outline-none z-50"
+              className="lg:hidden p-2 z-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nyati-orange focus-visible:ring-offset-2"
               onClick={toggleMenu}
               aria-label="Toggle menu"
+              aria-expanded={isOpen}
             >
               <div className="relative w-6 h-5">
                 <span
@@ -459,9 +464,13 @@ export default function Navbar() {
                 {link.dropdown ? (
                   <>
                     <button
-                      className={`flex w-full items-center justify-between px-4 py-3 transition-colors
-                        ${activeDropdown === index ? 'text-nyati-orange btn-secondary' : 'text-nyati-navy'}`}
+                      className={`flex w-full items-center justify-between px-4 py-3 text-left transition-colors
+                        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-nyati-orange
+                        ${activeDropdown === index
+                          ? 'text-nyati-orange bg-nyati-orange/5'
+                          : 'text-nyati-navy hover:bg-gray-50'}`}
                       onClick={() => toggleMobileDropdown(index)}
+                      aria-expanded={activeDropdown === index}
                     >
                       <span className="font-normal">{link.name}</span>
                       <svg
@@ -474,25 +483,42 @@ export default function Navbar() {
                       </svg>
                     </button>
 
-                    {/* Mobile Dropdown */}
-                    <div className={`transition-max-height duration-300 ease-in-out overflow-hidden
-                      ${activeDropdown === index ? 'max-h-96' : 'max-h-0'}`}>
-                      <ul className="border-l-2 border-nyati-orange/30 ml-4 pl-2">
-                        {link.dropdown.map((item, idx) => (
-                          <li key={idx}>
-                            <Link
-                              href={item.path}
-                              className={`block px-4 py-2.5 text-sm transition-colors
-                                ${pathname === item.path ? 'text-nyati-navy font-semibold' : 'text-nyati-navy'}`}
-                              onClick={toggleMenu}
-                            >
-                              <span className="w-1.5 h-1.5 rounded-full bg-nyati-orange inline-block mr-2"></span>
-                              {item.name}
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
+                    {/* Mobile Dropdown. Animates real height rather than a
+                        max-height guess, so the reveal is smooth regardless
+                        of how many items the submenu has. */}
+                    <AnimatePresence initial={false}>
+                      {activeDropdown === index && (
+                        <motion.div
+                          key="submenu"
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: 'auto', opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={reduceMotion
+                            ? { duration: 0 }
+                            : { height: { duration: 0.28, ease: [0.4, 0, 0.2, 1] }, opacity: { duration: 0.18 } }}
+                          className="overflow-hidden"
+                        >
+                          <ul className="border-l-2 border-nyati-orange/30 ml-4 pl-2">
+                            {link.dropdown.map((item, idx) => (
+                              <li key={idx}>
+                                <Link
+                                  href={item.path}
+                                  className={`flex items-center px-4 py-2.5 text-sm transition-colors
+                                    focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-nyati-orange
+                                    ${isActiveItem(item.path)
+                                      ? 'text-nyati-orange font-semibold'
+                                      : 'text-nyati-navy hover:text-nyati-orange'}`}
+                                  onClick={toggleMenu}
+                                >
+                                  <span className="w-1.5 h-1.5 rounded-full bg-nyati-orange inline-block mr-2 shrink-0"></span>
+                                  {item.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
                   </>
                 ) : (
                   <Link

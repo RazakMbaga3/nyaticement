@@ -40,7 +40,7 @@ export const metadata = {
       {
         rel: 'mask-icon',
         url: '/favicon.png',
-        color: '#F7941D' // Nyati Orange color
+        color: '#F49545' // Nyati Orange
       }
     ],
   },

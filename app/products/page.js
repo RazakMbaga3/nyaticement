@@ -17,6 +17,7 @@ import productsSw from '../translations/products-sw.json'
 const products = [
   {
     id: 1,
+    slug: 'super-42',
     image: '/images/products/super42.jpg',
     fallbackImage: '/images/products/super42.jpg',
     title: 'Nyati Super 42 (CEM II A-L 42.5R)',
@@ -39,6 +40,7 @@ const products = [
   },
   {
     id: 2,
+    slug: 'duramax-42',
     image: '/images/products/duramax42.jpg',
     fallbackImage: '/images/products/duramax42.jpg',
     title: 'Nyati Duramax 42 (CEM II B-M 42.5N)',
@@ -60,6 +62,7 @@ const products = [
   },
   {
     id: 3,
+    slug: 'premium-opc',
     image: '/images/products/premiumOPC.jpg',
     fallbackImage: '/images/products/premiumOPC.jpg',
     title: 'Nyati Premium OPC (CEM I OPC 42.5N)',
@@ -81,6 +84,7 @@ const products = [
   },
   {
     id: 4,
+    slug: 'max-32',
     image: '/images/products/max32.jpg',
     fallbackImage: '/images/products/max32.jpg',
     title: 'Nyati Max 32 (CEM II B-L 32.5N)',
@@ -366,14 +370,12 @@ export default function ProductsPage() {
                   features: product.features || [],
                   applications: product.applications || []
                 };
-                
-                // Debug log to help diagnose issues
-                console.log(`Rendering translated product ${index}:`, combinedProduct);
-                
+
                 return (
                   <motion.div
                     key={combinedProduct.id}
-                    id={`product-${index}`}
+                    id={productData.slug || `product-${index}`}
+                    className="scroll-mt-28"
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
@@ -389,13 +391,11 @@ export default function ProductsPage() {
               :
               // Fallback to using hardcoded product data
               products.map((product, index) => {
-                // Debug log
-                console.log(`Rendering hardcoded product ${index}:`, product);
-
                 return (
                   <motion.div
                     key={product.id}
-                    id={`product-${index}`}
+                    id={product.slug || `product-${index}`}
+                    className="scroll-mt-28"
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}

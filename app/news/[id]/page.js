@@ -130,7 +130,7 @@ export default function NewsArticlePage({ params }) {
   return (
     <div ref={contentRef} className="min-h-screen bg-gray-50">
       {/* Hero section with parallax effect */}
-      <section className="relative h-[70vh] sm:h-[60vh] md:h-[70vh] lg:h-[80vh] overflow-hidden">
+      <section className="relative min-h-[70vh] sm:min-h-[60vh] md:min-h-[70vh] lg:min-h-[80vh] overflow-hidden">
         {/* Language Switcher - Fixed Position */}
         <div className="absolute top-4 right-4 z-50">
           <LanguageSwitcher 
