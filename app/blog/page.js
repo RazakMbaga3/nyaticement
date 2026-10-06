@@ -433,11 +433,11 @@ export default function BlogPage() {
                   </div>
                   
                   {/* Title */}
-                  <h3 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
+                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
                     <Link href={post.slug}>
                       {post.title}
                     </Link>
-                  </h3>
+                  </h2>
                   
                   {/* Excerpt */}
                   <p className="text-gray-600 text-sm mb-4 line-clamp-2">{post.excerpt}</p>
@@ -487,11 +487,11 @@ export default function BlogPage() {
                   </div>
                   
                   {/* Title */}
-                  <h3 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
+                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
                     <Link href={post.slug}>
                       {post.title}
                     </Link>
-                  </h3>
+                  </h2>
                   
                   {/* Excerpt */}
                   <p className="text-gray-600 text-sm mb-4 line-clamp-2">{post.excerpt}</p>

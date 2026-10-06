@@ -270,10 +270,13 @@ export default function Hero() {
 
             {/* Product info card */}
             <div className="mt-[-1px] bg-nyati-orange p-5 border-t-2 border-white/20">
-              <h3 className="text-white text-lg font-bold mb-1">
+              {/* A caption on the product panel, not a section of the page —
+                  keeping it out of the heading outline. Navy on orange for
+                  legibility; white on this fill is below AA. */}
+              <p className="text-nyati-navy text-lg font-bold mb-1">
                 {t('hero.productCard.title')}
-              </h3>
-              <p className="text-white/90 text-sm font-medium">
+              </p>
+              <p className="text-nyati-navy/90 text-sm font-medium">
                 {t('hero.productCard.description')}
               </p>
             </div>

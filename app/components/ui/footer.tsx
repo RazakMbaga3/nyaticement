@@ -273,7 +273,8 @@ export default function Footer() {
           <p className="text-gray-400 text-xs">
             {t('footer.copyright')}
           </p>
-          <div className="flex items-center space-x-4 mt-2 md:mt-0">
+          {/* Right padding keeps the logo clear of the fixed scroll-to-top button. */}
+          <div className="flex items-center space-x-4 mt-2 md:mt-0 md:pr-16">
             <Image
               src="/images/lake-cement-ltd-white.png"
               alt={t('footer.logoAlt')}

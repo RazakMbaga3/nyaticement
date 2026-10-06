@@ -90,7 +90,7 @@ const CompactInfoCard = ({ title, imageSrc, description, linkPath, index }) => {
           className="mt-2 text-nyati-navy text-sm font-semibold inline-block hover:text-nyati-orange"
           whileHover={{ x: 5 }}
         >
-          {t('learnMore')} &rarr;
+          {t('quality.learnMore')} &rarr;
         </motion.a>
       </div>
     </motion.div>
@@ -276,12 +276,12 @@ export default function AboutUsPage() {
               className="mb-8"
             >
               <motion.div className="flex items-center mb-4">
-                <motion.h1 
+                <motion.h2
                   variants={slideUp}
                   className="text-nyati-navy text-2xl md:text-3xl font-bold"
                 >
                   {pt('aboutUsPage.aboutSection.title')}
-                </motion.h1>
+                </motion.h2>
                 <div className="h-px flex-grow bg-gray-200 ml-4"></div>
               </motion.div>
               

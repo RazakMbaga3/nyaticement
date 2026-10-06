@@ -254,9 +254,9 @@ export default function PlantPage() {
                     />
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold mb-2 text-nyati-orange">
+                    <h2 className="text-lg font-bold mb-2 text-nyati-orange">
                       {feature.title}
-                    </h3>
+                    </h2>
                     <p className="text-sm text-gray-700 leading-relaxed">
                       {feature.description}
                     </p>
@@ -285,9 +285,9 @@ export default function PlantPage() {
                     />
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold mb-2 text-nyati-orange">
+                    <h2 className="text-lg font-bold mb-2 text-nyati-orange">
                       {feature.title}
-                    </h3>
+                    </h2>
                     <p className="text-sm text-gray-700 leading-relaxed">
                       {feature.description}
                     </p>
