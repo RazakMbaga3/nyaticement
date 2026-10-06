@@ -185,7 +185,7 @@ export default function CSRNewsPage() {  // Get language context and translation
             transition={{ duration: 0.5 }}
           >
             <div>
-              <h1 className="text-white text-4xl md:text-5xl font-bold mb-3 font-futura">
+              <h1 className="text-white text-4xl md:text-5xl font-bold mb-3 font-display">
                 {pt('csrPage.intro.title')}
               </h1>
               <div className="h-1 w-32 bg-nyati-orange mb-4"></div>
@@ -250,7 +250,7 @@ export default function CSRNewsPage() {  // Get language context and translation
             className="mb-16"
           >
             <div className="flex items-center mb-8">
-              <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-futura">
+              <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-display">
                 {activeCategory === 'all' ? (language === 'sw' ? 'Mipango Yote' : 'All Initiatives') : pt(`csrPage.pillars.${activeCategory === 'health' ? 'healthcare' : activeCategory}.name`)}
               </h2>
               <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
@@ -339,7 +339,7 @@ export default function CSRNewsPage() {  // Get language context and translation
           >
             <div className="flex items-center mb-8">
               <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-futura">
+              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-display">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                 </svg>
@@ -403,7 +403,7 @@ export default function CSRNewsPage() {  // Get language context and translation
           >
             <div className="flex items-center mb-8">
               <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-futura">
+              <h2 className="text-2xl font-bold text-nyati-green px-6 flex items-center font-display">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
                 </svg>

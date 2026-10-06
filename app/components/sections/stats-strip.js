@@ -115,7 +115,7 @@ export default function StatsStrip() {
             >
               {/* Number */}
               <div className="flex items-baseline gap-1.5">
-                <span className="text-3xl lg:text-4xl font-bold text-white tabular-nums font-futura">
+                <span className="text-3xl lg:text-4xl font-bold text-white tabular-nums font-display">
                   <AnimatedCounter value={stat.value} suffix="" active={isInView} delay={i * 0.07} />
                 </span>
                 {stat.suffix && (

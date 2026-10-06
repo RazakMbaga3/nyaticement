@@ -184,7 +184,7 @@ export default function NewsPage() {
             transition={{ duration: 0.5 }}
             className="mb-10 text-center max-w-3xl mx-auto"
           >
-            <h2 className="text-nyati-navy text-2xl md:text-3xl font-bold mb-4 font-futura">{pt('newsPage.introduction.title') || 'BUILDING STRONGER COMMUNITIES'}</h2>
+            <h2 className="text-nyati-navy text-2xl md:text-3xl font-bold mb-4 font-display">{pt('newsPage.introduction.title') || 'BUILDING STRONGER COMMUNITIES'}</h2>
             <p className="text-gray-700">
               {pt('newsPage.introduction.description') || 'Discover how Lake Cement is leading the industry with innovative technology, superior products, and meaningful community initiatives. Our news section showcases our commitment to excellence in everything we do.'}
             </p>
@@ -201,7 +201,7 @@ export default function NewsPage() {
               className="mb-16"
             >              <div className="flex items-center mb-8">
                 <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-                <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-futura">
+                <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-display">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 5h14M5 12h14m-7-7v14" />
                   </svg>
@@ -296,7 +296,7 @@ export default function NewsPage() {
             className="mb-16"
           >            <div className="flex items-center mb-8">
               <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-              <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-futura">
+              <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-display">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
                 </svg>

@@ -6,54 +6,16 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Font variables that will be available on :root */
+/* Font stacks. These are the only tokens defined here — colors, sizes,
+   weights and leading all live in tailwind.config.js, which is the single
+   source of truth for the design system. */
 :root {
   --font-inter: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   --font-merriweather: 'Merriweather', Georgia, Cambria, 'Times New Roman', Times, serif;
-}
-
-/* ============================================
-   Design Tokens - Design System Variables
-   ============================================ */
-
-/* Color Tokens */
-:root {
-  --color-nyati-navy: #173158;
-  --color-nyati-orange: #F49545;
-  --color-nyati-green: #239557;
-  --color-nyati-cream: #FFF7ED;
-  --color-nyati-dark-grey: #334155;
-  --color-nyati-light-grey: #F8FAFC;
-  --color-nyati-grey: #64748B;
-}
-
-/* Typography Tokens */
-:root {
-  --font-sans: var(--font-inter);
-  --font-serif: var(--font-merriweather);
-  --font-futura: 'Futura', var(--font-inter), sans-serif;
-  
-  --font-size-xxs: 0.65rem;
-  --font-size-xs: 0.75rem;
-  --font-size-sm: 0.875rem;
-  --font-size-base: 1rem;
-  --font-size-lg: 1.125rem;
-  --font-size-xl: 1.25rem;
-  --font-size-2xl: 1.5rem;
-  --font-size-3xl: 1.875rem;
-  --font-size-4xl: 2.25rem;
-  --font-size-5xl: 3rem;
-  --font-size-6xl: 3.75rem;
-  
-  --font-weight-light: 300;
-  --font-weight-normal: 400;
-  --font-weight-medium: 500;
-  --font-weight-bold: 700;
-  --font-weight-black: 900;
-  
-  --line-height-tight: 1.1;
-  --line-height-normal: 1.5;
-  --line-height-relaxed: 1.625;
+  /* Display face for headings. No Futura webfont is loaded (and none is
+     licensed here), so this resolves to Inter — kept as a named token so
+     a real display face can be swapped in at one place later. */
+  --font-display: var(--font-inter);
 }
 
 /* ============================================
@@ -73,7 +35,7 @@
      text wants tighter tracking/leading; small headings want closer to
      normal, or they read as artificially cramped). */
   h1, h2, h3, h4, h5, h6 {
-    @apply font-futura font-black text-nyati-navy;
+    @apply font-display font-black text-nyati-navy;
   }
 
   h1, h2 {
@@ -159,7 +121,13 @@
   .btn-outline {
     @apply inline-flex items-center justify-center gap-2.5 px-6 py-3 font-semibold text-sm transition-all duration-200 active:scale-[0.97] border border-nyati-orange text-nyati-navy hover:bg-nyati-orange hover:text-white;
   }
-  
+
+  /* Dark-surface counterpart to .btn-outline, for use on navy/photo
+     sections where orange-border/navy-text has no contrast. */
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 py-3 font-semibold text-sm transition-all duration-200 active:scale-[0.97] border border-white/30 text-white hover:bg-white hover:text-nyati-navy;
+  }
+
   /* Button size variants */
   .btn-lg {
     @apply px-8 py-4 font-bold text-xs tracking-[0.18em] uppercase;
@@ -175,7 +143,7 @@
   
   /* Section title - consistent */
   .section-title {
-    @apply font-futura text-2xl md:text-3xl lg:text-4xl font-black text-nyati-navy mb-6;
+    @apply font-display text-2xl md:text-3xl lg:text-4xl font-black text-nyati-navy mb-6;
   }
   
   /* Section padding - standardized */
@@ -188,11 +156,11 @@
   }
   
   .card {
-    @apply bg-white rounded-2xl shadow-soft overflow-hidden;
+    @apply bg-white border border-gray-200 overflow-hidden;
   }
   
   .card-title {
-    @apply font-futura text-lg font-bold text-nyati-navy mb-3;
+    @apply font-display text-lg font-bold text-nyati-navy mb-3;
   }
   
   .card-text {

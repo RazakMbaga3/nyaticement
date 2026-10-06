@@ -81,7 +81,7 @@ module.exports = {
       fontFamily: {
         sans: ['var(--font-inter)', 'sans-serif'],
         serif: ['var(--font-merriweather)', 'serif'], 
-        futura: ['Futura', 'var(--font-inter)', 'sans-serif'], // Add Futura for branding elements
+        display: ['var(--font-display)', 'var(--font-inter)', 'sans-serif'],
       },
       backgroundImage: {
         'hero-pattern': "url('/images/hero-bg.jpg')",

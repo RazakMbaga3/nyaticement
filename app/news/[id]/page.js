@@ -188,7 +188,7 @@ export default function NewsArticlePage({ params }) {
               </div>
 
               {/* Title Section */}
-              <h1 className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6 font-futura leading-tight">
+              <h1 className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6 font-display leading-tight">
                 {article.title}
               </h1>
               <div className="h-1 w-24 md:w-32 bg-nyati-orange mb-4"></div>
@@ -209,7 +209,7 @@ export default function NewsArticlePage({ params }) {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="prose max-w-none prose-lg prose-headings:font-futura prose-headings:text-nyati-navy prose-a:text-nyati-orange hover:prose-a:text-nyati-orange/80"
+              className="prose max-w-none prose-lg prose-headings:font-display prose-headings:text-nyati-navy prose-a:text-nyati-orange hover:prose-a:text-nyati-orange/80"
             >
               {/* Main paragraphs */}
               <div className="mb-10">
@@ -230,7 +230,7 @@ export default function NewsArticlePage({ params }) {
                   variants={itemVariants}
                   className="my-12"
                 >
-                  <h2 className="text-2xl font-bold mb-6 text-nyati-navy font-futura">{pt('articlePage.gallery.title') || 'Image Gallery'}</h2>
+                  <h2 className="text-2xl font-bold mb-6 text-nyati-navy font-display">{pt('articlePage.gallery.title') || 'Image Gallery'}</h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {article.gallery.map((image, index) => (
                       <div key={index} className="relative aspect-video border border-gray-200 overflow-hidden">
@@ -279,7 +279,7 @@ export default function NewsArticlePage({ params }) {
               {/* Conclusion */}
               {article.fullContent.conclusion && (
                 <motion.div variants={itemVariants}>
-                  <h2 className="text-xl font-bold mb-4 text-nyati-navy font-futura">{pt('articlePage.conclusion.title') || 'Looking Forward'}</h2>
+                  <h2 className="text-xl font-bold mb-4 text-nyati-navy font-display">{pt('articlePage.conclusion.title') || 'Looking Forward'}</h2>
                   <p className="text-gray-700">
                     {article.fullContent.conclusion}
                   </p>
@@ -338,7 +338,7 @@ export default function NewsArticlePage({ params }) {
               viewport={{ once: true }}
               className="mb-12"
             >
-              <h2 className="text-2xl font-bold mb-6 text-nyati-navy font-futura">{pt('articlePage.relatedArticles.title') || 'Related Articles'}</h2>
+              <h2 className="text-2xl font-bold mb-6 text-nyati-navy font-display">{pt('articlePage.relatedArticles.title') || 'Related Articles'}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {relatedArticles.map((article) => (
                   <Link 

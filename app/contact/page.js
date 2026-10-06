@@ -51,15 +51,85 @@ export default function ContactPage() {
   })
 
   const [submitStatus, setSubmitStatus] = useState(null)
+  const [errors, setErrors] = useState({})
+  const [isSubmitting, setIsSubmitting] = useState(false)
   const form = useRef();
+
+  const validateField = (name, value) => {
+    const v = value.trim()
+    switch (name) {
+      case 'firstName':
+      case 'lastName':
+      case 'address':
+        return v ? '' : pt('contactPage.form.errors.required') || 'This field is required.'
+      case 'email':
+        if (!v) return pt('contactPage.form.errors.required') || 'This field is required.'
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
+          ? ''
+          : pt('contactPage.form.errors.email') || 'Enter a valid email address.'
+      case 'contactNumber':
+        if (!v) return pt('contactPage.form.errors.required') || 'This field is required.'
+        return /^[+\d][\d\s()-]{6,}$/.test(v)
+          ? ''
+          : pt('contactPage.form.errors.phone') || 'Enter a valid phone number.'
+      case 'query':
+        if (!v) return pt('contactPage.form.errors.required') || 'This field is required.'
+        return v.length >= 10
+          ? ''
+          : pt('contactPage.form.errors.messageTooShort') || 'Please give us a little more detail (at least 10 characters).'
+      default:
+        return ''
+    }
+  }
+
   const handleChange = (e) => {
     const { name, value } = e.target
     setFormData(prev => ({ ...prev, [name]: value }))
+    // Only clear a live error as the user fixes it; don't start flagging
+    // fields they haven't finished typing in yet.
+    setErrors(prev => (prev[name] ? { ...prev, [name]: validateField(name, value) } : prev))
   };
-  
+
+  const handleBlur = (e) => {
+    const { name, value } = e.target
+    setErrors(prev => ({ ...prev, [name]: validateField(name, value) }))
+  };
+
+  const fieldClass = (name) =>
+    `w-full px-4 py-2 border transition-all duration-200 focus:outline-none focus:ring-2 ${
+      errors[name]
+        ? 'border-red-500 focus:ring-red-500/50 focus:border-red-500'
+        : 'border-gray-300 focus:ring-nyati-orange/50 focus:border-nyati-orange'
+    }`
+
+  const fieldError = (name) =>
+    errors[name] ? (
+      <p id={`${name}-error`} role="alert" className="mt-1.5 text-sm text-red-600">
+        {errors[name]}
+      </p>
+    ) : null
+
   const sendEmail = async (e) => {
     e.preventDefault();
-    
+
+    const required = ['firstName', 'lastName', 'contactNumber', 'email', 'address', 'query']
+    const nextErrors = {}
+    required.forEach(name => {
+      const message = validateField(name, formData[name])
+      if (message) nextErrors[name] = message
+    })
+
+    if (Object.keys(nextErrors).length > 0) {
+      setErrors(nextErrors)
+      setSubmitStatus(null)
+      // Move focus to the first problem field so keyboard and screen-reader
+      // users aren't left guessing why submit did nothing.
+      form.current?.querySelector(`[name="${Object.keys(nextErrors)[0]}"]`)?.focus()
+      return
+    }
+
+    setIsSubmitting(true);
+
     // Format full name for the template
     const fullName = `${formData.firstName} ${formData.lastName}`;
     
@@ -78,16 +148,14 @@ export default function ContactPage() {
       message: formData.query
     };
 
-    // Log the parameters to check
-    console.log('Sending with params:', templateParams);    try {
-      const result = await emailjs.send(
+    try {
+      await emailjs.send(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
         process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
         templateParams,
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
       );
-      
-      console.log('SUCCESS!', result);
+
       setSubmitStatus({
         success: true,
         message: pt('contactPage.form.status.success') || 'Your message has been sent successfully! We will get back to you soon.'
@@ -95,11 +163,12 @@ export default function ContactPage() {
       // Reset form after successful submission
       handleReset();
     } catch (error) {
-      console.log('FAILED...', error);
       setSubmitStatus({
         success: false,
         message: pt('contactPage.form.status.error') || 'There was an error sending your message. Please try again later.'
       });
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -113,6 +182,7 @@ export default function ContactPage() {
       address: '',
       query: ''
     })
+    setErrors({})
   }
 
   // Animation variants
@@ -413,16 +483,16 @@ export default function ContactPage() {
                   <p className="text-white/85 text-lg max-w-3xl relative z-10">
                     {pt('contactPage.form.writeToUs.description') || "Get in touch with our team. We're here to help with your questions, requests, and cement needs. Our team will get back to you as soon as possible."}
                   </p>
-                </div>                  <form onSubmit={sendEmail} className="p-8">
-                  {/* We're using direct parameters instead of form ref */}
-                  
+                </div>                  <form ref={form} onSubmit={sendEmail} noValidate className="p-8">
                   {submitStatus && (
-                    <motion.div 
+                    <motion.div
                       initial={{ opacity: 0, y: -10 }}
                       animate={{ opacity: 1, y: 0 }}
+                      role="status"
+                      aria-live="polite"
                       className={`mb-6 p-4 border ${
-                        submitStatus.success 
-                          ? 'bg-green-50 text-green-800 border-green-200' 
+                        submitStatus.success
+                          ? 'bg-green-50 text-green-800 border-green-200'
                           : 'bg-red-50 text-red-800 border-red-200'
                       }`}
                     >
@@ -441,58 +511,74 @@ export default function ContactPage() {
                       <input 
                         type="text" 
                         id="firstName" 
-                        name="firstName" 
+                        name="firstName"
                         value={formData.firstName}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.firstName}
+                        aria-describedby={errors.firstName ? 'firstName-error' : undefined}
+                        className={fieldClass('firstName')}
                       />
+                      {fieldError('firstName')}
                     </motion.div>
 
                     <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="lastName" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.lastName') || 'Last Name'}</label>
                       <input 
                         type="text" 
                         id="lastName" 
-                        name="lastName" 
+                        name="lastName"
                         value={formData.lastName}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.lastName}
+                        aria-describedby={errors.lastName ? 'lastName-error' : undefined}
+                        className={fieldClass('lastName')}
                       />
+                      {fieldError('lastName')}
                     </motion.div>
 
                     <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="contactNumber" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.contactNumber') || 'Contact Number'}</label>
                       <input 
                         type="tel" 
                         id="contactNumber" 
-                        name="contactNumber" 
+                        name="contactNumber"
                         value={formData.contactNumber}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.contactNumber}
+                        aria-describedby={errors.contactNumber ? 'contactNumber-error' : undefined}
+                        className={fieldClass('contactNumber')}
                       />
+                      {fieldError('contactNumber')}
                     </motion.div>
 
                     <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.email') || 'Email'}</label>
                       <input 
                         type="email" 
                         id="email" 
-                        name="email" 
+                        name="email"
                         value={formData.email}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.email}
+                        aria-describedby={errors.email ? 'email-error' : undefined}
+                        className={fieldClass('email')}
                       />
+                      {fieldError('email')}
                     </motion.div>
 
                     <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="firmName" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.firmName') || "Firm's Name"}</label>
                       <input 
                         type="text" 
                         id="firmName" 
-                        name="firmName" 
+                        name="firmName"
                         value={formData.firmName}
                         onChange={handleChange}
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        className={fieldClass('firmName')}
                       />
                     </motion.div>
 
@@ -500,46 +586,54 @@ export default function ContactPage() {
                       <input 
                         type="text" 
                         id="address" 
-                        name="address" 
+                        name="address"
                         value={formData.address}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.address}
+                        aria-describedby={errors.address ? 'address-error' : undefined}
+                        className={fieldClass('address')}
                       />
+                      {fieldError('address')}
                     </motion.div>
 
                     <motion.div className="form-group md:col-span-2" variants={itemVariants}>                      <label htmlFor="query" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.message') || 'Your Message'}</label>
                       <textarea 
                         id="query" 
-                        name="query" 
+                        name="query"
                         value={formData.query}
                         onChange={handleChange}
+                        onBlur={handleBlur}
                         required
                         rows="5"
-                        className="w-full px-4 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-nyati-orange/50 focus:border-nyati-orange transition-all duration-200"
+                        aria-invalid={!!errors.query}
+                        aria-describedby={errors.query ? 'query-error' : undefined}
+                        className={fieldClass('query')}
                       ></textarea>
+                      {fieldError('query')}
                     </motion.div>
                   </motion.div>
 
                   <div className="flex justify-end space-x-4 mt-8">                    <motion.button 
                       type="button" 
                       onClick={handleReset}
-                      className="btn btn-secondary px-6"
+                      className="btn-secondary"
                       whileHover={{ scale: 1.02 }}
                       whileTap={{ scale: 0.98 }}
                     >
                       {pt('contactPage.form.buttons.reset') || 'Reset'}
                     </motion.button>
-                    <motion.button 
-                      type="submit" 
-                      className="btn btn-primary px-8 py-3"
-                      whileHover={{ 
-                        scale: 1.05, 
-                        boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)" 
-                      }}
-                      whileTap={{ scale: 0.98 }}
+                    <motion.button
+                      type="submit"
+                      disabled={isSubmitting}
+                      className="btn-primary disabled:opacity-60 disabled:cursor-not-allowed"
+                      whileHover={isSubmitting ? undefined : { scale: 1.02 }}
+                      whileTap={isSubmitting ? undefined : { scale: 0.98 }}
                     >
-                      {pt('contactPage.form.buttons.submit') || 'Submit Message'}
+                      {isSubmitting
+                        ? pt('contactPage.form.buttons.submitting') || 'Sending…'
+                        : pt('contactPage.form.buttons.submit') || 'Submit Message'}
                     </motion.button>
                   </div>
                 </form>

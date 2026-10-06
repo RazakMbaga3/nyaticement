@@ -137,7 +137,7 @@ export default function ScrollProcess({ heading, steps }: ScrollProcessProps) {
                   transition={{ duration: 0.35, ease: 'easeOut' }}
                   style={{ pointerEvents: i === activeStep ? 'auto' : 'none' }}
                 >
-                  <div className="text-8xl font-bold text-nyati-orange/15 font-futura leading-none mb-2 tabular-nums">
+                  <div className="text-8xl font-bold text-nyati-orange/15 font-display leading-none mb-2 tabular-nums">
                     {String(i + 1).padStart(2, '0')}
                   </div>
                   <h3 className="text-xl md:text-2xl font-bold text-nyati-navy mb-3 -mt-12 relative z-10">

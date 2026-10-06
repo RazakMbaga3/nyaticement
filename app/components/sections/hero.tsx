@@ -124,9 +124,14 @@ export default function Hero() {
           exit="exit"
           className="absolute inset-0 z-0"
         >
+          {/* Decorative: these rotate behind the scrim purely as atmosphere.
+              The hero's heading and copy carry the actual message, so an
+              empty alt keeps screen readers from announcing eight
+              interchangeable background photos. */}
           <Image
             src={slideshowImages[currentSlide]}
-            alt={`Slideshow image ${currentSlide + 1}`}
+            alt=""
+            aria-hidden="true"
             fill
             priority
             sizes="100vw"
@@ -197,14 +202,14 @@ export default function Hero() {
               </div>
 
               <div className="flex flex-wrap gap-4">
-<MagneticLink
+                  <MagneticLink
                     href="/contact"
-                    className="group inline-flex items-center space-x-2 btn-md"
+                    className="group btn-primary btn-md"
                   >
                     <span>{t('hero.cta')}</span>
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
-                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1 inline-block ml-2"
+                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -215,12 +220,12 @@ export default function Hero() {
 
                   <MagneticLink
                     href="/about/certifications"
-                    className="group inline-flex items-center space-x-2 btn-md"
+                    className="group btn-outline-light btn-md"
                   >
                     <span>{t('hero.certifications')}</span>
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
-                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1 inline-block ml-2"
+                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
