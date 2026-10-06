@@ -91,7 +91,7 @@ export default function BrandValues() {
               initial={{ opacity: 0, y: 36 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group relative bg-white/5 hover:bg-white/9 border border-white/8 hover:border-nyati-orange/30 rounded-2xl p-7 transition-all duration-400 overflow-hidden"
+              className="group relative bg-white/5 hover:bg-white/9 border border-white/8 hover:border-nyati-orange/30 p-7 transition-all duration-400 overflow-hidden"
             >
               {/* Number — large background watermark */}
               <span
@@ -103,7 +103,7 @@ export default function BrandValues() {
 
               {/* Number badge */}
               <div
-                className="w-9 h-9 rounded-xl flex items-center justify-center mb-5 text-white text-xs font-bold"
+                className="w-9 h-9 flex items-center justify-center mb-5 text-white text-xs font-bold"
                 style={{ backgroundColor: value.accent }}
               >
                 {value.num}

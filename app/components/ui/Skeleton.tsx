@@ -14,7 +14,7 @@ export function Skeleton({
   className = '',
   width = '100%',
   height = '20px',
-  rounded = 'rounded-md',
+  rounded = 'rounded-sm',
   animate = true,
   ...props
 }: SkeletonProps) {
@@ -96,7 +96,7 @@ export function CardSkeleton({
   animate = true,
 }: CardSkeletonProps) {
   return (
-    <div className={`bg-white rounded-xl shadow-md overflow-hidden ${className}`}>
+    <div className={`bg-white border border-gray-200 overflow-hidden ${className}`}>
       {/* Image skeleton */}
       {hasImage && (
         <Skeleton

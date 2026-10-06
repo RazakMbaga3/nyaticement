@@ -138,7 +138,7 @@ export default function BlogHighlights() {
             const postContent = language === 'en' ? post.en : post.sw;
 
             return (
-              <div key={post.id} className="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl h-full flex flex-col">
+              <div key={post.id} className="bg-white border border-gray-200 overflow-hidden transition-colors duration-300 hover:border-nyati-orange h-full flex flex-col">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={post.image}
@@ -175,7 +175,7 @@ export default function BlogHighlights() {
         </div>
 
         <div className="text-center mt-10">
-          <Link href="/blog" className="inline-block px-6 py-3 bg-nyati-orange text-white font-medium rounded-md shadow hover:bg-nyati-orange-dark transition-colors">
+          <Link href="/blog" className="btn-primary">
             {t('common.viewAll')}
           </Link>
         </div>

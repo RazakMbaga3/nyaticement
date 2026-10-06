@@ -9,7 +9,7 @@ export default function NotFound() {
       </p>
       <Link 
         href="/news"
-        className="inline-block bg-primary text-white px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors"
+        className="btn-primary"
       >
         Back to News
       </Link>

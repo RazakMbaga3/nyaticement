@@ -16,7 +16,7 @@ export default function AdvantageItem({ title, description, index }: AdvantageIt
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.1 }}
       whileHover={{ scale: 1.02, transition: springUI }}
-      className="bg-white rounded-xl border border-gray-200 p-6 transition-all hover:border-nyati-orange group"
+      className="bg-white border border-gray-200 p-6 transition-all hover:border-nyati-orange group"
     >
       <h3 className="text-lg font-bold text-nyati-navy mb-2">
         <span className="text-nyati-navy group-hover:text-nyati-orange transition-colors">›</span> {title}

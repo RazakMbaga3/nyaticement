@@ -122,7 +122,7 @@ function Toast({ id, message, type, onClose, autoClose = true, duration = 5000 }
   return (
     <motion.div
       layout
-      className={`flex items-start p-4 mb-3 max-w-sm w-full rounded-lg shadow-lg border-l-4 ${bg} ${border}`}
+      className={`flex items-start p-4 mb-3 max-w-sm w-full shadow-lg border-l-4 ${bg} ${border}`}
       variants={toastVariants}
       initial="hidden"
       animate="visible"
@@ -136,7 +136,7 @@ function Toast({ id, message, type, onClose, autoClose = true, duration = 5000 }
       </div>
       <button
         onClick={() => onClose(id)}
-        className="ml-auto -mx-1.5 -my-1.5 rounded-lg focus:ring-2 focus:ring-gray-300 p-1.5 inline-flex h-8 w-8 text-gray-500 hover:text-gray-700"
+        className="ml-auto -mx-1.5 -my-1.5 rounded-sm focus:ring-2 focus:ring-gray-300 p-1.5 inline-flex h-8 w-8 text-gray-500 hover:text-gray-700"
       >
         <span className="sr-only">Close</span>
         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

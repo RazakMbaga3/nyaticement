@@ -250,7 +250,7 @@ export default function PlantPage() {
                       alt={feature.title}
                       width={64}
                       height={64} 
-                      className="object-contain rounded-lg"
+                      className="object-contain"
                     />
                   </div>
                   <div>
@@ -281,7 +281,7 @@ export default function PlantPage() {
                       alt={feature.title}
                       width={64}
                       height={64} 
-                      className="object-contain rounded-lg"
+                      className="object-contain"
                     />
                   </div>
                   <div>
