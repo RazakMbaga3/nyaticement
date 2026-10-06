@@ -86,11 +86,18 @@
       },
       "buttons": {
         "reset": "Anza Upya",
-        "submit": "Tuma Ujumbe"
+        "submit": "Tuma Ujumbe",
+        "submitting": "Inatuma…"
       },
       "status": {
         "success": "Ujumbe wako umetumwa kwa ufanisi! Tutawasiliana nawe hivi karibuni.",
         "error": "Kulikuwa na hitilafu katika kutuma ujumbe wako. Tafadhali jaribu tena baadaye."
+      },
+      "errors": {
+        "email": "Weka anwani sahihi ya barua pepe.",
+        "messageTooShort": "Tafadhali eleza zaidi (angalau herufi 10).",
+        "phone": "Weka namba sahihi ya simu.",
+        "required": "Sehemu hii inahitajika."
       }
     },
     "maps": {

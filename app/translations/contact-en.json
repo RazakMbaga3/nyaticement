@@ -82,15 +82,22 @@
         "email": "Email",
         "firmName": "Firm's Name",
         "address": "Address",
-        "message": "Your Message" 
+        "message": "Your Message"
       },
       "buttons": {
         "reset": "Reset",
-        "submit": "Submit Message"
+        "submit": "Submit Message",
+        "submitting": "Sending…"
       },
       "status": {
         "success": "Your message has been sent successfully! We will get back to you soon.",
         "error": "There was an error sending your message. Please try again later."
+      },
+      "errors": {
+        "email": "Enter a valid email address.",
+        "messageTooShort": "Please give us a little more detail (at least 10 characters).",
+        "phone": "Enter a valid phone number.",
+        "required": "This field is required."
       }
     },
     "maps": {
