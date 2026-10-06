@@ -22,7 +22,9 @@ export default function ClientLayout({ children }) {
   return (
     <>
       {isLoading && <LoadingOverlay />}
-      <Suspense fallback={<div>Loading...</div>}>
+      {/* LoadingIndicator is itself the progress affordance, so it suspends
+          to nothing rather than flashing a bare "Loading..." above the page. */}
+      <Suspense fallback={null}>
         <LoadingIndicator />
       </Suspense>
       <PageProgress color="#F49545" height={3} showOnlyBelowFold={true} />
