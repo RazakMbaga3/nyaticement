@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Nyati Cement — LinkedIn asset brand system
+   Audience: Projects (engineers, contractors, government). Technical register.
+
+   CONTRAST RULE: never white text on #F49545 (2.27:1, fails WCAG AA).
+   Navy on orange is 5.71:1 and passes. Orange is an accent and a fill for
+   navy text — never a bed for white body copy.
+   ========================================================================== */
+
+:root {
+  --navy:        #173158;
+  --navy-deep:   #0F2340;
+  --navy-line:   #2A4A7A;
+  --orange:      #F49545;
+  --green:       #239557;
+  --paper:       #FFFFFF;
+  --mist:        #F4F6F9;
+  --rule:        rgba(255,255,255,0.14);
+  --rule-dark:   rgba(23,49,88,0.14);
+
+  --display: "Futura XBlk BT", "Century Gothic", "Franklin Gothic Medium", system-ui, sans-serif;
+  --body:    "Myriad Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body { background:#555; font-family:var(--body); -webkit-font-smoothing:antialiased; }
+
+/* --- Canvases: exact LinkedIn dimensions ------------------------------- */
+.slide {                      /* carousel page */
+  width:1080px; height:1350px;
+  position:relative; overflow:hidden;
+  background:var(--navy); color:var(--paper);
+  display:flex; flex-direction:column;
+  page-break-after:always;
+}
+.poster {                     /* single image post */
+  width:1200px; height:627px;
+  position:relative; overflow:hidden;
+  background:var(--navy); color:var(--paper);
+  display:flex; flex-direction:column;
+}
+
+.slide.light, .poster.light { background:var(--paper); color:var(--navy); }
+
+/* --- Structure --------------------------------------------------------- */
+.pad      { padding:84px 76px; }
+.pad-tight{ padding:60px 76px; }
+.grow     { flex:1; display:flex; flex-direction:column; justify-content:center; }
+.row      { display:flex; align-items:center; gap:22px; }
+.between  { display:flex; align-items:center; justify-content:space-between; }
+
+/* Orange top rule — the recurring brand signature on every asset */
+.top-rule { height:10px; background:var(--orange); flex:none; }
+
+/* --- Typography -------------------------------------------------------- */
+.eyebrow {
+  font-family:var(--body); font-size:23px; font-weight:700;
+  letter-spacing:.20em; text-transform:uppercase; color:var(--orange);
+}
+.light .eyebrow { color:#B4660E; }          /* darkened for AA on white */
+
+.h1 { font-family:var(--display); font-weight:900; font-size:104px; line-height:.95; letter-spacing:-.02em; }
+.h2 { font-family:var(--display); font-weight:900; font-size:78px;  line-height:1.0;  letter-spacing:-.015em; }
+.h3 { font-family:var(--display); font-weight:900; font-size:52px;  line-height:1.08; }
+.lede { font-size:34px; line-height:1.45; color:rgba(255,255,255,.80); font-weight:400; }
+.light .lede { color:rgba(23,49,88,.78); }
+.body { font-size:29px; line-height:1.5; color:rgba(255,255,255,.76); }
+.light .body { color:rgba(23,49,88,.76); }
+.amber { color:var(--orange); }
+
+/* Big statistic */
+.stat      { font-family:var(--display); font-weight:900; font-size:210px; line-height:.86; letter-spacing:-.03em; color:var(--orange); }
+.stat-unit { font-family:var(--display); font-weight:900; font-size:92px; color:var(--orange); }
+.stat-cap  { font-size:30px; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.72); font-weight:700; }
+
+/* --- Components -------------------------------------------------------- */
+.chip {                        /* navy on orange — the compliant pairing */
+  display:inline-flex; align-items:center; gap:14px;
+  background:var(--orange); color:var(--navy);
+  font-weight:700; font-size:26px; letter-spacing:.04em;
+  padding:16px 26px;
+}
+.badges { display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+.badges img { height:112px; width:auto; background:#fff; padding:12px; object-fit:contain; }
+
+.outline-chip {
+  display:inline-flex; align-items:center; gap:14px;
+  border:2px solid var(--rule); color:var(--paper);
+  font-weight:700; font-size:25px; padding:15px 25px;
+}
+.light .outline-chip { border-color:var(--rule-dark); color:var(--navy); }
+
+.num {                         /* step numeral */
+  font-family:var(--display); font-weight:900; font-size:40px;
+  color:var(--orange); min-width:92px;
+}
+.step { display:flex; gap:28px; padding:34px 0; border-top:1px solid var(--rule); }
+.light .step { border-top-color:var(--rule-dark); }
+.step:last-child { border-bottom:1px solid var(--rule); }
+.light .step:last-child { border-bottom-color:var(--rule-dark); }
+.step-t { font-family:var(--display); font-weight:900; font-size:40px; margin-bottom:10px; }
+.step-d { font-size:26px; line-height:1.45; color:rgba(255,255,255,.72); }
+.light .step-d { color:rgba(23,49,88,.72); }
+
+/* Spec table */
+.spec { width:100%; border-collapse:collapse; }
+.spec th {
+  text-align:left; font-size:23px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--orange); font-weight:700; padding:0 0 20px; border-bottom:2px solid var(--orange);
+}
+.spec td { font-size:30px; padding:26px 0; border-bottom:1px solid var(--rule); vertical-align:middle; }
+.light .spec td { border-bottom-color:var(--rule-dark); }
+.spec td.val { font-family:var(--display); font-weight:900; font-size:38px; color:var(--orange); text-align:right; }
+.spec td.pass { text-align:right; font-weight:700; color:#6FD39B; font-size:27px; letter-spacing:.06em; }
+
+/* Imagery */
+.media { position:absolute; inset:0; z-index:0; }
+.media img { width:100%; height:100%; object-fit:cover; }
+.scrim-r { position:absolute; inset:0; z-index:1;
+  background:linear-gradient(90deg, var(--navy) 0%, rgba(23,49,88,.94) 42%, rgba(23,49,88,.55) 100%); }
+.scrim-b { position:absolute; inset:0; z-index:1;
+  background:linear-gradient(0deg, var(--navy) 14%, rgba(23,49,88,.93) 46%, rgba(23,49,88,.74) 100%); }
+/* Heavier variant for photos with bright/busy upper areas */
+.scrim-heavy { position:absolute; inset:0; z-index:1;
+  background:linear-gradient(0deg, var(--navy) 16%, rgba(23,49,88,.95) 50%, rgba(23,49,88,.82) 100%); }
+.fg { position:relative; z-index:2; display:flex; flex-direction:column; height:100%; }
+
+/* Footer lockup */
+.foot { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.logo { height:86px; width:auto; display:block; }
+.foot-tag { font-family:var(--display); font-weight:900; font-size:23px; letter-spacing:.11em; color:rgba(255,255,255,.62); }
+.light .foot-tag { color:rgba(23,49,88,.6); }
+.pager { font-family:var(--display); font-weight:900; font-size:27px; color:var(--orange); letter-spacing:.08em; }
+
+/* Swipe affordance */
+.swipe { display:flex; align-items:center; gap:14px; font-size:25px; font-weight:700;
+         letter-spacing:.14em; text-transform:uppercase; color:var(--orange); }
