@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useTranslations } from '@/app/hooks/useTranslations';
@@ -183,15 +182,6 @@ export default function SustainabilityPage() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            {/* Breadcrumb Navigation */}
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('sustainabilityPage.hero.breadcrumb.home')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('sustainabilityPage.hero.breadcrumb.sustainability')}</span></li>
-              </ol>
-            </nav>
-
             {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"

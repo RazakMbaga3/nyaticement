@@ -366,16 +366,6 @@ export default function CertificationsClient({ certifications }) {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            {/* Breadcrumb */}
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('certificationsPage.hero.breadcrumb.home')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><Link href="/about" className="hover:text-nyati-orange transition-colors">{pt('certificationsPage.hero.breadcrumb.about')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('certificationsPage.hero.breadcrumb.certifications')}</span></li>
-              </ol>
-            </nav>
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4"
               initial={{ opacity: 0, y: 20 }}

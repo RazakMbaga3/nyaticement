@@ -3,7 +3,6 @@
 import { useState, useRef } from 'react'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import Link from 'next/link'
 import { useLanguage } from '@/app/contexts/LanguageContext'
 import { useTranslations } from '@/app/hooks/useTranslations'
 import emailjs from '@emailjs/browser';
@@ -260,15 +259,6 @@ export default function ContactPage() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            {/* Breadcrumb Navigation */}
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('contactPage.hero.breadcrumbs.home') || 'Home'}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('contactPage.hero.breadcrumbs.contact') || 'Contact'}</span></li>
-              </ol>
-            </nav>
-
             {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"

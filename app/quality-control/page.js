@@ -135,14 +135,6 @@ export default function QualityControlPage() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{t('quality.hero.breadcrumb.home') || "Home"}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><Link href="/quality-control" className="text-white hover:text-nyati-orange transition-colors">{t('quality.hero.breadcrumb.quality') || "Quality Control"}</Link></li>
-              </ol>
-            </nav>
-
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"
               initial={{ opacity: 0, y: 20 }}

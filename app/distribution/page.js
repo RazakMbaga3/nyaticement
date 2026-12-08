@@ -3,7 +3,6 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import Link from 'next/link';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import distributionEn from '../translations/distribution-en.json';
@@ -147,15 +146,6 @@ export default function DistributionForm() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            {/* Breadcrumb Navigation */}
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('distributionPage.hero.breadcrumb.home')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('distributionPage.hero.breadcrumb.distribution')}</span></li>
-              </ol>
-            </nav>
-
             {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"

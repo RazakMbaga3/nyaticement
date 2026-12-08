@@ -3,7 +3,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef, useState } from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
 import ProductCard from '@/app/components/ui/NewProductCard'
 import KeyFeatureCard from '@/app/components/ui/KeyFeatureCard'
 import PackagingOption from '@/app/components/sections/PackagingOption'
@@ -306,15 +305,6 @@ export default function ProductsPage() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            {/* Breadcrumb Navigation */}
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('productsPage.hero.breadcrumb.home')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('productsPage.hero.breadcrumb.products')}</span></li>
-              </ol>
-            </nav>
-
             {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"

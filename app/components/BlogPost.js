@@ -65,29 +65,6 @@ const BlogPost = ({
     return categories[categoryName] || 'bg-gray-100 text-gray-800';
   };  return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      {/* Breadcrumbs */}
-      <div className="mb-8">
-        <nav className="flex text-sm">
-          <Link href="/" className="text-nyati-grey hover:text-nyati-orange transition-colors">
-            {t('breadcrumbs.home')}
-          </Link>
-          <span className="mx-2 text-nyati-grey">/</span>
-          <Link href="/blog" className="text-nyati-grey hover:text-nyati-orange transition-colors">
-            {t('breadcrumbs.blog')}
-          </Link>
-          {(category || categorySw) && (
-            <>
-              <span className="mx-2 text-nyati-grey">/</span>              <Link 
-                href={`/blog?category=${(language === 'en' ? category || '' : categorySw || '').toLowerCase().replace(/\s+/g, '-')}`} 
-                className="text-nyati-grey hover:text-nyati-orange transition-colors"
-              >
-                {language === 'en' ? category : categorySw}
-              </Link>
-            </>
-          )}
-        </nav>
-      </div>
-      
       {/* Article Header */}
       <header className="mb-10">
         {(category || categorySw) && (          <div className="mb-4">

@@ -3,7 +3,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import plantEn from '../../translations/plant-en.json';
@@ -142,16 +141,6 @@ export default function PlantPage() {
 
         <div className="container mx-auto px-4 h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
-            <nav className="mb-6">
-              <ol className="flex items-center space-x-2 text-sm text-white/70">
-                <li><Link href="/" className="hover:text-nyati-orange transition-colors">{pt('plantPage.hero.breadcrumb.home')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><Link href="/about" className="hover:text-nyati-orange transition-colors">{pt('plantPage.hero.breadcrumb.about')}</Link></li>
-                <li><span className="text-white/40">/</span></li>
-                <li><span className="text-white">{pt('plantPage.hero.breadcrumb.plant')}</span></li>
-              </ol>
-            </nav>
-
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"
               initial={{ opacity: 0, y: 20 }}
