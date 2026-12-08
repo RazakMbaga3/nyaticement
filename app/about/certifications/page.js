@@ -26,7 +26,7 @@ const certifications = [
          {
         image: "/images/certifications/tbs_logo.jpg",
         title: "TBS Licence",
-        downloadLink: "/docs/RENEWED DOCS/2025-2026 TBS license renewed.pdf",
+        downloadLink: "/docs/TBS-Licence-2026-2027.pdf",
         alt: "TBS Logo",
         subItems: []
       }
@@ -87,7 +87,7 @@ const certifications = [
       },
       {
         title: "Factory Business Licence",
-        downloadLink: "/docs/RENEWED DOCS/Lake Cement Kimbiji Business License 2025.pdf",
+        downloadLink: "/docs/Lake-Cement-Factory-Business-Licence-2026-2027.pdf",
         subItems: []
       },
       {
