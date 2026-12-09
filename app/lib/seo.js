@@ -69,6 +69,11 @@ const PAGES = {
     description:
       'Build your career with Lake Cement Ltd, maker of Nyati Cement, in Dar es Salaam. Learn about our culture and benefits, and send your CV to our recruitment team.',
   },
+  '/tenders': {
+    title: 'Tenders and Public Notices',
+    description:
+      'Current tenders, procurement notices and announcements from Lake Cement Ltd, maker of Nyati Cement, with closing dates and documents to download.',
+  },
   '/contact': {
     title: 'Contact Lake Cement: Sales and Head Office',
     description:

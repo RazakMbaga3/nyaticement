@@ -1,104 +1,17 @@
 import CertificationsClient from './page-client';
+import { getCertificates } from '@/app/lib/content';
+import { CERTIFICATE_SECTIONS } from '@/app/lib/content/collections';
 
-const certifications = [
-  {
-    category: "Quality Standards",
-    items: [
-      {
-        image: "/images/certifications/9001.png",
-        title: "ISO 9001:2015 - Quality Management System",
-        downloadLink: "/docs/RENEWED DOCS/Latest ISO certificate- 2024 onwrad.pdf",
-        alt: "ISO 9001 Logo",
-        subItems: []
-      },
-   
-      { 
-        image: "/images/certifications/14001.png",
-        title: "ISO 14001:2015 - Environmental Management System",
-        downloadLink: "/docs/RENEWED DOCS/Cert Lake Cement TZ24-31101B.PDF",
-        subItems: []
-      },
-      { image: "/images/certifications/45001.png",              
-        title: "ISO 45001:2018 - Occupational Health & Safety Management System",
-        downloadLink: "/docs/RENEWED DOCS/Cert Lake Cement TZ24-31101C.PDF",
-        subItems: []
-      },
-         {
-        image: "/images/certifications/tbs_logo.jpg",
-        title: "TBS Licence",
-        downloadLink: "/docs/TBS-Licence-2026-2027.pdf",
-        alt: "TBS Logo",
-        subItems: []
-      }
-    ]
-  },
-  {
-    category: "Internal Test Results",
-    items: [
-      {
-        title: "Internal 42.5 N test certificate",
-        downloadLink: "/docs/44-WNO-42.5N-28DAYS.pdf",
-        subItems: []
-      },
-      {
-        title: "Internal 42.5 R test certificate",
-        downloadLink: "/docs/44-WNO-42.5R-28DAYS.pdf",
-        subItems: []
-      },
-      {
-        title: "Internal 32.5 N test certificate",
-        downloadLink: "/docs/44-WNO-32.5N-28DAYS.pdf",
-        subItems: []
-      },
-      {
-        title: "Internal OPC test certificate",
-        downloadLink: "/docs/44-WNO-CEM-I-42.5N-28DAYS.pdf",
-        subItems: []
-      }
-    ]
-  },
-  {
-    category: "Other Certifications",
-    items: [
-      {
-        image: "/images/certifications/tra.png",
-        title: "VAT Certificate",
-        downloadLink: "/docs/VAT CERTIFICATE.jpg",
-        alt: "TRA LOGO",
-        subItems: []
-      },
-      {
-        image: "/images/certifications/tra.png",
-        title: "TIN Certificate",
-        downloadLink: "/docs/TIN CERTIFICATE.jpg",
-        alt: "TRA LOGO",
-        subItems: []
-      },      {
-        image: "/images/certifications/OSHA.png",
-        title: "OSHA REGISTRATION Certificate",
-        downloadLink: "/docs/RENEWED DOCS/OSHA REGISTRATION CERTIFICATE.pdf",
-        alt: "OSHA logo",
-        subItems: []
-      },
-      {
-        title: "Head Office Business Licence",
-        downloadLink: "/docs/Lake-Cement-HO-Business-Licence-2025-2026.pdf",
-        subItems: []
-      },
-      {
-        title: "Factory Business Licence",
-        downloadLink: "/docs/Lake-Cement-Factory-Business-Licence-2026-2027.pdf",
-        subItems: []
-      },
-      {
-        title: "Material Safety Data Sheet - MSDS",
-        downloadLink: "/docs/RENEWED DOCS/MSDS-LCL CEMENT.pdf",
-        subItems: []
-      }
-    ]
-  }
-];
-
+// Certificates are edited in the website admin (/admin/certificates) and
+// stored in content/certificates.json; their order there is the page order.
 export default function CertificationsPage() {
-  return <CertificationsClient certifications={certifications} />;
+  const certificates = getCertificates();
+  const sections = CERTIFICATE_SECTIONS.map((section) => ({
+    id: section.value,
+    label: section.label,
+    label_sw: section.label_sw,
+    items: certificates.filter((c) => c.section === section.value),
+  })).filter((section) => section.items.length > 0);
+
+  return <CertificationsClient certifications={sections} />;
 }

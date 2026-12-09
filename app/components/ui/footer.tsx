@@ -164,6 +164,17 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/tenders"
+                  className="flex items-center gap-2 text-gray-300 hover:text-nyati-orange transition duration-300"
+                >
+                  <svg className="w-4 h-4 text-nyati-orange transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                  <span>{t('footer.tenders')}</span>
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="flex items-center gap-2 text-gray-300 hover:text-nyati-orange transition duration-300"
                 >

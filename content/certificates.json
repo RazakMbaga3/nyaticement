@@ -1,0 +1,142 @@
+[
+  {
+    "id": "iso-9001-2015-quality-management-system",
+    "published": true,
+    "section": "quality",
+    "title": "ISO 9001:2015 - Quality Management System",
+    "title_sw": "ISO 9001:2015 - Mfumo wa Usimamizi wa Ubora",
+    "image": "/images/certifications/9001.png",
+    "alt": "ISO 9001 Logo",
+    "file": "/docs/RENEWED DOCS/Latest ISO certificate- 2024 onwrad.pdf"
+  },
+  {
+    "id": "iso-14001-2015-environmental-management-system",
+    "published": true,
+    "section": "quality",
+    "title": "ISO 14001:2015 - Environmental Management System",
+    "title_sw": "ISO 14001:2015 - Mfumo wa Usimamizi wa Mazingira",
+    "image": "/images/certifications/14001.png",
+    "alt": "",
+    "file": "/docs/RENEWED DOCS/Cert Lake Cement TZ24-31101B.PDF"
+  },
+  {
+    "id": "iso-45001-2018-occupational-health-safety-management-system",
+    "published": true,
+    "section": "quality",
+    "title": "ISO 45001:2018 - Occupational Health & Safety Management System",
+    "title_sw": "ISO 45001:2018 - Mfumo wa Usimamizi wa Afya na Usalama Kazini",
+    "image": "/images/certifications/45001.png",
+    "alt": "",
+    "file": "/docs/RENEWED DOCS/Cert Lake Cement TZ24-31101C.PDF"
+  },
+  {
+    "id": "tbs-licence",
+    "published": true,
+    "section": "quality",
+    "title": "TBS Licence",
+    "title_sw": "Leseni ya TBS",
+    "image": "/images/certifications/tbs_logo.jpg",
+    "alt": "TBS Logo",
+    "file": "/docs/TBS-Licence-2026-2027.pdf"
+  },
+  {
+    "id": "internal-test-certificate-42-5n",
+    "published": true,
+    "section": "internal",
+    "title": "Internal Test Certificate – 42.5N",
+    "title_sw": "Cheti cha Vipimo vya Ndani – 42.5N",
+    "image": "",
+    "alt": "",
+    "file": "/docs/44-WNO-42.5N-28DAYS.pdf"
+  },
+  {
+    "id": "internal-test-certificate-42-5r",
+    "published": true,
+    "section": "internal",
+    "title": "Internal Test Certificate – 42.5R",
+    "title_sw": "Cheti cha Vipimo vya Ndani – 42.5R",
+    "image": "",
+    "alt": "",
+    "file": "/docs/44-WNO-42.5R-28DAYS.pdf"
+  },
+  {
+    "id": "internal-test-certificate-32-5n",
+    "published": true,
+    "section": "internal",
+    "title": "Internal Test Certificate – 32.5N",
+    "title_sw": "Cheti cha Vipimo vya Ndani – 32.5N",
+    "image": "",
+    "alt": "",
+    "file": "/docs/44-WNO-32.5N-28DAYS.pdf"
+  },
+  {
+    "id": "internal-test-certificate-opc",
+    "published": true,
+    "section": "internal",
+    "title": "Internal Test Certificate – OPC",
+    "title_sw": "Cheti cha Vipimo vya Ndani – OPC",
+    "image": "",
+    "alt": "",
+    "file": "/docs/44-WNO-CEM-I-42.5N-28DAYS.pdf"
+  },
+  {
+    "id": "vat-certificate",
+    "published": true,
+    "section": "other",
+    "title": "VAT Certificate",
+    "title_sw": "Cheti cha VAT",
+    "image": "/images/certifications/tra.png",
+    "alt": "TRA LOGO",
+    "file": "/docs/VAT CERTIFICATE.jpg"
+  },
+  {
+    "id": "tin-certificate",
+    "published": true,
+    "section": "other",
+    "title": "TIN Certificate",
+    "title_sw": "Cheti cha TIN",
+    "image": "/images/certifications/tra.png",
+    "alt": "TRA LOGO",
+    "file": "/docs/TIN CERTIFICATE.jpg"
+  },
+  {
+    "id": "osha-registration-certificate",
+    "published": true,
+    "section": "other",
+    "title": "OSHA Registration Certificate",
+    "title_sw": "Cheti cha Usajili wa OSHA",
+    "image": "/images/certifications/OSHA.png",
+    "alt": "OSHA logo",
+    "file": "/docs/RENEWED DOCS/OSHA REGISTRATION CERTIFICATE.pdf"
+  },
+  {
+    "id": "head-office-business-licence",
+    "published": true,
+    "section": "other",
+    "title": "Head Office Business Licence",
+    "title_sw": "Leseni ya Biashara ya Ofisi Kuu",
+    "image": "",
+    "alt": "",
+    "file": "/docs/Lake-Cement-HO-Business-Licence-2025-2026.pdf"
+  },
+  {
+    "id": "factory-business-licence",
+    "published": true,
+    "section": "other",
+    "title": "Factory Business Licence",
+    "title_sw": "Leseni ya Biashara ya Kiwanda",
+    "image": "",
+    "alt": "",
+    "file": "/docs/Lake-Cement-Factory-Business-Licence-2026-2027.pdf"
+  },
+  {
+    "id": "material-safety-data-sheet-msds",
+    "published": true,
+    "section": "other",
+    "title": "Material Safety Data Sheet - MSDS",
+    "title_sw": "Karatasi ya Data ya Usalama wa Vifaa - MSDS",
+    "image": "",
+    "alt": "",
+    "file": "/docs/RENEWED DOCS/MSDS-LCL CEMENT.pdf"
+  }
+]

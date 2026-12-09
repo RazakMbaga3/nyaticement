@@ -1,0 +1,14 @@
+[
+  {
+    "id": "company-brochure",
+    "published": true,
+    "featured": true,
+    "category": "brochure",
+    "title": "Lake Cement Company Brochure",
+    "title_sw": "Brosha ya Kampuni ya Lake Cement",
+    "description": "Our products, quality standards, sustainability work and history.",
+    "description_sw": "Bidhaa zetu, viwango vya ubora, kazi za uendelevu na historia yetu.",
+    "file": "/PDF/Brochure2026.pdf",
+    "date": "2026-01-01"
+  }
+]

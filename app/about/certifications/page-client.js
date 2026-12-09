@@ -6,6 +6,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import { useTranslations } from '@/app/hooks/useTranslations';
+import { pick } from '@/app/lib/content';
 import certificationsEn from '../../translations/certifications-en.json';
 import certificationsSw from '../../translations/certifications-sw.json';
 
@@ -96,8 +97,19 @@ export default function CertificationsClient({ certifications }) {
   // Page-specific translations, statically bundled (no client round-trip, no
   // build-time "missing" false alarms from an async load that hasn't resolved yet)
   const pageTranslations = language === 'sw' ? certificationsSw : certificationsEn;
-  // If we have translated categories, use them instead of the hardcoded ones
-  const translatedCertifications = pageTranslations?.certificationsPage?.categories || certifications;
+  // Sections come from content/certificates.json (edited in /admin), in the
+  // visitor's language, mapped to the card shape used below.
+  const lang = language === 'sw' ? 'sw' : 'en';
+  const translatedCertifications = certifications.map((section) => ({
+    category: (lang === 'sw' && section.label_sw) || section.label,
+    items: section.items.map((item) => ({
+      image: item.image || undefined,
+      title: pick(item, 'title', lang),
+      downloadLink: item.file,
+      alt: item.alt,
+      subItems: [],
+    })),
+  }));
 
   // Helper function to get page translations
   const pt = (key) => {

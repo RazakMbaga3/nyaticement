@@ -7,6 +7,8 @@ import Newsletter from '@/app/components/ui/Newsletter';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import blogEn from '../translations/blog-en.json';
 import blogSw from '../translations/blog-sw.json';
+import { getBlogPosts, pick, formatDate } from '@/app/lib/content';
+import { BLOG_CATEGORIES, optionLabel } from '@/app/lib/content/collections';
 
 // Note: Metadata is removed from this file as it can't be exported from a client component
 
@@ -102,167 +104,25 @@ const categoriesData = {
   ]
 };
 
-// All blog posts (published and upcoming)
-const allPostsData = {
-  en: [
-    {
-      id: 'building-your-dream-home',
-      title: 'Building Your Dream Home with Nyati Cement: A Step-by-Step Guide',
-      excerpt: 'Learn the complete process of home construction from foundation to finishing with quality Nyati Cement products.',
-      image: '/images/blog/home.webp',
-      date: 'April 3, 2025',
-      category: 'DIY & Home Building',
-      slug: '/blog/building-your-dream-home',
-      status: 'published',
-      readTime: '5 Minute Read'
-    },
-    {
-      id: 'understanding-cement-grades',
-      title: 'Understanding Cement Grades: Choosing the Right Nyati Cement for Your Project',
-      excerpt: 'Learn how to select the perfect cement grade for your specific construction needs with our comprehensive guide.',
-      image: '/images/blog/understanding-cement-grades.jpg',
-      date: 'March 28, 2025',
-      category: 'Technical Knowledge',
-      slug: '/blog/understanding-cement-grades',
-      status: 'published',
-      readTime: '3 Minute Read'
-    },
-    {
-      id: 'water-cement-ratio',
-      title: 'The Role of Water-Cement Ratio in Concrete Durability',
-      excerpt: 'Discover how the water-cement ratio affects concrete strength, durability, and overall performance.',
-      image: '/images/blog/water-cement-ratio.jpg',
-      date: 'March 26, 2025',
-      category: 'Technical Knowledge',
-      slug: '/blog/water-cement-ratio',
-      status: 'published',
-      readTime: '2 Minute Read'
-    },
-    {
-      id: 'concrete-curing',
-      title: 'Understanding Concrete Curing: Best Practices for Maximum Strength',
-      excerpt: 'Master the art of proper concrete curing to achieve optimal strength and durability in your construction projects.',
-      image: '/images/blog/concrete-curing.jpg',
-      date: 'March 24, 2025',
-      category: 'Construction Best Practices',
-      slug: '/blog/concrete-curing',
-      status: 'published',
-      readTime: '1 Minute Read'
-    },
-    {
-      id: 'compressive-strength',
-      title: 'Why Compressive Strength Matters: Nyati Cement\'s Testing Standards',
-      excerpt: 'Understand the importance of compressive strength testing and how Nyati ensures consistent quality.',
-      image: '/images/blog/compression-test.jpg',
-      date: 'March 22, 2025',
-      category: 'Technical Knowledge',
-      slug: '/blog/compressive-strength-testing',
-      status: 'published',
-      readTime: '2 Minute Read'
-    },
-    {
-      id: 'infrastructure-boom',
-      title: 'Tanzania\'s Infrastructure Boom: The Role of Quality Cement in Nation Building',
-      excerpt: 'Explore how quality cement is driving infrastructure development across Tanzania.',
-      image: '/images/blog/nyereredam.webp',
-      date: 'March 20, 2025',
-      category: 'Industry Insights',
-      slug: '/blog/tanzania-infrastructure-boom',
-      status: 'published',
-      readTime: '3 Minute Read'
-    },
-    {
-      id: 'monsoon-construction',
-      title: 'Rainy Season Construction Guide: Building with Cement in Wet Conditions',
-      excerpt: 'Essential tips for ensuring quality construction during Tanzania\'s rainy seasons.',
-      image: '/images/blog/monsoon.webp',
-      date: 'April 04, 2025',
-      category: 'Construction Best Practices',
-      slug: '/blog/monsoon-construction',
-      status: 'published',
-      readTime: '4 Minute Read'
-    }
-  ],
-  sw: [
-    {
-      id: 'building-your-dream-home',
-      title: 'Kujenga Nyumba ya Ndoto Yako kwa Saruji ya Nyati: Mwongozo wa Hatua kwa Hatua',
-      excerpt: 'Jifunze mchakato kamili wa ujenzi wa nyumba kutoka msingi hadi kumalizia na bidhaa za ubora za Saruji ya Nyati.',
-      image: '/images/blog/home.webp',
-      date: 'Aprili 3, 2025',
-      category: 'DIY & Ujenzi wa Nyumba',
-      slug: '/blog/building-your-dream-home',
-      status: 'published',
-      readTime: '5 Dakika za Kusoma'
-    },
-    {
-      id: 'understanding-cement-grades',
-      title: 'Kuelewa Daraja (Grade) za Saruji: Kuchagua Saruji ya Nyati Sahihi kwa Mradi Wako',
-      excerpt: 'Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina.',
-      image: '/images/blog/understanding-cement-grades.jpg',
-      date: 'Machi 28, 2025',
-      category: 'Ujuzi wa Kiufundi',
-      slug: '/blog/understanding-cement-grades',
-      status: 'published',
-      readTime: '3 Dakika za Kusoma'
-    },
-    {
-      id: 'water-cement-ratio',
-      title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
-      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
-      image: '/images/blog/water-cement-ratio.jpg',
-      date: 'Machi 26, 2025',
-      category: 'Ujuzi wa Kiufundi',
-      slug: '/blog/water-cement-ratio',
-      status: 'published',
-      readTime: '2 Dakika za Kusoma'
-    },
-    {
-      id: 'concrete-curing',
-      title: 'Utunzaji wa Zege (Curing): Mbinu Bora kwa Nguvu ya Juu',
-      excerpt: 'Kuwa mtaalamu wa sanaa ya utunzaji (kumwagilia) sahihi wa zege ili kupata nguvu bora na uimara katika miradi yako ya ujenzi.',
-      image: '/images/blog/concrete-curing.jpg',
-      date: 'Machi 24, 2025',
-      category: 'Mbinu Bora za Ujenzi',
-      slug: '/blog/concrete-curing',
-      status: 'published',
-      readTime: '1 Dakika za Kusoma'
-    },
-    {
-      id: 'compressive-strength',
-      title: 'Kwanini Nguvu ya Shinikizo la Saruji ni Muhimu: Viwango vya Upimaji vya Saruji ya Nyati',
-      excerpt: 'Elewa umuhimu wa upimaji wa nguvu za kushindilia na jinsi Nyati inavyohakikisha ubora endelevu.',
-      image: '/images/blog/compression-test.jpg',
-      date: 'Machi 22, 2025',
-      category: 'Ujuzi wa Kiufundi',
-      slug: '/blog/compressive-strength-testing',
-      status: 'published',
-      readTime: '2 Dakika za Kusoma'
-    },
-    {
-      id: 'infrastructure-boom',
-      title: 'Ukuaji wa Miundombinu Tanzania: Jukumu la Saruji Bora katika Ujenzi wa Taifa',
-      excerpt: 'Chunguza jinsi saruji bora inavyoendesha maendeleo ya miundombinu katika Tanzania.',
-      image: '/images/blog/nyereredam.webp',
-      date: 'Machi 20, 2025',
-      category: 'Ufahamu wa Tasnia',
-      slug: '/blog/tanzania-infrastructure-boom',
-      status: 'published',
-      readTime: '3 Dakika za Kusoma'
-    },
-    {
-      id: 'monsoon-construction',
-      title: 'Mwongozo wa Ujenzi kipindi cha Mvua: Kujenga na Saruji Wakati wa Msimu wa Mvua',
-      excerpt: 'Vidokezo muhimu vya kuhakikisha ujenzi bora wakati wa msimu wa mvua Tanzania.',
-      image: '/images/blog/monsoon.webp',
-      date: 'Aprili 04, 2025',
-      category: 'Mbinu Bora za Ujenzi',
-      slug: '/blog/monsoon-construction',
-      status: 'published',
-      readTime: '4 Dakika za Kusoma'
-    }
-  ]
-};
+// Posts are edited in the website admin (/admin/blog) and stored in
+// content/blog.json; built-in posts keep their hand-built pages.
+function localizePosts(language) {
+  return getBlogPosts().map((post) => ({
+    id: post.id,
+    title: pick(post, 'title', language),
+    excerpt: pick(post, 'excerpt', language),
+    image: post.image,
+    date: formatDate(post.date, language),
+    categoryId: post.category,
+    category: optionLabel(BLOG_CATEGORIES, post.category, language),
+    slug: `/blog/${post.slug || post.id}`,
+    status: 'published',
+    author: post.author,
+    readTime: post.readTime
+      ? language === 'sw' ? `Dakika ${post.readTime} za Kusoma` : `${post.readTime} Minute Read`
+      : '',
+  }));
+}
 
 export default function BlogPage() {
   const { language } = useLanguage();
@@ -271,7 +131,7 @@ export default function BlogPage() {
   // alarms from an async load that hasn't resolved yet)
   const translations = language === 'sw' ? blogSw : blogEn;
   const categories = categoriesData[language] || categoriesData.en;
-  const allPosts = allPostsData[language] || allPostsData.en;
+  const allPosts = localizePosts(language);
 
   // Reset selected category when language changes
   useEffect(() => {
@@ -297,7 +157,7 @@ export default function BlogPage() {
   // Filter posts based on selected category
   const filteredPosts = selectedCategory === 'All' 
     ? allPosts 
-    : allPosts.filter(post => post.category === selectedCategory);
+    : allPosts.filter(post => post.categoryId === selectedCategory);
     return (
     <div className="bg-gray-50">      
       {/* Hero Section */}
@@ -366,8 +226,8 @@ export default function BlogPage() {
               {categories.map(category => (
                 <button 
                   key={category.id}
-                  className={`${selectedCategory === category.name ? 'bg-nyati-orange text-white' : 'bg-gray-100 hover:bg-gray-200 text-gray-800'} px-6 py-2 text-sm font-medium whitespace-nowrap transition-colors`}
-                  onClick={() => setSelectedCategory(category.name)}
+                  className={`${selectedCategory === category.id ? 'bg-nyati-orange text-white' : 'bg-gray-100 hover:bg-gray-200 text-gray-800'} px-6 py-2 text-sm font-medium whitespace-nowrap transition-colors`}
+                  onClick={() => setSelectedCategory(category.id)}
                 >
                   {category.name}
                 </button>

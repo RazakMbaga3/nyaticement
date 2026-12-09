@@ -6,12 +6,28 @@ import Link from 'next/link'
 import { useLanguage } from '../../contexts/LanguageContext'
 import brochureEn from '../../translations/brochure-en.json'
 import brochureSw from '../../translations/brochure-sw.json'
+import { getDocuments, pick, formatDate, fileTypeLabel } from '@/app/lib/content'
+import { DOCUMENT_CATEGORIES, optionLabel } from '@/app/lib/content/collections'
+
+// Documents are edited in the website admin (/admin/documents). The first one
+// ticked "Main brochure" drives the big download button; the rest are listed.
+const documents = getDocuments()
+const mainBrochure = documents.find((d) => d.featured)
+const otherDocuments = documents.filter((d) => d !== mainBrochure)
+const BROCHURE_FILE = mainBrochure?.file || '/PDF/Brochure2026.pdf'
+
+const DOWNLOADS_COPY = {
+  en: { title: 'Downloads', intro: 'Other documents from Lake Cement.', download: 'Download' },
+  sw: { title: 'Nyaraka za Kupakua', intro: 'Nyaraka nyingine kutoka Lake Cement.', download: 'Pakua' },
+}
 
 export default function BrochurePage() {
   const { language } = useLanguage();
   // Page-specific translations, statically bundled (no client round-trip, no
   // build-time "missing" false alarms from an async load that hasn't resolved yet)
   const brochureTranslations = language === 'sw' ? brochureSw : brochureEn;
+  const lang = language === 'sw' ? 'sw' : 'en';
+  const downloadsCopy = DOWNLOADS_COPY[lang];
 
   return (
     <>
@@ -87,7 +103,7 @@ export default function BrochurePage() {
                   
                   {/* Download Button */}
                   <motion.a 
-                    href="/PDF/Brochure2026.pdf" 
+                    href={BROCHURE_FILE} 
                     download
                     className="inline-flex items-center justify-center bg-nyati-orange hover:bg-nyati-navy text-white px-8 py-4 text-lg font-medium transition-colors duration-300 w-full sm:w-auto"
                     whileHover={{ scale: 1.05 }}
@@ -104,6 +120,52 @@ export default function BrochurePage() {
           </div>
         </div>
       </section>
+      {otherDocuments.length > 0 && (
+        <section className="py-16 bg-white border-t border-gray-200" aria-labelledby="downloads-title">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="flex items-center gap-4 mb-3">
+                <div className="w-10 h-0.5 bg-nyati-orange" aria-hidden="true" />
+                <h2 id="downloads-title" className="text-2xl md:text-3xl font-bold text-nyati-navy">{downloadsCopy.title}</h2>
+              </div>
+              <p className="text-gray-600 mb-8">{downloadsCopy.intro}</p>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {otherDocuments.map((doc) => {
+                  const meta = [optionLabel(DOCUMENT_CATEGORIES, doc.category, lang), formatDate(doc.date, lang)].filter(Boolean)
+                  return (
+                    <li key={doc.id}>
+                      <a
+                        href={doc.file}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-start gap-4 h-full border border-gray-200 hover:border-nyati-orange p-5 transition-colors"
+                      >
+                        <span className="flex-shrink-0 w-12 h-12 bg-nyati-navy text-white text-xs font-bold flex items-center justify-center">
+                          {fileTypeLabel(doc.file)}
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block font-semibold text-nyati-navy group-hover:text-nyati-orange-dark transition-colors">
+                            {pick(doc, 'title', lang)}
+                          </span>
+                          {pick(doc, 'description', lang) && (
+                            <span className="block text-sm text-gray-600 mt-1">{pick(doc, 'description', lang)}</span>
+                          )}
+                          {meta.length > 0 && <span className="block text-xs text-gray-500 mt-2">{meta.join(' · ')}</span>}
+                        </span>
+                        <span className="sr-only">{downloadsCopy.download}</span>
+                        <svg aria-hidden="true" className="flex-shrink-0 h-5 w-5 text-nyati-navy mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                      </a>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          </div>
+        </section>
+      )}
+
         {/* Additional Resources Section */}
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">

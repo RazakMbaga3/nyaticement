@@ -5,6 +5,8 @@ import Image from 'next/image';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import SectionHeader from '@/app/components/ui/SectionHeader';
+import { getBlogPosts, pick, formatDate } from '@/app/lib/content';
+import { BLOG_CATEGORIES, optionLabel } from '@/app/lib/content/collections';
 
 interface PostContent {
   title: string;
@@ -22,66 +24,28 @@ interface FeaturedPost {
   slug: string;
 }
 
-// Importing only the latest 3 posts for the homepage with bilingual support
-const featuredPosts: FeaturedPost[] = [
-  {
-    id: 'understanding-cement-grades',
-    en: {
-      title: 'Understanding Cement Grades: Choosing the Right Nyati Cement for Your Project',
-      excerpt: 'Learn how to select the perfect cement grade for your specific construction needs with our comprehensive guide.',
-      date: 'March 28, 2025',
-      category: 'Technical Knowledge',
-      readTime: '3 Minute Read'
-    },
-    sw: {
-      title: 'Kuelewa Daraja (Grade) za Saruji: Kuchagua Saruji ya Nyati Sahihi kwa Mradi Wako',
-      excerpt: 'Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina.',
-      date: 'Machi 28, 2025',
-      category: 'Ujuzi wa Kiufundi',
-      readTime: '3 Dakika za Kusoma'
-    },
-    image: '/images/blog/understanding-cement-grades.jpg',
-    slug: '/blog/understanding-cement-grades'
-  },
-  {
-    id: 'monsoon-construction',
-    en: {
-      title: 'Rainy Season Construction Guide: Building with Cement in Wet Conditions',
-      excerpt: 'Essential tips for ensuring quality construction during Tanzania\'s rainy seasons.',
-      date: 'April 04, 2025',
-      category: 'Construction Best Practices',
-      readTime: '4 Minute Read'
-    },
-    sw: {
-      title: 'Mwongozo wa Ujenzi kwa Saruji Wakati wa Misimu ya Mvua',
-      excerpt: 'Vidokezo muhimu vya kuhakikisha ujenzi bora wakati wa misimu ya mvua ya Tanzania.',
-      date: 'Aprili 04, 2025',
-      category: 'Mbinu Bora za Ujenzi',
-      readTime: '4 Dakika za Kusoma'
-    },
-    image: '/images/blog/monsoon.webp',
-    slug: '/blog/monsoon-construction'
-  },
-  {
-    id: 'infrastructure-boom',
-    en: {
-      title: 'Tanzania\'s Infrastructure Boom: The Role of Quality Cement in Nation Building',
-      excerpt: 'Explore how quality cement is driving infrastructure development across Tanzania.',
-      date: 'March 20, 2025',
-      category: 'Industry Insights',
-      readTime: '3 Minute Read'
-    },
-    sw: {
-      title: 'Maendeleo ya Miundombinu ya Tanzania: Jukumu la Saruji Bora katika Ujenzi wa Taifa',
-      excerpt: 'Chunguza jinsi saruji bora inavyoendesha maendeleo ya miundombinu nchini Tanzania.',
-      date: 'Machi 20, 2025',
-      category: 'Ufahamu wa Tasnia',
-      readTime: '3 Dakika za Kusoma'
-    },
-    image: '/images/blog/nyereredam.webp',
-    slug: '/blog/tanzania-infrastructure-boom'
-  }
-];
+// The latest three published posts from the blog (edited in /admin/blog).
+function toContent(post: any, lang: 'en' | 'sw'): PostContent {
+  return {
+    title: pick(post, 'title', lang),
+    excerpt: pick(post, 'excerpt', lang),
+    date: formatDate(post.date, lang),
+    category: optionLabel(BLOG_CATEGORIES, post.category, lang),
+    readTime: post.readTime
+      ? lang === 'sw' ? `Dakika ${post.readTime} za Kusoma` : `${post.readTime} Minute Read`
+      : '',
+  };
+}
+
+const featuredPosts: FeaturedPost[] = getBlogPosts()
+  .slice(0, 3)
+  .map((post: any) => ({
+    id: post.id,
+    en: toContent(post, 'en'),
+    sw: toContent(post, 'sw'),
+    image: post.image,
+    slug: `/blog/${post.slug || post.id}`,
+  }));
 
 // Blog post categories with their respective colors
 const categories = [

@@ -20,6 +20,11 @@ export default function ClientLayout({ children }) {
   // Category listings (/news/company, /news/csr, /news/products) do not, so
   // they must keep the global one.
   const isNewsArticlePage = !!pathname && /^\/news\/\d+\/?$/.test(pathname);
+
+  // The content admin has its own full-screen layout.
+  if (pathname && (pathname === '/admin' || pathname.startsWith('/admin/'))) {
+    return <>{children}</>;
+  }
   
   return (
     <>

@@ -7,6 +7,7 @@ import { useLanguage } from '@/app/contexts/LanguageContext'
 import { useTranslations } from '@/app/hooks/useTranslations'
 import careersEn from '../translations/careers-en.json'
 import careersSw from '../translations/careers-sw.json'
+import JobOpenings from './JobOpenings'
 
 // Animation variants
 const containerVariants = {
@@ -393,7 +394,9 @@ export default function CareersPage() {
                         }
                       </div>
                     </motion.div>
-                  </div>                  {/* CTA Section - Matching the original design with image */}
+                  </div>
+                  <JobOpenings />
+                  {/* CTA Section - Matching the original design with image */}
                   <motion.section
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}

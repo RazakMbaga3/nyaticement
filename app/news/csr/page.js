@@ -6,6 +6,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import Newsletter from '@/app/components/ui/Newsletter';
 import { useLanguage } from '@/app/contexts/LanguageContext';
 import { useTranslations } from '@/app/hooks/useTranslations';
+import { newsArticles } from '../newsData';
 import csrEn from '../../translations/csr-en.json';
 import csrSw from '../../translations/csr-sw.json';
 import homeEn from '../../translations/home-sections-en.json';
@@ -20,7 +21,7 @@ const csrPillars = [
 ];
 
 // Mock data for CSR news with translation support
-const csrNewsArticles = [
+const curatedCsrArticles = [
   {
     id: 3,
     titles: {
@@ -53,8 +54,27 @@ const csrNewsArticles = [
     pillar: "health",
     link: "https://www.michuzi.co.tz/2017/05/lake-cement-yachangia-damu-katika.html"
   },
-  // ...more articles with similar structure
 ];
+
+// CSR articles published through the admin (category "csr") are added after
+// the curated ones above, linking to their own /news/<id> page.
+const PILLAR_IDS = csrPillars.map((p) => p.id);
+const curatedIds = new Set(curatedCsrArticles.map((a) => a.id));
+const csrNewsArticles = [
+  ...curatedCsrArticles,
+  ...newsArticles
+    .filter((a) => a.category === 'csr' && !curatedIds.has(a.id))
+    .map((a) => ({
+      id: a.id,
+      titles: { en: a.title, sw: a.title_sw || a.title },
+      excerpts: { en: a.excerpt, sw: a.excerpt_sw || a.excerpt },
+      date: a.date,
+      image: a.mainImage,
+      category: 'csr',
+      pillar: PILLAR_IDS.includes(a.pillar) ? a.pillar : 'community',
+      featured: !!a.featured,
+    })),
+].sort((a, b) => String(b.date).localeCompare(String(a.date)));
 
 // Define animation variants
 const containerVariants = {
