@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import { useLanguage } from '@/app/contexts/LanguageContext';
+import SectionHeader from '@/app/components/ui/SectionHeader';
 import distributionEn from '../translations/distribution-en.json';
 import distributionSw from '../translations/distribution-sw.json';
 
@@ -130,21 +131,22 @@ export default function DistributionForm() {
   return (
     <div className="bg-gray-50">
       {/* Hero Section */}
-      <section className="relative min-h-[55vh] lg:min-h-[60vh] overflow-hidden bg-nyati-navy">
+      <section className="relative min-h-[55vh] lg:min-h-[60vh] flex items-end overflow-hidden bg-nyati-navy">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/distribution/driver.jpg"
             alt="Distribution Network"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-nyati-navy/80 via-transparent to-transparent"></div>
         </div>
 
-        <div className="container mx-auto px-4 h-full relative z-10">
-          <div className="flex flex-col justify-end h-full max-w-4xl pt-12 lg:pt-16 pb-14">
+        <div className="container mx-auto px-4 relative z-10 w-full">
+          <div className="flex flex-col justify-end max-w-4xl pt-24 lg:pt-28 pb-14">
             {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"
@@ -166,18 +168,28 @@ export default function DistributionForm() {
               {pt('distributionPage.hero.description')}
             </motion.p>
 
-            {/* Key Metrics */}
-            <motion.div
-              className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6"
+            {/* Key facts — each figure is stated elsewhere on the site:
+                4 products (products page), 3 packaging options (50 kg bags,
+                1.5 t jumbo bags, bulk tankers), 3 regional sales teams
+                (contact page). */}
+            <motion.dl
+              className="grid grid-cols-3 max-w-2xl border border-white/15 divide-x divide-white/15"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <div className="bg-nyati-navy border border-white/10 p-4">
-                <div className="text-nyati-orange text-2xl font-bold mb-1">{pt('distributionPage.hero.stats.support')}</div>
-                <div className="text-white text-sm">{pt('distributionPage.hero.stats.supportText')}</div>
-              </div>
-            </motion.div>
+              {['products', 'packaging', 'salesTeams'].map((key) => (
+                // Label first in the DOM (dt before dd), figure shown on top.
+                <div key={key} className="flex flex-col-reverse justify-end bg-nyati-navy/60 p-4 md:p-5">
+                  <dt className="text-white/80 text-xs md:text-sm leading-snug">
+                    {pt(`distributionPage.hero.stats.${key}Text`)}
+                  </dt>
+                  <dd className="text-nyati-orange text-3xl md:text-4xl font-black leading-none mb-2">
+                    {pt(`distributionPage.hero.stats.${key}`)}
+                  </dd>
+                </div>
+              ))}
+            </motion.dl>
           </div>
         </div>
       </section>
@@ -185,7 +197,7 @@ export default function DistributionForm() {
       <div className="bg-white py-2 border-b border-gray-200">
         <div className="container mx-auto px-4 flex items-center">
           <div className="flex items-center text-nyati-navy font-medium">
-            <span className="mr-2 font-bold">{pt('distributionPage.hotline.title')}</span>
+            <span className="mr-2 font-bold">{pt('distributionPage.hotline.title')}:</span>
             <Image 
               src="/images/telephone (2).png" 
               alt="Phone" 
@@ -198,18 +210,20 @@ export default function DistributionForm() {
         </div>
       </div>
 
-      <div className="container mx-auto px-4 max-w-6xl py-4">
+      <div className="container mx-auto px-4 max-w-6xl py-12 md:py-16">
         <div className="grid md:grid-cols-2 gap-6">          {/* Distribution Section */}
           <motion.div
             initial="hidden"
             animate="visible"
             variants={slideUp}
-            className="bg-white p-4"
+            className="bg-white p-6 border border-gray-200"
           >
-            <h2 className="text-2xl md:text-3xl font-black mb-2 text-nyati-navy">{pt('distributionPage.form.title')}</h2>
-            <p className="text-sm text-gray-700 mb-3">
-              {pt('distributionPage.form.subtitle')}
-            </p>
+            <SectionHeader
+              eyebrow={pt('distributionPage.form.eyebrow')}
+              title={pt('distributionPage.form.title')}
+              intro={pt('distributionPage.form.subtitle')}
+              className="!mb-6 !pb-6"
+            />
             
             {submitStatus && (
               <div className={`mb-3 p-2 text-sm border ${submitStatus.success ? 'bg-green-50 border-green-200 text-green-800' : 'bg-red-50 border-red-200 text-red-800'}`}>
@@ -347,9 +361,13 @@ export default function DistributionForm() {
             initial="hidden"
             animate="visible"
             variants={slideUp}
-            className="bg-white p-4"
+            className="bg-white p-6 border border-gray-200"
           >
-            <h2 className="text-2xl md:text-3xl font-black mb-2 text-nyati-navy">{pt('distributionPage.service.title')}</h2>
+            <SectionHeader
+              eyebrow={pt('distributionPage.service.eyebrow')}
+              title={pt('distributionPage.service.title')}
+              className="!mb-6 !pb-6"
+            />
             
             <div className="grid grid-cols-1 gap-4">              <div className="bg-gray-50 p-3 border border-gray-200">
                 <p className="text-sm text-gray-700">
@@ -381,14 +399,15 @@ export default function DistributionForm() {
                     src="/images/distribution/fundis.jpg" 
                     alt="Technical Seminar" 
                     fill
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover"
-                  />                  <div className="absolute bottom-0 left-0 right-0 bg-nyati-orange text-white p-2 text-center text-sm font-medium">
+                  />                  <div className="absolute bottom-0 left-0 right-0 bg-nyati-orange text-nyati-navy px-3 py-2 text-sm font-semibold">
                     {pageTranslations && 
                      pageTranslations.distributionPage && 
                      pageTranslations.distributionPage.service && 
                      pageTranslations.distributionPage.service.seminarCaption 
                       ? pageTranslations.distributionPage.service.seminarCaption 
-                      : "WE CONDUCT TECHNICAL SEMINARS FOR MASONS AND BLOCKMAKERS"}
+                      : "We conduct technical seminars for masons and block makers"}
                   </div>
                 </div>
               </div>

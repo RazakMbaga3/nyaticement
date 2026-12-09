@@ -13,10 +13,10 @@
     "intro": {
       "title": "Mtazamo Wetu wa",
       "highlight": "Mazingira",
-      "text": "Kwa saruji ya nyati tumedhamiria kufanya mazingira yetu kuwa safi, kijani kibichi na yenye afya. tumeanzisha teknolojia na michakato inayopunguza uzalishaji taka na kelele. msingi wa juhudi zetu zote ni sera endelevu na mazingira."
+      "text": "Katika Lake Cement, tumedhamiria kufanya mazingira yetu kuwa safi, ya kijani na yenye afya zaidi. Tumeanzisha teknolojia na michakato inayopunguza uzalishaji wa hewa chafu, taka na kelele. Msingi wa juhudi zetu zote ni Sera yetu ya Uendelevu na Mazingira."
     },
     "policy": {
-      "title": "SERA ENDELEVU NA MAZINGIRA",
+      "title": "Sera Endelevu na Mazingira",
       "cards": [
         {
           "number": "01",
@@ -44,16 +44,16 @@
       "items": [
         {
           
-          "title": "Kinu cha Kusaga cha roller wima",
+          "title": "Kinu cha Kusaga cha Rola Wima",
           "text": "Mbadala wa ufanisi wa nishati kwa vinu vya kawaida vya mpira, vinavyotumika kusaga malighafi, kupunguza matumizi ya nishati kwa kiasi kikubwa."
         },
         {
-          "title": "Surface Miners",
+          "title": "Mashine za Uchimbaji wa Juu (Surface Miners)",
           "text": "Hutumiwa kwa uchimbaji wa mawe bila kulipua, kupunguza kelele na uchafuzi wa vumbi kwa mazingira yenye afya."
         },
         {
           "title": "Mtambo wa Kuchoma wa Kitanda-Majimaji (FBC)",
-          "text": "Huimarisha kiwanda chetu kwa utoaji wa chini wa oksidi za nitriki na salfa, kuimarisha ubora wa hewa."
+          "text": "Huzalisha umeme kwa kiwanda chetu kwa utoaji mdogo wa oksidi za naitrojeni na salfa, hivyo kuboresha ubora wa hewa."
         }
       ]
     },
@@ -75,7 +75,7 @@
       "items": [
         {
           "title": "Uzalishaji wa chini wa gesi chafu",
-          "text": "Imeundwa na vichujio vya mifuko katika sehemu zote za uhamishaji na matumizi mahususi ya vidhibiti vya kielektroniki ili kupunguza uzalishaji"
+          "text": "Imeundwa na vichujio vya mifuko katika sehemu zote za uhamishaji na matumizi mahususi ya vichujio vya kielektrostatiki (ESP) ili kupunguza uzalishaji wa hewa chafu."
         },
         {
           "title": "Ununuzi kutoka vyanzo vya ndani",

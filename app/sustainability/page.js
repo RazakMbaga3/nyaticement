@@ -2,196 +2,85 @@
 
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
-import { useTranslations } from '@/app/hooks/useTranslations';
 import { useLanguage } from '@/app/contexts/LanguageContext';
+import SectionHeader from '@/app/components/ui/SectionHeader';
 import sustainabilityEn from '../translations/sustainability-en.json';
 import sustainabilitySw from '../translations/sustainability-sw.json';
 
-// Animation variants
-const fadeIn = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { duration: 0.8 } }
+const reveal = {
+  initial: { opacity: 0, y: 16 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, margin: '-60px' },
+  transition: { duration: 0.45, ease: 'easeOut' },
 };
 
-const slideUp = {
-  hidden: { y: 30, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.6, ease: "easeOut" } }
-};
+/** Minor sub-heading: orange rule, left-aligned title, hairline to the edge. */
+const SubHeading = ({ children }) => (
+  <div className="flex items-center gap-4 mb-8">
+    <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+    <h2 className="text-xl md:text-2xl font-bold mb-0 text-nyati-navy">{children}</h2>
+    <span className="h-px flex-1 bg-gray-200" aria-hidden="true" />
+  </div>
+);
 
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.15
-    }
-  }
-};
+/** Compact list row with a square thumbnail. */
+const ImageRow = ({ item }) => (
+  <div className="p-5 flex items-start gap-4">
+    <div className="w-14 h-14 relative shrink-0 overflow-hidden border-b-2 border-nyati-green">
+      <Image src={item.icon} alt="" fill sizes="56px" className="object-cover" />
+    </div>
+    <div className="min-w-0">
+      <h3 className="font-bold text-base text-nyati-navy mb-1">{item.title}</h3>
+      <p className="text-sm text-nyati-dark-grey leading-relaxed mb-0">{item.text}</p>
+    </div>
+  </div>
+);
 
-const cardVariant = {
-  hidden: { opacity: 0, y: 20 },
-  visible: { 
-    opacity: 1, 
-    y: 0,
-    transition: { 
-      duration: 0.5,
-      ease: "easeOut" 
-    }
-  },
-  hover: { 
-    y: -5, 
-    boxShadow: "0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05)",
-    transition: { 
-      duration: 0.3 
-    }
-  }
-};
+const TECH_IMAGES = ['/images/sustainability/sus_img1.jpg', '/images/sustainability/sus_img2.jpg', '/images/sustainability/sus_img3.jpg'];
+const ENERGY_IMAGES = ['/images/sustainability/sus_img4.jpg', '/images/sustainability/sus_img5.jpg'];
+const INITIATIVE_IMAGES = ['/images/sustainability/sus_img6.jpg', '/images/sustainability/sus_img7.jpg'];
 
-// Fixed heading component to properly position the underline
-const SectionHeading = ({ children, accent = false }) => {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1,
-  });
-  
-  return (
-    <motion.div 
-      ref={ref}
-      initial="hidden"
-      animate={inView ? "visible" : "hidden"}
-      variants={slideUp}
-      className="relative inline-block mx-auto text-center mb-2"
-    >
-      <h2 className={`text-2xl text-center md:text-3xl font-bold
-        ${accent ? 'text-nyati-orange' : 'text-nyati-navy'}`}
-      >
-        {children}
-      </h2>
-    </motion.div>
-  );
-};
+const withImages = (items, images) => items.map((item, i) => ({ ...item, icon: images[i] }));
 
 export default function SustainabilityPage() {
-  // Get language context
   const { language } = useLanguage();
-  const { t } = useTranslations();
-  
+
   // Page-specific translations, statically bundled (no client round-trip, no
   // build-time "missing" false alarms from an async load that hasn't resolved yet)
-  const pageTranslations = language === 'sw' ? sustainabilitySw : sustainabilityEn;
+  const s = (language === 'sw' ? sustainabilitySw : sustainabilityEn).sustainabilityPage;
 
-  // Helper function to get page translations
-  const pt = (key) => {
-    if (!key || !pageTranslations) {
-      return key; // Return the key if it's empty or if there are no translations
-    }
-    
-    // Handle nested keys (e.g., 'sustainabilityPage.hero.title')
-    const keys = key.split('.');
-    let value = pageTranslations;
-    
-    for (const k of keys) {
-      if (value && typeof value === 'object' && k in value) {
-        value = value[k];
-      } else {
-        console.warn(`Translation key not found: ${key}`);
-        return key; // Return the key if not found
-      }
-    }
-    
-    return value === null || value === undefined ? key : value;
-  };
-  // Policy cards data - from translations
-  const policyCards = [
-    {
-      number: '01',
-      title: pt('sustainabilityPage.policy.cards.0.title') || 'Minimizing Environmental Impact',
-      text: pt('sustainabilityPage.policy.cards.0.text') || 'We are committed to efficient use of natural resources, energy, plant and equipment to reduce our ecological footprint.'
-    },
-    {
-      number: '02',
-      title: pt('sustainabilityPage.policy.cards.1.title') || 'Promoting A Cleaner Environment',
-      text: pt('sustainabilityPage.policy.cards.1.text') || 'Our operations focus on reducing emissions, noise, waste, and greenhouse gases to create a clean, green, and healthy environment.'
-    }
-  ];
-  // Technology features data - from translations
-  const pioneeringTechnologies = [
-    {
-      icon: '/images/sustainability/sus_img1.jpg',
-      title: pt('sustainabilityPage.technologies.items.0.title') || 'Vertical Roller Mill',
-      text: pt('sustainabilityPage.technologies.items.0.text') || 'An energy-efficient alternative to conventional ball mills, used for grinding raw materials, reducing energy consumption significantly.'
-    },
-    {
-      icon: '/images/sustainability/sus_img2.jpg',
-      title: pt('sustainabilityPage.technologies.items.1.title') || 'Surface Miners',
-      text: pt('sustainabilityPage.technologies.items.1.text') || 'Utilized for limestone mining without blasting, minimizing noise and dust pollution for a healthier environment.'
-    },
-    {
-      icon: '/images/sustainability/sus_img3.jpg',
-      title: pt('sustainabilityPage.technologies.items.2.title') || 'Fluidised Bed Combustion (FBC) Boiler',
-      text: pt('sustainabilityPage.technologies.items.2.text') || 'Powers our plant with low emissions of nitric and sulphur oxides, enhancing air quality.'
-    }
-  ];
-  const energyEfficientSolutions = [
-    {
-      icon: '/images/sustainability/sus_img4.jpg',
-      title: pt('sustainabilityPage.energy.items.0.title') || 'Pyro Section with Grate Cooler',
-      text: pt('sustainabilityPage.energy.items.0.text') || 'Features a static first grate for optimal heat energy utilization, improving overall efficiency.'
-    },
-    {
-      icon: '/images/sustainability/sus_img5.jpg',
-      title: pt('sustainabilityPage.energy.items.1.title') || 'Five-Stage Preheater with Pre-calciner',
-      text: pt('sustainabilityPage.energy.items.1.text') || 'Enhances fuel combustion and delivers significant energy savings across our operations.'
-    }
-  ];
-
-  const otherInitiatives = [
-    {
-      icon: '/images/sustainability/sus_img6.jpg',
-      title: pt('sustainabilityPage.initiatives.items.0.title') || 'Lower Emissions',
-      text: pt('sustainabilityPage.initiatives.items.0.text') || 'Equipped with bag filters at all transfer points and selective use of electrostatic precipitators to minimize emissions.'
-    },
-    {
-      icon: '/images/sustainability/sus_img7.jpg',
-      title: pt('sustainabilityPage.initiatives.items.1.title') || 'Local Sourcing',
-      text: pt('sustainabilityPage.initiatives.items.1.text') || 'Sourcing coal from Songea reduces import costs and keeps our carbon footprint low, supporting local economies.'
-    }
-  ];
-
-  // Section refs for animations
-  const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [policyRef, policyInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [techRef, techInView] = useInView({ triggerOnce: true, threshold: 0.1 });
+  const pioneeringTechnologies = withImages(s.technologies.items, TECH_IMAGES);
+  const energyEfficientSolutions = withImages(s.energy.items, ENERGY_IMAGES);
+  const otherInitiatives = withImages(s.initiatives.items, INITIATIVE_IMAGES);
 
   return (
-    <div className="bg-gray-50">
+    <div className="bg-white">
       {/* Hero Section */}
       <section className="relative min-h-[55vh] lg:min-h-[60vh] overflow-hidden bg-nyati-navy">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/sustainability/banner2.jpg"
+            src="/images/sustainability/banner1.jpg"
             alt="Sustainability at Nyati Cement"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-nyati-navy/80 via-transparent to-transparent"></div>
         </div>
 
-        <div className="container mx-auto px-4 h-full relative z-10">
+        <div className="container mx-auto px-4 max-w-7xl h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pt-12 lg:pt-16 pb-14">
-            {/* Hero Title & Content */}
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              {pt('sustainabilityPage.hero.title')}
+              {s.hero.title}
               <br />
-              <span className="text-nyati-orange">{pt('sustainabilityPage.hero.highlight')}</span> {pt('sustainabilityPage.hero.titleEnd')}
+              <span className="text-nyati-orange">{s.hero.highlight}</span> {s.hero.titleEnd}
             </motion.h1>
 
             <motion.p
@@ -200,218 +89,130 @@ export default function SustainabilityPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.15 }}
             >
-              {pt('sustainabilityPage.hero.description')}
+              {s.hero.description}
             </motion.p>
           </div>
         </div>
       </section>
 
-      <div className="container mx-auto px-4 max-w-7xl py-12">
-        {/* Introduction Section - More compact */}        <motion.div 
-          ref={policyRef}
-          initial="hidden"
-          animate={policyInView ? "visible" : "hidden"}
-          variants={slideUp}
-          className="mb-12 max-w-3xl mx-auto text-center"
-        >
-          <h2 className="text-2xl md:text-3xl font-bold text-nyati-navy mb-4">
-            {pt('sustainabilityPage.intro.title')} <span className="text-nyati-orange">{pt('sustainabilityPage.intro.highlight')}</span>
-          </h2>
-          <p className="text-base text-nyati-dark-grey leading-relaxed">
-            {pt('sustainabilityPage.intro.text')}
-          </p>
-        </motion.div>
+      {/* Introduction + Policy */}
+      <section className="py-16 md:py-20">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <SectionHeader
+            eyebrow={s.hero.breadcrumb.sustainability}
+            title={
+              <>
+                {s.intro.title} <span className="text-nyati-orange-dark">{s.intro.highlight}</span>
+              </>
+            }
+            intro={s.intro.text}
+          />
 
-        {/* Policy Section */}
-        <motion.section 
-          variants={staggerContainer}
-          className="mb-12"
-        >
-          {/* Centered Policy Header */}
-          <motion.div
-            variants={fadeIn}
-            className="text-center mb-4"
-          >
-            <h2 className="text-2xl font-bold mb-2">
-              <span className="text-nyati-orange">{pt('sustainabilityPage.policy.title')}</span>
-            </h2>
-          </motion.div>
-          
-          <div className="grid md:grid-cols-2 gap-6">
-            {policyCards.map((card, index) => (
+          <SubHeading>{s.policy.title}</SubHeading>
+
+          <div className="grid md:grid-cols-2 gap-4 md:gap-6">
+            {s.policy.cards.map((card, index) => (
               <motion.div
                 key={index}
-                variants={cardVariant}
-                whileHover="hover"
-                className="bg-nyati-navy overflow-hidden h-full transition-all duration-300 border-l-4 border-nyati-orange"
+                {...reveal}
+                transition={{ ...reveal.transition, delay: index * 0.08 }}
+                className="bg-nyati-navy border-l-4 border-nyati-orange p-6"
               >
-                <div className="p-6">
-                  <div className="inline-block text-2xl font-bold text-nyati-light-grey mb-3">
-                    {card.number}
-                  </div>
-                  <h3 className="text-xl font-bold text-nyati-light-grey mb-2">
-                    {card.title}
-                  </h3>
-                  <p className="text-nyati-light-grey">
-                    {card.text}
-                  </p>
-                </div>
+                <div className="text-2xl font-bold text-nyati-orange mb-3 tabular-nums">{card.number}</div>
+                <h3 className="text-xl font-bold text-white mb-2">{card.title}</h3>
+                <p className="text-white/80 leading-relaxed mb-0">{card.text}</p>
               </motion.div>
             ))}
           </div>
-        </motion.section>
+        </div>
+      </section>
 
-        {/* Infographic and Commitment Section - More compact */}
-        <motion.section 
-          variants={staggerContainer}
-          className="mb-12"
-        >
-          <div className="bg-white border border-gray-200 overflow-hidden">
-            <div className="grid md:grid-cols-2 gap-0">
-              {/* Sustainability Measures - Left Column */}              <motion.div 
-                variants={cardVariant}
+      {/* Measures + Commitment */}
+      <section className="py-16 md:py-20 bg-gray-50 border-y border-gray-200">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="grid md:grid-cols-2 border border-gray-200 bg-white">
+            <motion.div {...reveal} className="p-6 md:p-8">
+              <h2 className="text-xl md:text-2xl font-bold mb-3 text-nyati-navy">{s.sustainability.title}</h2>
+              <p className="text-nyati-dark-grey leading-relaxed mb-6">{s.sustainability.text}</p>
+              <div className="relative h-64">
+                <Image
+                  src="/images/sustainability/sustinfo.png"
+                  alt="Sustainability Infographic"
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-contain"
+                />
+              </div>
+            </motion.div>
+
+            <motion.div
+              {...reveal}
+              transition={{ ...reveal.transition, delay: 0.1 }}
+              className="bg-nyati-green/5 p-6 md:p-8 flex flex-col justify-center border-t md:border-t-0 md:border-l border-gray-200"
+            >
+              <h2 className="text-xl md:text-2xl font-bold mb-4 text-nyati-navy">{s.commitment.title}</h2>
+              <div className="mb-5 relative h-56 overflow-hidden">
+                <Image
+                  src="/images/news/env.webp"
+                  alt="Environmental Initiative"
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <blockquote className="border-l-4 border-nyati-green pl-4 m-0">
+                <p className="text-nyati-dark-grey italic mb-2">{s.commitment.quote}</p>
+                <footer className="font-bold text-nyati-navy text-sm">{s.commitment.attribution}</footer>
+              </blockquote>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Technologies */}
+      <section className="py-16 md:py-20">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <SectionHeader title={s.technologies.title} />
+
+          <div className="grid md:grid-cols-3 border border-gray-200 divide-y md:divide-y-0 md:divide-x divide-gray-200 mb-16">
+            {pioneeringTechnologies.map((tech, index) => (
+              <motion.div
+                key={index}
+                {...reveal}
+                transition={{ ...reveal.transition, delay: index * 0.06 }}
                 className="p-6"
               >
-                <h3 className="text-xl font-bold mb-3 text-nyati-navy">{pt('sustainabilityPage.sustainability.title')}</h3>
-                <p className="text-nyati-dark-grey mb-4">
-                  {pt('sustainabilityPage.sustainability.text')}
-                </p>
-                <div className="relative h-64">
-                  <Image 
-                    src="/images/sustainability/sustinfo.png" 
-                    alt="Sustainability Infographic" 
-                    fill
-                    className="object-contain"
-                  />
+                {/* Source photos are ~200px, so they stay thumbnail-sized */}
+                <div className="relative w-16 h-16 overflow-hidden border-b-2 border-nyati-green mb-4">
+                  <Image src={tech.icon} alt="" fill sizes="64px" className="object-cover" />
                 </div>
+                <h3 className="font-bold text-lg text-nyati-navy mb-2">{tech.title}</h3>
+                <p className="text-sm text-nyati-dark-grey leading-relaxed mb-0">{tech.text}</p>
               </motion.div>
-              
-              {/* Director - Right Column */}
-              <motion.div 
-                variants={cardVariant}
-                className="bg-nyati-green/5 p-6 flex flex-col justify-center"
-              >
-                <h3 className="text-xl font-bold mb-3 text-nyati-navy">{pt('sustainabilityPage.commitment.title')}</h3>
-                <div className="mb-4 relative h-56 overflow-hidden">
-                  <Image 
-                    src="/images/news/env.webp" 
-                    alt="Environmental Initiative" 
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <p className="text-nyati-dark-grey italic text-sm">
-                  {pt('sustainabilityPage.commitment.quote')}
-                </p>
-                <p className="font-bold text-nyati-navy mt-2 text-sm">
-                  {pt('sustainabilityPage.commitment.attribution')}
-                </p>
-              </motion.div>
-            </div>
-          </div>
-        </motion.section>
-
-        {/* Technologies Section - Completely redesigned */}
-        <motion.section 
-          ref={techRef}
-          initial="hidden"
-          animate={techInView ? "visible" : "hidden"}
-          variants={fadeIn}
-          className="mb-12"
-        >          <SectionHeading>
-            {pt('sustainabilityPage.technologies.title')}
-          </SectionHeading>
-          
-          {/* New tech layout - more professional */}
-          <div className="bg-white border border-gray-200 overflow-hidden mb-10">
-            <div className="grid md:grid-cols-3 gap-0 divide-x divide-gray-100">
-              {pioneeringTechnologies.map((tech, index) => (
-                <motion.div 
-                  key={index} 
-                  variants={cardVariant}
-                  className="p-6 flex flex-col h-full hover:bg-gray-50 transition-colors duration-200"
-                >
-                  <div className="flex items-center mb-4">
-                    <div className="w-12 h-12 relative mr-3 flex-shrink-0 overflow-hidden">
-                      <Image 
-                        src={tech.icon} 
-                        alt={tech.title} 
-                        fill
-                        className="object-cover"
-                      />
-                    </div>
-                    <h3 className="font-bold text-lg text-nyati-navy">{tech.title}</h3>
-                  </div>
-                  <p className="text-sm text-nyati-dark-grey">{tech.text}</p>
-                </motion.div>
-              ))}
-            </div>
+            ))}
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
-            <div>              <SectionHeading>
-                {pt('sustainabilityPage.energy.title')}
-              </SectionHeading>
-              
-              <div className="bg-white border border-gray-200 overflow-hidden">
-                <div className="divide-y divide-gray-100">
-                  {energyEfficientSolutions.map((solution, index) => (
-                    <motion.div 
-                      key={index} 
-                      variants={cardVariant}
-                      className="p-5 flex items-center hover:bg-gray-50 transition-colors duration-200"
-                    >
-                      <div className="w-12 h-12 relative mr-4 flex-shrink-0 overflow-hidden">
-                        <Image 
-                          src={solution.icon} 
-                          alt={solution.title} 
-                          fill
-                          className="object-cover"
-                        />
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-base text-nyati-navy mb-1">{solution.title}</h3>
-                        <p className="text-sm text-nyati-dark-grey">{solution.text}</p>
-                      </div>
-                    </motion.div>
-                  ))}
-                </div>
+          <div className="grid md:grid-cols-2 gap-12 md:gap-8">
+            <motion.div {...reveal}>
+              <SubHeading>{s.energy.title}</SubHeading>
+              <div className="border border-gray-200 divide-y divide-gray-200">
+                {energyEfficientSolutions.map((item, index) => (
+                  <ImageRow key={index} item={item} />
+                ))}
               </div>
-            </div>
-            
-            <div>              <SectionHeading>
-                {pt('sustainabilityPage.initiatives.title')}
-              </SectionHeading>
-              
-              <div className="bg-white border border-gray-200 overflow-hidden">
-                <div className="divide-y divide-gray-100">
-                  {otherInitiatives.map((initiative, index) => (
-                    <motion.div 
-                      key={index} 
-                      variants={cardVariant}
-                      className="p-5 flex items-center hover:bg-gray-50 transition-colors duration-200"
-                    >
-                      <div className="w-12 h-12 relative mr-4 flex-shrink-0 overflow-hidden">
-                        <Image 
-                          src={initiative.icon} 
-                          alt={initiative.title} 
-                          fill
-                          className="object-cover"
-                        />
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-base text-nyati-navy mb-1">{initiative.title}</h3>
-                        <p className="text-sm text-nyati-dark-grey">{initiative.text}</p>
-                      </div>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </motion.section>
+            </motion.div>
 
-      </div>
+            <motion.div {...reveal} transition={{ ...reveal.transition, delay: 0.1 }}>
+              <SubHeading>{s.initiatives.title}</SubHeading>
+              <div className="border border-gray-200 divide-y divide-gray-200">
+                {otherInitiatives.map((item, index) => (
+                  <ImageRow key={index} item={item} />
+                ))}
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

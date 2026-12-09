@@ -9,16 +9,20 @@
         "distribution": "Usambazaji"
       },
       "stats": {
-        "support": "24/7",
-        "supportText": "Msaada"
+        "products": "4",
+        "productsText": "Bidhaa za saruji",
+        "packaging": "3",
+        "packagingText": "Aina za ufungashaji",
+        "salesTeams": "3",
+        "salesTeamsText": "Timu za mauzo za kanda"
       }
     },
     "hotline": {
-      "title": "SIMU YA DHARURA",
-      "number": "+255 65 8888999"
+      "title": "Simu ya Huduma",
+      "number": "+255 658 888 999"
     },
     "form": {
-      "title": "USAMBAZAJI",
+      "title": "Kuwa Msambazaji",
       "subtitle": "Kama unapenda kuwa sehemu ya hadithi ya ukuaji wa Tanzania kama mfanyabiashara wa Nyati, tafadhali jaza maelezo haya.",
       "success": "Maombi yako yamewasilishwa kwa mafanikio! Tutawasiliana nawe hivi karibuni.",
       "error": "Kulikuwa na hitilafu katika kuwasilisha maombi yako. Tafadhali jaribu tena baadaye.",
@@ -36,15 +40,17 @@
         "submit": "Wasilisha",
         "submitting": "Inawasilisha...",
         "reset": "Futa"
-      }
+      },
+      "eyebrow": "Usambazaji"
     },
     "service": {
-      "title": "HUDUMA",
+      "title": "Huduma na Msaada wa Kiufundi",
       "points": [
-        "Tunatoa usaidizi wa kiufundi kwa wateja kuhusu masuala yanayohusiana na usanifu, miundo na uhandisi wa jumla wa umma.",
-        "Tunaelimisha na kutoa mafunzo kwa wafanyakazi wetu wa nyanjani na watumishi wa mauzo wa washirika wetu wa biashara kuhusu bidhaa zetu na matumizi yake."
+        "Tunatoa usaidizi wa kiufundi kwa wateja kuhusu masuala yanayohusiana na usanifu, miundo na uhandisi wa ujenzi.",
+        "Tunaelimisha na kutoa mafunzo kwa wafanyakazi wetu wa nyanjani na timu za mauzo za washirika wetu wa biashara kuhusu bidhaa zetu na matumizi yake."
       ],
-      "seminarCaption": "TUNAFANYA SEMINA ZA KIUFUNDI KWA AJILI YA MAFUNDI WA UJENZI NA WATENGENEZAJI WA MATOFALI"
+      "seminarCaption": "Tunaendesha semina za kiufundi kwa mafundi uashi na watengenezaji wa matofali",
+      "eyebrow": "Huduma"
     }
   }
 }

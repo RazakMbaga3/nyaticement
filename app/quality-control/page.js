@@ -1,124 +1,32 @@
 "use client";
 
 import Image from 'next/image';
-import { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { useTranslations } from '@/app/hooks/useTranslations';
-import ScrollProcess from '@/app/components/sections/ScrollProcess';
+import { useLanguage } from '@/app/contexts/LanguageContext';
+import SectionHeader from '@/app/components/ui/SectionHeader';
+import qualityEn from '../translations/quality-control-en.json';
+import qualitySw from '../translations/quality-control-sw.json';
 
-
-// Animation variants
-const fadeIn = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { duration: 0.5 } }
+const reveal = {
+  initial: { opacity: 0, y: 16 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, margin: '-60px' },
+  transition: { duration: 0.45, ease: 'easeOut' },
 };
 
-const slideUp = {
-  hidden: { y: 20, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.5 } }
-};
-
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1
-    }
-  }
-};
-
-const cardVariant = {
-  hidden: { opacity: 0, y: 15 },
-  visible: { 
-    opacity: 1, 
-    y: 0,
-    transition: { 
-      duration: 0.4,
-      ease: "easeOut" 
-    }
-  },
-  hover: { 
-    y: -5, 
-    boxShadow: "0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
-    transition: { 
-      duration: 0.2 
-    }
-  }
-};
+/** Strips a legacy "01. " prefix from step titles; the number is rendered separately. */
+const stepTitle = (title) => String(title).replace(/^\d+\.\s*/, '');
 
 export default function QualityControlPage() {
-  // Get translations
-  const { t } = useTranslations();
-  
-  // State to handle image loading errors
-  const [imgErrors, setImgErrors] = useState({});
-  
-  // Define policy cards with fallback
-  const translatedPolicies = t('quality.policy.policies');  const policyCards = Array.isArray(translatedPolicies) ? translatedPolicies : [
-    {
-      number: '1',
-      text: 'To provide products conforming to Tanzania Bureau of Standards (TBS) and exceeding customer expectations'
-    },
-    {
-      number: '2',
-      text: 'To continually improve performance and effectiveness of the Quality Management System'
-    }
-  ];
-  
-  // Define quality process steps with fallback (used by the scroll story below)
-  const translatedProcessSteps = t('quality.process.steps');
-  const processSteps = Array.isArray(translatedProcessSteps) ? translatedProcessSteps : [
-    {
-      title: '01. Raw Material Selection',
-      text: 'We carefully source and select the finest limestone, clay, and other raw materials. Each batch undergoes chemical analysis to ensure optimal composition before entering our production process.'
-    },
-    {
-      title: '02. Manufacturing Controls',
-      text: 'Throughout the production process, our automated systems continuously monitor and adjust parameters to maintain consistent quality. Our skilled operators oversee these systems, applying years of expertise.'
-    },
-    {
-      title: '03. Laboratory Testing',
-      text: 'Our state-of-the-art laboratory conducts rigorous testing at every stage. From raw materials to the final product, we verify that each batch meets our exacting standards before it leaves our facility.'
-    },
-    {
-      title: '04. Certification & Compliance',
-      text: 'All our products are certified by the Tanzania Bureau of Standards and comply with international quality benchmarks. We regularly submit samples for independent verification.'
-    },
-    {
-      title: '05. Continuous Improvement',
-      text: 'We constantly evaluate our processes and products, seeking ways to enhance quality and performance. Customer feedback and market research drive our ongoing innovation efforts.'
-    }
-  ];
+  const { language } = useLanguage();
 
-  // Define feature cards with fallback
-  const translatedFeatures = t('quality.features');
-  const featureCards = Array.isArray(translatedFeatures) ? translatedFeatures : [
-    {
-      text: 'A state-of-the-art dry process technology for producing cement. It is monitored by a <strong>round-the-clock automated video surveillance</strong> at the burning zone.',
-      image: '/images/quality/quality-img1.svg',
-    },
-    {
-      text: 'A fully equipped <strong>world-class laboratory with XRF spectrometer</strong> for hourly sampling and testing to ensure and maintain the quality of the cement.',
-      image: '/images/quality/quality-img2.svg',
-    },
-    {
-      text: '<strong>Fully computerised central control room</strong> with intelligent Motor Control Centres (MCCs) and sophisticated instrumentation controls for monitoring the operation of the entire plant.',
-      image: '/images/quality/quality-img3.svg',
-    },
-    {
-      text: '<strong>High efficiency classifiers</strong> have been installed at the raw material (roller) and cement mills. They give more accurate separation and thereby reduce over-grinding and enhance the mill\'s energy efficiency.',
-      image: '/images/quality/quality-img4.svg',
-    }
-  ];
+  // Page copy is statically bundled so arrays (policies, features, steps) are
+  // available in both languages; the global t() helper cannot return arrays.
+  const q = (language === 'sw' ? qualitySw : qualityEn).quality;
 
   return (
-    <motion.div 
-      initial="hidden" 
-      animate="visible" 
-      className="bg-white"
-    >
+    <div className="bg-white">
       {/* Hero Section */}
       <section className="relative min-h-[55vh] lg:min-h-[60vh] overflow-hidden bg-nyati-navy">
         <div className="absolute inset-0 z-0">
@@ -127,13 +35,14 @@ export default function QualityControlPage() {
             alt="Our Manufacturing Plant"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-nyati-navy/80 via-transparent to-transparent"></div>
         </div>
 
-        <div className="container mx-auto px-4 h-full relative z-10">
+        <div className="container mx-auto px-4 max-w-7xl h-full relative z-10">
           <div className="flex flex-col justify-end h-full max-w-4xl pt-12 lg:pt-16 pb-14">
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[0.98]"
@@ -141,9 +50,9 @@ export default function QualityControlPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-             {t('quality.hero.title') || "Uncompromised Quality."}
+              {q.hero.title}
               <br />
-              <span className="text-nyati-orange">{t('quality.hero.highlight') || "Cement You Can Trust"}</span>
+              <span className="text-nyati-orange">{q.hero.highlight}</span>
             </motion.h1>
 
             <motion.p
@@ -152,7 +61,7 @@ export default function QualityControlPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.15 }}
             >
-              {t('quality.hero.description') || "Our commitment to quality starts long before the cement reaches your hands. Through automated systems, skilled oversight, and industry-leading standards, we deliver consistency you can count on."}
+              {q.hero.description}
             </motion.p>
 
             <motion.div
@@ -162,193 +71,168 @@ export default function QualityControlPage() {
               transition={{ duration: 0.5, delay: 0.3 }}
             >
               <div className="bg-nyati-navy p-4">
-                <div className="text-nyati-orange text-2xl font-bold mb-1">{t('quality.hero.stats.iso') || "ISO"}</div>
-                <div className="text-white text-sm">{t('quality.hero.stats.certified') || "Certified"}</div>
+                <div className="text-nyati-orange text-2xl font-bold mb-1">{q.hero.stats.iso}</div>
+                <div className="text-white text-sm">{q.hero.stats.certified}</div>
               </div>
               <div className="bg-nyati-navy p-4">
-                <div className="text-nyati-orange text-2xl font-bold mb-1">{t('quality.hero.stats.tbs') || "TBS"}</div>
-                <div className="text-white text-sm">{t('quality.hero.stats.approved') || "Approved"}</div>
+                <div className="text-nyati-orange text-2xl font-bold mb-1">{q.hero.stats.tbs}</div>
+                <div className="text-white text-sm">{q.hero.stats.approved}</div>
               </div>
               <div className="hidden md:block bg-nyati-navy p-4">
-                <div className="text-nyati-orange text-2xl font-bold mb-1">{t('quality.hero.stats.quality') || "100%"}</div>
-                <div className="text-white text-sm">{t('quality.hero.stats.assured') || "Quality Assured"}</div>
+                <div className="text-nyati-orange text-2xl font-bold mb-1">{q.hero.stats.quality}</div>
+                <div className="text-white text-sm">{q.hero.stats.assured}</div>
               </div>
             </motion.div>
           </div>
         </div>
       </section>
 
-      <div className="container mx-auto px-4 max-w-6xl py-4">
-        {/* Intro Section */}
-        <motion.div variants={fadeIn} className="mb-4">          <motion.p 
-            variants={slideUp}
-            className="text-sm text-nyati-dark-grey"
-          >
-            {t('quality.intro') || "The quality of our products, is of paramount importance to us. Our stringent standards are governed by our Quality Policy."}
-          </motion.p>
-        </motion.div>
+      {/* Quality Policy + plant technologies */}
+      <section className="py-16 md:py-20">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <SectionHeader eyebrow={q.eyebrow} title={q.policy.title} intro={q.intro} />
 
-        {/* Quality Policy Section */}
-        <motion.section 
-          variants={staggerContainer}
-          className="mb-4"
-        >
-          <motion.h2 
-            variants={slideUp} 
-            className="text-2xl md:text-3xl font-black text-nyati-navy mb-2"
-          >
-            {t('quality.policy.title') || "QUALITY POLICY"}
-          </motion.h2>
-          
-          <div className="grid md:grid-cols-2 gap-4">
-            {policyCards.map((card, index) => (
+          <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-16">
+            {q.policy.policies.map((card, index) => (
               <motion.div
                 key={index}
-                variants={cardVariant}
-                whileHover="hover"
-                className="px-4 py-3 bg-nyati-navy flex items-center transition-all duration-300"
+                {...reveal}
+                transition={{ ...reveal.transition, delay: index * 0.08 }}
+                className="bg-nyati-navy border-l-4 border-nyati-orange p-6 flex items-start gap-5"
               >
-                <div className="flex-shrink-0 text-4xl font-bold text-nyati-orange mr-3">
-                  {card.number}
+                <div className="shrink-0 text-4xl font-bold text-nyati-orange leading-none tabular-nums">
+                  {String(card.number).padStart(2, '0')}
                 </div>
-                <p className="text-white text-sm">{card.text}</p>
+                <p className="text-white/90 text-base leading-relaxed mb-0">{card.text}</p>
               </motion.div>
             ))}
           </div>
-        </motion.section>        <motion.p 
-          variants={fadeIn}
-          className="text-sm mb-3"
-        >
-          {t('quality.technologies') || "In order to embed quality across our production process, we have introduced following technologies at our Plant."}
-        </motion.p>
 
-        {/* Feature Cards Grid - Keeping Original Design */}
-        <motion.section
-          variants={staggerContainer}
-          className="mb-8"
-        >
-          <div className="grid md:grid-cols-4 gap-4">
-            {featureCards.map((feature, index) => (
-              <motion.div 
-                key={index} 
-                variants={cardVariant}
-                whileHover="hover"
-                className="bg-gray-50 border border-gray-200 overflow-hidden transition-all duration-300 group flex flex-col"
+          <div className="flex items-center gap-4 mb-4">
+            <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+            <h2 className="text-xl md:text-2xl font-bold mb-0 text-nyati-navy">{q.technologiesTitle}</h2>
+            <span className="h-px flex-1 bg-gray-200" aria-hidden="true" />
+          </div>
+          <p className="text-base text-nyati-dark-grey max-w-3xl mb-8">{q.technologies}</p>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            {q.features.map((feature, index) => (
+              <motion.div
+                key={index}
+                {...reveal}
+                transition={{ ...reveal.transition, delay: index * 0.06 }}
+                className="bg-white border border-gray-200 flex flex-col"
               >
-                <div className="relative h-32 w-full overflow-hidden flex justify-center items-center">
-                  {!imgErrors[feature.image] ? (
-                    <Image 
-                      src={feature.image}
-                      alt={`Feature: ${feature.text.substring(0, 20)}...`}
-                      width={100}
-                      height={100}
-                      className="object-contain p-2"
-                      onError={(e) => {
-                        setImgErrors(prev => ({...prev, [feature.image]: true}));
-                      }}
-                    />
-                  ) : (
-                    <div className="text-nyati-orange text-4xl p-4">
-                      {index === 0 && "🎥"}
-                      {index === 1 && "🔬"}
-                      {index === 2 && "💻"}
-                      {index === 3 && "⚙️"}
-                    </div>
-                  )}
-                </div>
-                
-                <div className="p-3 flex-grow border-t border-gray-200">
-                  <motion.div 
-                    initial={{ width: 0 }}
-                    whileInView={{ width: "100%" }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.2, duration: 0.5 }}
-                    className="h-0.5 bg-nyati-orange/40 mb-2"
+                <div className="relative h-32 w-full flex justify-center items-center bg-gray-50">
+                  <Image
+                    src={feature.image}
+                    alt=""
+                    width={100}
+                    height={100}
+                    className="object-contain p-2"
                   />
-                  <p 
-                    className="text-xs text-nyati-dark-grey"
+                </div>
+                <div className="p-5 flex-grow border-t-2 border-nyati-orange">
+                  <p
+                    className="text-sm text-nyati-dark-grey leading-relaxed mb-0"
                     dangerouslySetInnerHTML={{ __html: feature.text }}
                   ></p>
                 </div>
               </motion.div>
             ))}
           </div>
-        </motion.section>
+        </div>
+      </section>
 
-        {/* New Laboratory Photo Section */}
-        <motion.section
-          variants={fadeIn}
-          className="mb-8 border border-gray-200 overflow-hidden"
-        >
-          <div className="flex flex-col md:flex-row">
-            {/* Image side */}
-            <motion.div
-              variants={slideUp}
-              className="md:w-1/2 relative h-64 md:h-auto"
-            >
+      {/* Quality commitment (lab photo + copy) */}
+      <section className="py-16 md:py-20 bg-gray-50 border-y border-gray-200">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <motion.div {...reveal} className="relative w-full aspect-[4/3] border border-gray-200 overflow-hidden">
               <Image
                 src="/images/quality/qcteam.jpg"
                 alt="Quality Control Laboratory"
                 fill
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
             </motion.div>
 
-            {/* Content side */}
-            <motion.div
-              variants={staggerContainer}
-              className="md:w-1/2 bg-white p-6 flex flex-col justify-center border-t md:border-t-0 md:border-l border-gray-200"
-            >              <motion.div variants={slideUp}>
-                <h2 className="text-2xl md:text-3xl font-black text-nyati-navy mb-2">{t('quality.commitment.title') || "OUR QUALITY COMMITMENT"}</h2>
-              </motion.div>
-              
-              <motion.p variants={slideUp} className="text-sm text-nyati-dark-grey mb-3">
-                {t('quality.commitment.paragraph1') || "At Nyati Cement, quality is not just a process—it's our promise. Our dedicated laboratory team conducts rigorous testing at every stage of production, from raw materials to the final product, ensuring consistent excellence."}
-              </motion.p>
-              
-              <motion.p variants={slideUp} className="text-sm text-nyati-dark-grey mb-3">
-                {t('quality.commitment.paragraph2') || "Our cement undergoes over 40 quality checks before reaching customers, with samples tested for compressive strength, setting time, and chemical composition. This meticulous approach enables us to consistently exceed Tanzania Bureau of Standards requirements."}
-              </motion.p>
-              
-              <motion.div variants={slideUp} className="flex flex-wrap gap-2 mt-2">
-  <Link href="/about/certifications" className="cursor-pointer">
-    <span className="bg-nyati-navy/5 text-nyati-navy text-xs px-3 py-1 rounded-sm border border-nyati-navy/10 transition-colors">{t('quality.commitment.tags.iso') || "ISO Certified"}</span>
-  </Link>
-  <Link href="/about/certifications" className="cursor-pointer">
-    <span className="bg-nyati-navy/5 text-nyati-navy text-xs px-3 py-1 rounded-sm border border-nyati-navy/10 transition-colors">{t('quality.commitment.tags.tbs') || "TBS Approved"}</span>
-  </Link>
-  <Link href="/about/certifications" className="cursor-pointer">
-    <span className="bg-nyati-navy/5 text-nyati-navy text-xs px-3 py-1 rounded-sm border border-nyati-navy/10 transition-colors">{t('quality.commitment.tags.quality') || "100% Quality Assured"}</span>
-  </Link>
-</motion.div>
+            <motion.div {...reveal} transition={{ ...reveal.transition, delay: 0.1 }}>
+              <SectionHeader title={q.commitment.title} />
+              <p className="text-base text-nyati-dark-grey leading-relaxed mb-4">{q.commitment.paragraph1}</p>
+              <p className="text-base text-nyati-dark-grey leading-relaxed mb-6">{q.commitment.paragraph2}</p>
+              <div className="flex flex-wrap gap-2">
+                {['iso', 'tbs', 'quality'].map((key) => (
+                  <Link
+                    key={key}
+                    href="/about/certifications"
+                    className="bg-white text-nyati-navy text-xs font-semibold px-3 py-1.5 border border-gray-200 hover:border-nyati-orange transition-colors"
+                  >
+                    {q.commitment.tags[key]}
+                  </Link>
+                ))}
+              </div>
             </motion.div>
           </div>
-        </motion.section>
+        </div>
+      </section>
 
-        {/* Quality Process Steps: scroll-scrubbed story on desktop, stacked list on mobile/reduced-motion */}
-        <ScrollProcess
-          heading={t('quality.process.title') || "OUR QUALITY ASSURANCE PROCESS"}
-          steps={processSteps}
-        />
+      {/* Quality assurance process: compact numbered timeline.
+          Vertical on mobile/tablet, horizontal 5-up on desktop. */}
+      <section className="py-16 md:py-20">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <SectionHeader title={q.process.title} />
 
-        {/* Quality Commitment Banner */}
-        <motion.div
-          variants={fadeIn}
-          className="bg-nyati-navy border-t-2 border-nyati-orange p-6 text-center mb-8"
-        >          <motion.h3 
-            variants={slideUp}
-            className="text-white text-xl font-black mb-2"
-          >
-            {t('quality.banner.title') || "Our Commitment to Excellence Never Stops"}
-          </motion.h3>
-          <motion.p
-            variants={slideUp}
-            className="text-white/80 text-sm max-w-3xl mx-auto"
-          >
-            {t('quality.banner.text') || "From raw material selection to final packaging, quality control is embedded in every step of our production process. Nyati Cement continues to invest in advanced technologies and training to ensure we consistently deliver Tanzania's most reliable and high-performing cement products."}
-          </motion.p>
-        </motion.div>
-      </div>
-    </motion.div>
+          <ol className="relative grid gap-8 lg:gap-6 lg:grid-cols-5 list-none p-0 m-0">
+            {/* connecting rail */}
+            <span className="absolute left-5 top-5 bottom-5 w-px bg-gray-200 lg:hidden" aria-hidden="true" />
+            <span className="hidden lg:block absolute top-5 left-5 right-5 h-px bg-gray-200" aria-hidden="true" />
+
+            {q.process.steps.map((step, i) => (
+              <motion.li
+                key={i}
+                {...reveal}
+                transition={{ ...reveal.transition, delay: i * 0.06 }}
+                className="relative pl-16 lg:pl-0 lg:pt-16 min-w-0"
+              >
+                <span
+                  className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 bg-nyati-navy text-white text-sm font-bold tabular-nums"
+                  aria-hidden="true"
+                >
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="text-lg font-bold text-nyati-navy mb-2 leading-snug">{stepTitle(step.title)}</h3>
+                <p className="text-sm text-nyati-dark-grey leading-relaxed mb-0">{step.text}</p>
+              </motion.li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Closing banner */}
+      <section className="py-16 md:py-20 bg-nyati-navy border-t-2 border-nyati-orange">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <motion.div {...reveal} className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+            <div className="max-w-3xl">
+              <div className="flex items-center gap-2.5 mb-4">
+                <span className="block w-7 h-0.5 bg-nyati-orange" aria-hidden="true" />
+                <span className="text-xs font-bold tracking-[0.18em] uppercase text-white/80">{q.eyebrow}</span>
+              </div>
+              <h2 className="text-2xl md:text-4xl font-bold leading-tight tracking-tight text-white mb-4">
+                {q.banner.title}
+              </h2>
+              <p className="text-base md:text-lg text-white/75 leading-relaxed mb-0">{q.banner.text}</p>
+            </div>
+            <Link
+              href="/contact"
+              className="shrink-0 inline-flex items-center justify-center bg-nyati-orange text-white font-semibold px-6 py-3 hover:bg-nyati-orange/90 transition-colors"
+            >
+              {q.banner.cta}
+            </Link>
+          </motion.div>
+        </div>
+      </section>
+    </div>
   );
 }

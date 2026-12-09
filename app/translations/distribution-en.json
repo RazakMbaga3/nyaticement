@@ -9,16 +9,20 @@
         "distribution": "Distribution"
       },
       "stats": {
-        "support": "24/7",
-        "supportText": "Support"
+        "products": "4",
+        "productsText": "Cement products",
+        "packaging": "3",
+        "packagingText": "Packaging options",
+        "salesTeams": "3",
+        "salesTeamsText": "Regional sales teams"
       }
     },
     "hotline": {
-      "title": "HOTLINE",
-      "number": "+255 65 8888999"
+      "title": "Hotline",
+      "number": "+255 658 888 999"
     },
     "form": {
-      "title": "DISTRIBUTION",
+      "title": "Become a Distributor",
       "subtitle": "If you are interested in being part of Tanzania's growth story as a Nyati dealer, please fill in these details.",
       "success": "Your application has been submitted successfully! We will contact you soon.",
       "error": "There was an error submitting your application. Please try again later.",
@@ -36,15 +40,17 @@
         "submit": "Submit",
         "submitting": "Submitting...",
         "reset": "Reset"
-      }
+      },
+      "eyebrow": "Distribution"
     },
     "service": {
-      "title": "SERVICE",
+      "title": "Service & Technical Support",
       "points": [
         "We provide technical support to customers on issues related to architectural, structural and general civil engineering.",
         "We educate and train our field staff and the sales force of our business partners regarding our products and their applications."
       ],
-      "seminarCaption": "WE CONDUCT TECHNICAL SEMINARS FOR MASONS AND BLOCKMAKERS"
+      "seminarCaption": "We conduct technical seminars for masons and block makers",
+      "eyebrow": "Service"
     }
   }
 }

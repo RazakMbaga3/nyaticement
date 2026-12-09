@@ -1,5 +1,6 @@
 {
   "quality": {
+    "eyebrow": "Quality Control",
     "hero": {
       "title": "Uncompromised Quality.",
       "highlight": "Cement You Can Trust",
@@ -17,9 +18,9 @@
         "assured": "Quality Assured"
       }
     },
-    "intro": "The quality of our products, is of paramount importance to us. Our stringent standards are governed by our Quality Policy.",
+    "intro": "The quality of our products is of paramount importance to us. Our stringent standards are governed by our Quality Policy.",
     "policy": {
-      "title": "QUALITY POLICY",
+      "title": "Quality Policy",
       "policies": [
         {
           "number": "1",
@@ -31,10 +32,11 @@
         }
       ]
     },
-    "technologies": "In order to embed quality across our production process, we have introduced following technologies at our Plant.",
+    "technologiesTitle": "Technology at Our Plant",
+    "technologies": "In order to embed quality across our production process, we have introduced the following technologies at our plant.",
     "features": [
       {
-        "text": "A state-of-the-art dry process technology for producing cement. It is monitored by a <strong>round-the-clock automated video surveillance</strong> at the burning zone.",
+        "text": "A state-of-the-art dry process technology for producing cement. It is monitored by <strong>round-the-clock automated video surveillance</strong> at the burning zone.",
         "image": "/images/quality/quality-img1.svg"
       },
       {
@@ -46,12 +48,12 @@
         "image": "/images/quality/quality-img3.svg"
       },
       {
-        "text": "<strong>High efficiency classifiers</strong> have been installed at the raw material (roller) and cement mills. They give more accurate separation and thereby reduce over-grinding and enhance the mill's energy efficiency.",
+        "text": "<strong>High efficiency classifiers</strong> have been installed at the raw material (vertical roller) mill and the cement mills. They give more accurate separation and thereby reduce over-grinding and enhance the mill's energy efficiency.",
         "image": "/images/quality/quality-img4.svg"
       }
     ],
     "commitment": {
-      "title": "OUR QUALITY COMMITMENT",
+      "title": "Our Quality Commitment",
       "paragraph1": "At Nyati Cement, quality is not just a process—it's our promise. Our dedicated laboratory team conducts rigorous testing at every stage of production, from raw materials to the final product, ensuring consistent excellence.",
       "paragraph2": "Our cement undergoes over 40 quality checks before reaching customers, with samples tested for compressive strength, setting time, and chemical composition. This meticulous approach enables us to consistently exceed Tanzania Bureau of Standards requirements.",
       "tags": {
@@ -61,25 +63,34 @@
       }
     },
     "process": {
-      "title": "OUR QUALITY ASSURANCE PROCESS",
+      "title": "Our Quality Assurance Process",
       "steps": [
         {
-          "title": "01. Raw Material Selection",
+          "title": "Raw Material Selection",
           "text": "We carefully source and select the finest limestone, clay, and other raw materials. Each batch undergoes chemical analysis to ensure optimal composition before entering our production process."
         },
         {
-          "title": "02. Production Monitoring",
-          "text": "Our advanced control systems continuously monitor kiln temperature, clinker quality, and grinding fineness. This real-time monitoring allows us to maintain precise control over every aspect of cement production."
+          "title": "Manufacturing Controls",
+          "text": "Throughout the production process, our automated systems continuously monitor and adjust parameters to maintain consistent quality. Our skilled operators oversee these systems, applying years of expertise."
         },
         {
-          "title": "03. Testing",
-          "text": "Every batch of Nyati Cement undergoes comprehensive physical and chemical testing before release. We test for strength development, setting time, and durability to ensure our customers receive only the best."
+          "title": "Laboratory Testing",
+          "text": "Our state-of-the-art laboratory conducts rigorous testing at every stage. From raw materials to the final product, we verify that each batch meets our exacting standards before it leaves our facility."
+        },
+        {
+          "title": "Certification & Compliance",
+          "text": "All our products are certified by the Tanzania Bureau of Standards and comply with international quality benchmarks. We regularly submit samples for independent verification."
+        },
+        {
+          "title": "Continuous Improvement",
+          "text": "We constantly evaluate our processes and products, seeking ways to enhance quality and performance. Customer feedback and market research drive our ongoing innovation efforts."
         }
       ]
     },
     "banner": {
-      "title": "Our Commitment to Excellence Never Stops",
-      "text": "From raw material selection to final packaging, quality control is embedded in every step of our production process. Nyati Cement continues to invest in advanced technologies and training to ensure we consistently deliver Tanzania's most reliable and high-performing cement products."
+      "title": "Experience the Nyati Difference",
+      "text": "See why contractors and builders across Tanzania trust Nyati Cement for their most demanding projects.",
+      "cta": "Contact Us Today"
     }
   }
 }
