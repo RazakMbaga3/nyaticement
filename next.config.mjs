@@ -1,48 +1,55 @@
 /** @type {import('next').NextConfig} */
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.lakecement.co.tz';
+
+const securityHeaders = [
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), interest-cohort=()' },
+];
+
 const nextConfig = {
-  // Adding output: 'standalone' to optimize for production deployment
   output: 'standalone',
-  
-  // Adding proper image domains configuration if you're using external images
+
   images: {
-    domains: ['lakecement.co.tz', 'nyaticement.vercel.app'],
-    // Allow all domain images through remotePatterns
+    // Every image on the site is served from /public. Only our own hosts are
+    // allowed through the optimizer, so it cannot be used to proxy (and bill
+    // us for) images from arbitrary websites.
     remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-      {
-        protocol: 'http',
-        hostname: '**',
-      },
+      { protocol: 'https', hostname: 'www.lakecement.co.tz' },
+      { protocol: 'https', hostname: 'lakecement.co.tz' },
     ],
-    // Optimize image formats - use AVIF and WebP for better compression
     formats: ['image/avif', 'image/webp'],
-    // Configure image size limits - increase from default 4MB to support larger files
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-    minimumCacheTTL: 60, // Cache images for at least 60 seconds
+    minimumCacheTTL: 60 * 60 * 24 * 30,
   },
-  
-  // Compression settings
+
+  async headers() {
+    return [
+      { source: '/:path*', headers: securityHeaders },
+      {
+        source: '/:dir(images|PDF|docs)/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }],
+      },
+    ];
+  },
+
   compress: true,
-  
-  // Add prefetching support
+
   experimental: {
-    optimizeCss: true, // Optimize CSS for production
-    scrollRestoration: true, // Better scroll behavior
+    optimizeCss: true,
+    scrollRestoration: true,
   },
-  
-  // Environmental settings
+
   env: {
-    // Add any public environment variables here
-    NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL || 'https://nyaticement.vercel.app',
+    NEXT_PUBLIC_SITE_URL: SITE_URL,
   },
-  
-  // Performance optimizations
-  poweredByHeader: false, // Remove X-Powered-By header
-  reactStrictMode: true, // Enable React strict mode
+
+  poweredByHeader: false,
+  reactStrictMode: true,
 };
 
 export default nextConfig;

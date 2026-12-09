@@ -89,8 +89,7 @@ export default function DistributionForm() {
         },
         body: JSON.stringify({
           ...formData,
-          recipient: 'info@lakecement.co.tz',
-          subject: `Distributor Application: ${formData.firmName}`
+          website: e.currentTarget.elements.namedItem('website')?.value || ''
         }),
       });
 
@@ -219,6 +218,8 @@ export default function DistributionForm() {
                   : pt('distributionPage.form.error')}
               </div>
             )}            <form onSubmit={handleSubmit} className="text-sm">
+              {/* Honeypot for bots: hidden from people and screen readers */}
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" defaultValue="" />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2"><div className="form-group">
                   <label htmlFor="firmName" className="block text-gray-700 text-xs mb-1">{pt('distributionPage.form.labels.firmName')}</label>
                   <input 
