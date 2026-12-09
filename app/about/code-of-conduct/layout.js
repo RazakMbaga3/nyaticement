@@ -1,9 +1,7 @@
-// app/about/code-of-conduct/layout.js
-export const metadata = {
-    title: 'Code of Conduct | Lake Cement Ltd - Nyati Cement',
-    description: 'Our Code of Conduct helps maintain standards of business conduct and ensures compliance with legal requirements at Lake Cement Ltd.',
-  }
-  
-  export default function CodeOfConductLayout({ children }) {
-    return children;
-  }
+import { pageMetadata } from '@/app/lib/seo';
+
+export const metadata = pageMetadata('/about/code-of-conduct');
+
+export default function CodeOfConductLayout({ children }) {
+  return children;
+}

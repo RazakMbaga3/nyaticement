@@ -4,6 +4,7 @@ import { Providers } from './providers'
 import ClientLayout from './components/ClientLayout'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
+import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, ORGANIZATION_JSON_LD } from './lib/seo'
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -19,10 +20,21 @@ const merriweather = Merriweather({
 })
 
 export const metadata = {
-  title: 'Nyati Cement | Trusted Cement for Strong and Durable Construction',
-  description: 'Lake Cement produces cement that is stronger and lasts longer. Our Nyati Cement brand is a leading cement brand in Tanzania and neighboring countries.',
-  keywords: 'Lake Cement, Nyati Cement, Tanzania cement, construction, building materials, cement technology, Dar es Salaam',
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://nyaticement.vercel.app'),
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'Nyati Cement | Strong, Durable Cement Made in Tanzania',
+    template: '%s | Nyati Cement',
+  },
+  description: 'Nyati Cement by Lake Cement Ltd: TBS-certified cement for every kind of construction, made at our integrated plant in Kimbiji, Dar es Salaam.',
+  applicationName: SITE_NAME,
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    locale: 'en_TZ',
+    images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: 'Nyati Cement' }],
+  },
+  twitter: { card: 'summary_large_image', images: [DEFAULT_OG_IMAGE] },
+  formatDetection: { telephone: false },
   manifest: '/manifest.json',
   icons: {
     icon: [
@@ -46,10 +58,18 @@ export const metadata = {
   },
 }
 
+export const viewport = {
+  themeColor: '#173158',
+}
+
 export default function RootLayout({ children }) {  
   return (
     <html lang="en" className={`${inter.variable} ${merriweather.variable}`}>
       <body className="flex flex-col min-h-screen">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
+        />
         <Analytics />
         <SpeedInsights />
         <Providers>
