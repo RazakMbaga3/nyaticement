@@ -6,26 +6,26 @@
         "about": "Kuhusu",
         "aboutUs": "Kuhusu Sisi"
       },
-      "title": "Tunaongoza",
-      "highlight": "Uvumbuzi",
+      "title": "Tunajenga Tanzania",
+      "highlight": "kwa Ubora",
       "description": "Gundua safari yetu ya ubora katika utengenezaji wa saruji na dhamira yetu ya ubora na uvumbuzi."
     },
     "aboutSection": {
       "title": "KUHUSU SISI",
       "paragraphs": [
-        "Lake Cement Ltd ni wataalamu wa utengenezaji wa saruji na kiwanda cha saruji kilichojumuishwa kikamilifu, chenye mtambo wa umeme wa joto wa 10MW. Kiwanda chetu kipo katika wilaya ya Kigamboni Dar es Salaam na kina uwezo wa kuzalisha tani 1,000,000 kwa mwaka.",
-        "Tunazalisha saruji ya ubora wa juu ya kuaminika ambayo tumeiboresha kwa kutumia teknolojia bora zaidi na uzoefu mpana wa sekta. Tulianza uzalishaji mwaka 2014 chini ya nembo ya Nyati Cement. Saruji ya Nyati sasa ni chapa ya saruji inayofanya vizuri si tu nchini Tanzania, lakini pia ina umaarufu Rwanda, Burundi na nchi jirani nyingine."
+        "Lake Cement Ltd ni mtengenezaji bobezi wa saruji mwenye kiwanda jumuishi cha kisasa kabisa, pamoja na mtambo wake wa kuzalisha umeme wa joto wa MW 10. Kiwanda chetu kipo katika wilaya ya Kigamboni Dar es Salaam na kina uwezo wa kuzalisha tani 1,000,000 kwa mwaka.",
+        "Tunazalisha saruji thabiti ya ubora wa juu kwa kutumia teknolojia bora zaidi na uzoefu mpana wa sekta. Tulianza uzalishaji mwaka 2014 chini ya nembo ya Nyati Cement. Nyati Cement ni chapa ya saruji inayofanya vizuri nchini Tanzania na imejiimarisha Rwanda, Burundi na nchi nyingine jirani."
       ],
-      "brandName": "Saruji ya Nyati"
+      "brandName": "Nyati Cement"
     },
     "missionVision": {
       "mission": {
         "title": "DHAMIRA YETU",
-        "description": "Kuwa watengenezaji wa saruji inayoongoza Tanzania, kwa kutoa saruji ya ubora wa juu kwa wateja wetu na huduma zaidi ya matarajio ya wateja wetu."
+        "description": "Kuwa mtengenezaji wa saruji anayeongoza Tanzania kwa kutoa saruji thabiti ya ubora wa juu na huduma inayozidi matarajio ya wateja wetu."
       },
       "vision": {
         "title": "MAONO YETU",
-        "description": "Kuwa chachu muhimu katika ukuaji wa Tanzania kwa kuthamini wateja wetu, wafanyakazi, washirika wa biashara na wanahisa - kupitia utawala na sera bora."
+        "description": "Kuwa chachu muhimu katika ukuaji wa Tanzania kwa kuongeza thamani kwa wateja wetu, wafanyakazi, washirika wa biashara na wanahisa - kupitia utawala na sera bora."
       }
     },
     "coreValues": {
@@ -63,11 +63,11 @@
         },
         {
           "title": "Nishati Yetu kwa Uzalishaji Usiokatizwa",
-          "description": "Mtambo kuzalisha umeme wa 10MW huhakikisha utendaji kazi endelevu bila kuwa tegemezi kwa gridi ya taifa."
+          "description": "Mtambo wa kuzalisha umeme wa MW 10 huhakikisha utendaji kazi endelevu bila kuwa tegemezi kwa gridi ya taifa."
         },
         {
-          "title": "Clinker Yetu",
-          "description": "Uzalishaji wetu wa klinker hudumisha ubora wa udhibiti kutoka malighafi hadi bidhaa ya mwisho."
+          "title": "Klinka Yetu",
+          "description": "Uzalishaji wetu wa klinka hudumisha udhibiti wa ubora kutoka malighafi hadi bidhaa ya mwisho."
         },
         {
           "title": "Ubora wa Kuaminika",
@@ -86,7 +86,7 @@
     "infoCards": [
       {
         "title": "KIWANDA",
-        "description": "Kiwanda chetu kilicho sambaa katika eneo la zaidi ya hekta 100, ni kiwanda cha kisasa zaidi, chenye mifumo ya kiotomatiki na kinachotumia nishati kwa ufanisi katika Afrika Mashariki.",
+        "description": "Kiwanda chetu kilichosambaa katika eneo la zaidi ya hekta 100, ni kiwanda cha kisasa zaidi, chenye mifumo ya kiotomatiki na kinachotumia nishati kwa ufanisi katika Afrika Mashariki.",
         "linkPath": "/about/plant"
       },
       {

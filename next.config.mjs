@@ -37,6 +37,14 @@ const nextConfig = {
     ];
   },
 
+  async redirects() {
+    return [
+      // /about and /about/about-us used to be two near-identical pages; the
+      // bilingual /about/about-us is the one About page now.
+      { source: '/about', destination: '/about/about-us', permanent: true },
+    ];
+  },
+
   compress: true,
 
   experimental: {
