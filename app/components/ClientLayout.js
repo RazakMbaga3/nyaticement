@@ -28,6 +28,12 @@ export default function ClientLayout({ children }) {
         <LoadingIndicator />
       </Suspense>
       <PageProgress color="#F49545" height={3} showOnlyBelowFold={true} />
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-nyati-orange focus:text-nyati-navy focus:px-4 focus:py-2 focus:font-semibold"
+      >
+        Skip to main content
+      </a>
       <Navbar />
       {/* Fixed Language Switcher - don't show on news article pages */}
       {!isNewsArticlePage && (
@@ -36,7 +42,7 @@ export default function ClientLayout({ children }) {
         </div>
       )}
       
-      <main className="flex-grow w-full">
+      <main id="main-content" tabIndex={-1} className="flex-grow w-full focus:outline-none">
         <PageTransition>{children}</PageTransition>
       </main>
       <Footer />

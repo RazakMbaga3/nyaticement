@@ -35,6 +35,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [translations, setTranslations] = useState<Translations>(defaultFallbacks);
   const [isLoading, setIsLoading] = useState(true);
 
+  // Keep <html lang> in step with the chosen language so screen readers
+  // pronounce Swahili text correctly and browsers don't offer to translate it.
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
   useEffect(() => {
     // Load saved language preference
     let savedLanguage = 'en';

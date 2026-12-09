@@ -53,7 +53,7 @@ export default function BrochurePage() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: 0.3 }}
                 >
-                  <h2 className="text-3xl font-bold text-nyati-navy mb-6">{brochureTranslations.pageTitle}</h2>
+                  <h1 className="text-3xl font-bold text-nyati-navy mb-6">{brochureTranslations.pageTitle}</h1>
                   <p className="text-gray-700 mb-6 text-lg">
                     {brochureTranslations.pageDescription}
                   </p>
