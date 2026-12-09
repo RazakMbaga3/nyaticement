@@ -5,6 +5,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import Newsletter from '@/app/components/ui/Newsletter'
+import { newsArticles } from '../newsData'
+import { useLanguage } from '@/app/contexts/LanguageContext'
 
 export default function ProductNewsPage() {
   // State for parallax scrolling effect
@@ -53,44 +55,20 @@ export default function ProductNewsPage() {
     }
   }
 
-  // Mock data for product news (sample data since none was in the original)
-  const productNewsArticles = [
-    {
-      id: 9,
-      title: "Introducing Nyati Plus+: Our New Premium Cement Formula",
-      excerpt: "Lake Cement proudly announces the launch of Nyati Plus+, our new premium cement formula designed for superior strength and durability. Engineered with advanced technology, Nyati Plus+ offers faster setting times and enhanced performance for demanding construction projects.",
-      date: "2024-05-10",
-      image: "/images/products/premiumOPC.jpg",
-      category: "product",
-      featured: true,
-      tag: "New"
-    },
-    {
-      id: 10,
-      title: "Nyati Cement Receives Top Quality Certification",
-      excerpt: "We're proud to announce that Nyati Cement has been awarded the prestigious TBS Quality Mark, recognizing our commitment to maintaining the highest standards in cement manufacturing. This certification confirms that our products meet and exceed all national quality standards.",
-      date: "2024-03-18",
-      image: "/images/news/fallbacks/fallback-company.jpg",
-      category: "product",
-      featured: true
-    },
-    {
-      id: 11,
-      title: "Extended Shelf Life: Nyati Cement's New Packaging Technology",
-      excerpt: "Lake Cement introduces revolutionary new packaging technology that extends the shelf life of our cement products by up to 30%. The new moisture-resistant packaging ensures that Nyati Cement maintains its quality and strength even when stored for longer periods in challenging environments.",
-      date: "2024-02-25",
-      image: "/images/products/Nyati-42.5N.webp",
-      category: "product"
-    },
-    {
-      id: 12,
-      title: "Lake Cement Expands Product Range with Specialty Cement Solutions",
-      excerpt: "Expanding our commitment to meeting diverse construction needs, Lake Cement announces the addition of three new specialty cement products to our range. These include rapid-hardening cement, sulfate-resistant cement, and masonry cement, all designed for specific construction applications.",
-      date: "2023-11-15",
-      image: "/images/products/Nyati-32.5N.jpg",
-      category: "product"
-    }
-  ];
+  // Real articles from newsData (product category)
+  const { language } = useLanguage()
+  const productNewsArticles = newsArticles
+    .filter(a => a.category === 'product')
+    .map(a => ({
+      id: a.id,
+      title: (language === 'sw' && a.title_sw) || a.title,
+      excerpt: (language === 'sw' && a.excerpt_sw) || a.excerpt,
+      date: a.date,
+      image: a.mainImage,
+      category: a.category,
+      featured: a.featured,
+      tag: a.tag,
+    }))
 
   // Sort articles by date (newest first)
   const sortedArticles = [...productNewsArticles].sort((a, b) => 
@@ -133,7 +111,7 @@ export default function ProductNewsPage() {
               className="max-w-4xl"
             >
               <h1 className="text-white text-4xl md:text-5xl font-bold mb-3 font-display">
-                PRODUCT NEWS
+                Product News
               </h1>
               <div className="h-1 w-32 bg-white mb-4"></div>
               <p className="text-white/90 text-sm md:text-base max-w-xl">
@@ -154,7 +132,7 @@ export default function ProductNewsPage() {
             transition={{ duration: 0.5 }}
             className="mb-10 text-center max-w-3xl mx-auto"
           >
-            <h2 className="text-nyati-orange text-2xl md:text-3xl font-bold mb-4 font-display">QUALITY & INNOVATION</h2>
+            <h2 className="text-nyati-orange-dark text-2xl md:text-3xl font-bold mb-4 font-display">Quality &amp; Innovation</h2>
             <p className="text-gray-700">
               At Lake Cement, we continuously improve our products to deliver superior strength, durability, and performance. Stay updated with our latest product innovations, enhancements, and certifications.
             </p>
@@ -171,7 +149,8 @@ export default function ProductNewsPage() {
             {/* Search Input */}
             <div className="relative w-full md:w-auto flex-grow max-w-md">
               <input
-                type="text"
+                type="search"
+                aria-label={language === 'sw' ? 'Tafuta habari za bidhaa' : 'Search product news'}
                 placeholder="Search product news..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -241,7 +220,7 @@ export default function ProductNewsPage() {
                       <div className="text-sm text-gray-500 mb-2">
                         {formatDate(article.date)}
                       </div>
-                      <h3 className="text-xl font-bold mb-3 text-nyati-orange group-hover:text-nyati-navy transition-colors">
+                      <h3 className="text-xl font-bold mb-3 text-nyati-orange-dark group-hover:text-nyati-navy transition-colors">
                         {article.title}
                       </h3>
                       <p className="text-gray-700 mb-4">
@@ -319,7 +298,7 @@ export default function ProductNewsPage() {
                       <div className="text-xs text-gray-500 mb-2">
                         {formatDate(article.date)}
                       </div>
-                      <h3 className="text-lg font-bold mb-2 text-nyati-orange group-hover:text-nyati-navy transition-colors">
+                      <h3 className="text-lg font-bold mb-2 text-nyati-orange-dark group-hover:text-nyati-navy transition-colors">
                         {article.title}
                       </h3>
                       <p className="text-gray-700 text-sm mb-4 line-clamp-3">
@@ -357,79 +336,10 @@ export default function ProductNewsPage() {
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 mx-auto text-gray-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                <h3 className="text-xl font-bold text-gray-700 mb-2">No product news found</h3>
-                <p className="text-gray-500">Try adjusting your search criteria</p>
+                <h3 className="text-xl font-bold text-gray-700 mb-2">No product news yet</h3>
+                <p className="text-gray-500">See our full range on the <Link href="/products" className="text-nyati-orange-dark font-semibold underline">products page</Link>.</p>
               </div>
             )}
-          </motion.section>
-          
-          {/* Product Highlight Section */}
-          <motion.section
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="mb-16"
-          >
-            <div className="flex items-center gap-4 mb-8">
-  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
-  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">Product Spotlight</h2>
-  <div className="h-px flex-grow bg-gray-200" />
-</div>
-            
-            <div className="bg-white border border-gray-200 overflow-hidden">
-              <div className="grid grid-cols-1 lg:grid-cols-2">
-                <div className="relative h-64 lg:h-auto">
-                  <Image 
-                    src="/images/products/premiumOPC.jpg" 
-                    alt="Nyati Plus+ Premium Cement" 
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-8">
-                  <div className="bg-nyati-navy/5 text-nyati-navy text-xs px-3 py-1 rounded-full uppercase font-semibold tracking-wide inline-block mb-4 border border-nyati-navy/10">
-                    Featured Product
-                  </div>
-                  <h3 className="text-2xl font-bold mb-4 text-nyati-navy">Nyati Plus+ Premium Cement</h3>
-                  <p className="text-gray-700 mb-6">
-                    Our newest innovation, Nyati Plus+ Premium Cement, is specifically engineered for projects requiring exceptional strength and durability. With enhanced binding properties and accelerated setting time, it's the perfect choice for high-performance construction needs.
-                  </p>
-                  <div className="grid grid-cols-2 gap-4 mb-6">
-                    <div className="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-nyati-orange mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <span className="text-gray-700">Higher Strength</span>
-                    </div>
-                    <div className="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-nyati-orange mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <span className="text-gray-700">Faster Setting</span>
-                    </div>
-                    <div className="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-nyati-orange mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <span className="text-gray-700">Water Resistant</span>
-                    </div>
-                    <div className="flex items-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-nyati-orange mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <span className="text-gray-700">Low Shrinkage</span>
-                    </div>
-                  </div>
-                  <Link href="/products/nyati-plus" className="inline-flex items-center bg-nyati-orange text-white px-4 py-2 font-medium hover:bg-nyati-orange/90 transition-colors">
-                    Learn More About Nyati Plus+
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                    </svg>
-                  </Link>
-                </div>
-              </div>
-            </div>
           </motion.section>
           
           {/* Newsletter Section */}
