@@ -133,6 +133,7 @@ export default function PlantPage() {
             alt="Our Manufacturing Plant"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
@@ -243,7 +244,7 @@ export default function PlantPage() {
                     />
                   </div>
                   <div>
-                    <h2 className="text-lg font-bold mb-2 text-nyati-orange">
+                    <h2 className="text-lg font-bold mb-2 text-nyati-orange-dark">
                       {feature.title}
                     </h2>
                     <p className="text-sm text-gray-700 leading-relaxed">
@@ -274,7 +275,7 @@ export default function PlantPage() {
                     />
                   </div>
                   <div>
-                    <h2 className="text-lg font-bold mb-2 text-nyati-orange">
+                    <h2 className="text-lg font-bold mb-2 text-nyati-orange-dark">
                       {feature.title}
                     </h2>
                     <p className="text-sm text-gray-700 leading-relaxed">

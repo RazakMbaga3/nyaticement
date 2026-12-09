@@ -22,6 +22,9 @@ module.exports = {
           // Extended color palette
           'dark-blue': '#293f63',  // Existing dark blue
           'light-orange': '#feb47b', // Existing light orange
+          // Brand orange darkened for TEXT on white/light backgrounds:
+          // #F49545 on white is 2.3:1, this is 4.9:1 (WCAG AA).
+          'orange-dark': '#B4560A',
           cream: '#fff7ed',     // Existing cream
           grey: '#64748b',      // Existing grey
           'light-grey': '#f8fafc', // Existing light grey

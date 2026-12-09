@@ -22,7 +22,7 @@ const products = [
     fallbackImage: '/images/products/super42.jpg',
     title: 'Nyati Super 42 (CEM II A-L 42.5R)',
     subtitle: '42.5R Grade Portland Limestone Cement',
-    description: 'Designed for projects requiring rapid strength gain and long-term durability. Suitable for blocks making, precast, prestressed concrete, and high-grade concrete for high-strength structures like bridges and reservoirs.',
+    description: 'Designed for projects requiring rapid strength gain and long-term durability. Suitable for block making, precast, prestressed concrete, and high-grade concrete for high-strength structures like bridges and reservoirs.',
     features: [
       'High Early Strength',
       'High Final Compressive Strength',
@@ -34,8 +34,8 @@ const products = [
       'Quality Blocks',
       'High Grade Concrete',
       'Reinforced Concrete Structures',
-      'Hydraulic structures',
-      'Ready mix Concrete (RMC)'
+      'Hydraulic Structures',
+      'Ready-Mix Concrete (RMC)'
     ]
   },
   {
@@ -44,7 +44,7 @@ const products = [
     image: '/images/products/duramax42.jpg',
     fallbackImage: '/images/products/duramax42.jpg',
     title: 'Nyati Duramax 42 (CEM II B-M 42.5N)',
-    subtitle: '42.5N Grade Portland Limestone Cement',
+    subtitle: '42.5N Grade Portland Composite Cement',
     description: 'A high-performance cement for strong, durable structures. Offers excellent workability and compressive strength, making it ideal for general construction projects.',
     features: [
       'Low Heat Generation',
@@ -55,9 +55,9 @@ const products = [
     applications: [
       'High-Strength Durable Concrete',
       'Custom On-Site Mixes',
-      'Hydraulic structures',
+      'Hydraulic Structures',
       'High Strength Concrete',
-      'Ready mix Concrete (RMC)'
+      'Ready-Mix Concrete (RMC)'
     ]
   },
   {
@@ -67,18 +67,18 @@ const products = [
     fallbackImage: '/images/products/premiumOPC.jpg',
     title: 'Nyati Premium OPC (CEM I OPC 42.5N)',
     subtitle: 'Ordinary Portland Cement (OPC)',
-    description: 'A premium cement known for unmatched strength, durability and exceptional performance. The go-to choice for critical structures and large-scale projects like skyscrapers, bridges, and reserviors.',
+    description: 'A premium cement known for high strength, durability and exceptional performance. The go-to choice for critical structures and large-scale projects like skyscrapers, bridges, and reservoirs.',
     features: [
       'High Early Strength',
       'High Final Compressive Strength',
       'Smooth Workability & Flowability'
     ],
     applications: [
-      'Precast Marvels',
-      'Best for Reinforced Concrete',
+      'Precast Elements',
+      'Reinforced Concrete',
       'High-Grade Concrete',
       'Specialized Builds',
-      'Ready-Mix Structures',
+      'Ready-Mix Concrete',
       'Large-Scale Projects'
     ]
   },
@@ -88,7 +88,7 @@ const products = [
     image: '/images/products/max32.jpg',
     fallbackImage: '/images/products/max32.jpg',
     title: 'Nyati Max 32 (CEM II B-L 32.5N)',
-    subtitle: '32.5N Grade Portland Cement',
+    subtitle: '32.5N Grade Portland Limestone Cement',
     description: 'A reliable, general-purpose cement for everyday construction. Ideal for foundations, bricklaying, masonry, and road stabilization, it offers consistent strength, smooth workability, and durable results.',
     features: [
       'Normal Setting',
@@ -100,9 +100,9 @@ const products = [
     applications: [
       'Road Stabilization',
       'Mortars and Masonry',
-      'plastering & flooring',
-      'Cost-effective Block Making',
-      'General civil engineering works'
+      'Plastering & Flooring',
+      'Cost-Effective Block Making',
+      'General Civil Engineering Works'
     ]
   }
 ]
@@ -178,7 +178,7 @@ const applications = [
 const packagingOptions = [
   {
     image: '/images/ALLNYATIBAGS.webp',
-    title: '50 Kg Bags',
+    title: '50 kg Bags',
     description: 'Standard packaging ideal for small to medium projects. Easy to handle, transport, and store on any construction site.'
   },
   {
@@ -297,6 +297,7 @@ export default function ProductsPage() {
             alt={pt('productsPage.hero.title')}
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
             onError={() => setHeroImageError(true)}
           />

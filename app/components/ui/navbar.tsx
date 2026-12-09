@@ -6,6 +6,11 @@ import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence, animate, useMotionValue, useReducedMotion, type PanInfo } from 'framer-motion'
 import { useTranslations } from '@/app/hooks/useTranslations'
+import { useLanguage } from '@/app/contexts/LanguageContext'
+import homeEn from '@/app/translations/home-sections-en.json'
+import homeSw from '@/app/translations/home-sections-sw.json'
+
+type NavBlurbs = typeof homeEn.navBlurbs
 
 interface NavDropdownItem {
   name: string;
@@ -34,27 +39,27 @@ const ICONS: Record<string, string> = {
   max32: 'M3 6h8v4H3zM13 6h8v4h-8zM3 14h8v4H3zM13 14h8v4h-8z',
 }
 
-const getNavLinks = (t: (key: string) => string): NavLink[] => [
+const getNavLinks = (t: (key: string) => string, b: NavBlurbs): NavLink[] => [
   {
     name: t('nav.about'),
-    path: '/about',
+    path: '/about/about-us',
     dropdown: [
-      { name: t('nav.about'), path: '/about/about-us', icon: ICONS.about, blurb: 'Our story & leadership' },
-      { name: t('nav.plant'), path: '/about/plant', icon: ICONS.plant, blurb: 'Production & capacity' },
-      { name: t('nav.certifications'), path: '/about/certifications', icon: ICONS.certifications, blurb: 'ISO & TBS standards' },
-      { name: t('nav.csr'), path: '/about/csr', icon: ICONS.csr, blurb: 'Community impact' },
-      { name: t('nav.codeOfConduct'), path: '/about/code-of-conduct', icon: ICONS.codeOfConduct, blurb: 'How we do business' },
-      { name: t('nav.brochure'), path: '/about/brochure', icon: ICONS.brochure, blurb: 'Download company profile' },
+      { name: t('nav.about'), path: '/about/about-us', icon: ICONS.about, blurb: b.about },
+      { name: t('nav.plant'), path: '/about/plant', icon: ICONS.plant, blurb: b.plant },
+      { name: t('nav.certifications'), path: '/about/certifications', icon: ICONS.certifications, blurb: b.certifications },
+      { name: t('nav.csr'), path: '/about/csr', icon: ICONS.csr, blurb: b.csr },
+      { name: t('nav.codeOfConduct'), path: '/about/code-of-conduct', icon: ICONS.codeOfConduct, blurb: b.codeOfConduct },
+      { name: t('nav.brochure'), path: '/about/brochure', icon: ICONS.brochure, blurb: b.brochure },
     ]
   },
   {
     name: t('nav.products'),
     path: '/products',
     dropdown: [
-      { name: t('products.items.425r.name'), path: '/products#super-42', icon: ICONS.super42, blurb: '42.5R — fast early strength' },
-      { name: t('products.items.425n.name'), path: '/products#duramax-42', icon: ICONS.duramax42, blurb: '42.5N — balanced & versatile' },
-      { name: t('products.items.opc.name'), path: '/products#premium-opc', icon: ICONS.opc, blurb: 'CEM I — specialized strength' },
-      { name: t('products.items.325n.name'), path: '/products#max-32', icon: ICONS.max32, blurb: '32.5N — economic masonry' },
+      { name: t('products.items.425r.name'), path: '/products#super-42', icon: ICONS.super42, blurb: b.super42 },
+      { name: t('products.items.425n.name'), path: '/products#duramax-42', icon: ICONS.duramax42, blurb: b.duramax42 },
+      { name: t('products.items.opc.name'), path: '/products#premium-opc', icon: ICONS.opc, blurb: b.opc },
+      { name: t('products.items.325n.name'), path: '/products#max-32', icon: ICONS.max32, blurb: b.max32 },
     ]
   },
   { name: t('nav.quality'), path: '/quality-control' },
@@ -68,7 +73,8 @@ const getNavLinks = (t: (key: string) => string): NavLink[] => [
 
 export default function Navbar() {
   const { t } = useTranslations();
-  const navLinks = getNavLinks(t);
+  const { language } = useLanguage();
+  const navLinks = getNavLinks(t, (language === 'sw' ? homeSw : homeEn).navBlurbs);
   const pathname = usePathname()
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
@@ -253,6 +259,8 @@ export default function Navbar() {
   const isActivePath = (path: string) => {
     if (path === pathname) return true
     if (path === '/blog' && pathname.startsWith('/blog/')) return true
+    // The About menu points at /about/about-us but owns every /about/* page
+    if (path === '/about/about-us' && pathname.startsWith('/about/')) return true
     return false
   }
 
@@ -297,7 +305,7 @@ export default function Navbar() {
                       <Link
                         href={link.path}
                         className={`px-3 py-6 flex items-center text-sm transition-all duration-300 relative
-                          ${isActivePath(link.path) ? 'text-nyati-navy font-semibold' : 'text-nyati-navy hover:text-nyati-orange'}`}
+                          ${isActivePath(link.path) ? 'text-nyati-navy font-semibold' : 'text-nyati-navy hover:text-nyati-orange-dark'}`}
                         onClick={(e) => link.dropdown && toggleMobileDropdown(index, e)}
                       >
                         <span className="relative z-10">{link.name}</span>
@@ -467,7 +475,7 @@ export default function Navbar() {
                       className={`flex w-full items-center justify-between px-4 py-3 text-left transition-colors
                         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-nyati-orange
                         ${activeDropdown === index
-                          ? 'text-nyati-orange bg-nyati-orange/5'
+                          ? 'text-nyati-orange-dark bg-nyati-orange/5'
                           : 'text-nyati-navy hover:bg-gray-50'}`}
                       onClick={() => toggleMobileDropdown(index)}
                       aria-expanded={activeDropdown === index}
@@ -506,8 +514,8 @@ export default function Navbar() {
                                   className={`flex items-center px-4 py-2.5 text-sm transition-colors
                                     focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-nyati-orange
                                     ${isActiveItem(item.path)
-                                      ? 'text-nyati-orange font-semibold'
-                                      : 'text-nyati-navy hover:text-nyati-orange'}`}
+                                      ? 'text-nyati-orange-dark font-semibold'
+                                      : 'text-nyati-navy hover:text-nyati-orange-dark'}`}
                                   onClick={toggleMenu}
                                 >
                                   <span className="w-1.5 h-1.5 rounded-full bg-nyati-orange inline-block mr-2 shrink-0"></span>

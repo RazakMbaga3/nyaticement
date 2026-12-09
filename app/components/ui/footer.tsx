@@ -4,6 +4,13 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { useTranslations } from '@/app/hooks/useTranslations'
 
+// Contact details are identical in both languages, so they are constants:
+// rendering them from translations left the server HTML with empty
+// mailto:/tel: links until the translation files loaded on the client.
+const CONTACT_EMAIL = 'info@lakecement.co.tz'
+const CONTACT_PHONE = '+255 658 888 999'
+const CONTACT_ADDRESS = 'ATC House, Plot 773/40'
+
 export default function Footer() {
   const { t } = useTranslations();
 
@@ -33,7 +40,7 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-[11px] uppercase tracking-wider text-white/50">{t('contact.form.email')}</p>
-                  <a href={`mailto:${t('contact.email')}`} className="text-sm text-white hover:text-nyati-orange transition-colors">{t('contact.email')}</a>
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="text-sm text-white hover:text-nyati-orange transition-colors">{CONTACT_EMAIL}</a>
                 </div>
               </div>
 
@@ -45,7 +52,7 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-[11px] uppercase tracking-wider text-white/50">{t('contact.form.address')}</p>
-                  <span className="text-sm text-white">{t('contact.address')}</span>
+                  <span className="text-sm text-white">{CONTACT_ADDRESS}</span>
                 </div>
               </div>
 
@@ -57,7 +64,7 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-[11px] uppercase tracking-wider text-white/50">{t('contact.form.phone')}</p>
-                  <a href={`tel:${t('contact.phone').replace(/\s+/g, '')}`} className="text-sm text-white hover:text-nyati-orange transition-colors">{t('contact.phone')}</a>
+                  <a href={`tel:${CONTACT_PHONE.replace(/\s+/g, '')}`} className="text-sm text-white hover:text-nyati-orange transition-colors">{CONTACT_PHONE}</a>
                 </div>
               </div>
             </div>

@@ -20,7 +20,7 @@ export default function AdvantageItem({ title, description, index }: AdvantageIt
       className="bg-white border border-gray-200 p-6 transition-all hover:border-nyati-orange group"
     >
       <h3 className="text-lg font-bold text-nyati-navy mb-2">
-        <span className="text-nyati-navy group-hover:text-nyati-orange transition-colors">›</span> {title}
+        <span className="text-nyati-navy group-hover:text-nyati-orange-dark transition-colors">›</span> {title}
       </h3>
       <p className="text-gray-600 text-sm leading-relaxed">{description}</p>
     </motion.div>

@@ -210,7 +210,7 @@ export default function ContactPage() {
       title: pt('contactPage.offices.locations.corporate.title') || "Corporate Office",
       name: "IPN Pathak",
       position: pt('contactPage.offices.locations.corporate.position') || "Strategic Business Head",
-      address: pt('contactPage.offices.locations.corporate.address') || "First Floor, ATC House, Plot 773/40, Ohio Street,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
+      address: pt('contactPage.offices.locations.corporate.address') || "First Floor, ATC House, Plot 773/40, Ohio Street,\nP.O. Box 40707, Dar es Salaam, Tanzania",
       phone: pt('contactPage.offices.locations.corporate.phone') || "Tel: +255 22 2139610",
       email: "indra.pathak@lakecement.co.tz"
     },
@@ -218,18 +218,18 @@ export default function ContactPage() {
       title: pt('contactPage.offices.locations.plant.title') || "Plant",
       name: "Pavan Gandhi",
       position: pt('contactPage.offices.locations.plant.position') || "Chief Plant Operations Officer",
-      address: pt('contactPage.offices.locations.plant.address') || "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
-      phone: pt('contactPage.offices.locations.plant.phone') || "Tel:  +255 777 286 841",
+      address: pt('contactPage.offices.locations.plant.address') || "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nP.O. Box 40707, Dar es Salaam, Tanzania",
+      phone: pt('contactPage.offices.locations.plant.phone') || "Tel: +255 777 286 841",
       email: "pavan.gandhi@lakecement.co.tz"
     },
     sales: [
       {
-        region: pt('contactPage.offices.sales.regions.0.region') || "Dar Es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Projects",
+        region: pt('contactPage.offices.sales.regions.0.region') || "Dar es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Projects",
         email: "sales@lakecement.co.tz",
         phone: pt('contactPage.offices.sales.regions.0.phone') || "Tel: +255 713 556 004"
       },
       {
-        region: pt('contactPage.offices.sales.regions.1.region') || "Morogoro | Dodoma | Singida | Southern Highland",
+        region: pt('contactPage.offices.sales.regions.1.region') || "Morogoro | Dodoma | Singida | Southern Highlands",
         email: "ajit.singh@lakecement.co.tz",
         phone: pt('contactPage.offices.sales.regions.1.phone') || "Tel: +255 677 111 083"
       },
@@ -251,6 +251,7 @@ export default function ContactPage() {
             alt="Contact Us"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
@@ -334,7 +335,7 @@ export default function ContactPage() {
               <div className="p-5">
                 {/* Corporate Office Section */}
                 <div className="mb-4 pb-6 border-b border-gray-100">
-                  <h4 className="font-bold text-nyati-orange text-lg">Corporate Office</h4>
+                  <h4 className="font-bold text-nyati-orange-dark text-lg">Corporate Office</h4>
                   
                   <div className="space-y-0">
                     <div className="flex items-start">
@@ -359,14 +360,14 @@ export default function ContactPage() {
                       <svg className="w-4 h-4 text-nyati-orange mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                       </svg>
-                      <a href={`mailto:${contactInfo.corporate.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange transition-colors">{contactInfo.corporate.email}</a>
+                      <a href={`mailto:${contactInfo.corporate.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange-dark transition-colors">{contactInfo.corporate.email}</a>
                     </div>
                   </div>
                 </div>
                 
                 {/* Plant Section */}
                 <div>
-                  <h4 className="font-bold text-nyati-orange text-lg">Plant</h4>
+                  <h4 className="font-bold text-nyati-orange-dark text-lg">Plant</h4>
                   
                   <div className="space-y-0">
                     <div className="flex items-start">
@@ -391,7 +392,7 @@ export default function ContactPage() {
                       <svg className="w-4 h-4 text-nyati-orange mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                       </svg>
-                      <a href={`mailto:${contactInfo.plant.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange transition-colors">{contactInfo.plant.email}</a>
+                      <a href={`mailto:${contactInfo.plant.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange-dark transition-colors">{contactInfo.plant.email}</a>
                     </div>
                   </div>
                 </div>
@@ -426,7 +427,7 @@ export default function ContactPage() {
                           <svg className="w-4 h-4 text-nyati-orange mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                           </svg>
-                          <a href={`mailto:${region.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange transition-colors">{region.email}</a>
+                          <a href={`mailto:${region.email}`} className="text-sm text-nyati-navy hover:text-nyati-orange-dark transition-colors">{region.email}</a>
                         </div>
                       </div>
                     </div>
@@ -549,7 +550,7 @@ export default function ContactPage() {
                       {fieldError('email')}
                     </motion.div>
 
-                    <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="firmName" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.firmName') || "Firm's Name"}</label>
+                    <motion.div className="form-group" variants={itemVariants}>                      <label htmlFor="firmName" className="block text-sm font-medium text-gray-700 mb-2">{pt('contactPage.form.fields.firmName') || "Company Name"}</label>
                       <input 
                         type="text" 
                         id="firmName" 

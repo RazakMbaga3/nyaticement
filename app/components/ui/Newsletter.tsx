@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { useLanguage } from '@/app/contexts/LanguageContext'
 import { useTranslations } from '@/app/hooks/useTranslations'
 import csrEn from '@/app/translations/csr-en.json'
@@ -12,6 +12,7 @@ interface SubscribeStatus {
 }
 
 export default function Newsletter() {
+  const emailId = useId();
   const [email, setEmail] = useState('');
   const [subscribeStatus, setSubscribeStatus] = useState<SubscribeStatus | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -75,8 +76,13 @@ export default function Newsletter() {
         )}
 
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+          <label htmlFor={emailId} className="sr-only">
+            {language === 'sw' ? 'Anwani ya barua pepe' : 'Email address'}
+          </label>
           <input
+            id={emailId}
             type="email"
+            autoComplete="email"
             placeholder={getTranslation('newsletter.inputPlaceholder')}
             value={email}
             onChange={(e) => setEmail(e.target.value)}

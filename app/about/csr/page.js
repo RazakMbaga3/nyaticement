@@ -233,6 +233,7 @@ export default function EnhancedCSRPage() {
             alt="Corporate Social Responsibility"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
@@ -369,7 +370,7 @@ export default function EnhancedCSRPage() {
                     </p>
                     <Link 
                       href={`/news/${article.id}`}
-                      className="inline-flex items-center text-nyati-navy font-semibold hover:text-nyati-orange text-sm transition-colors"
+                      className="inline-flex items-center text-nyati-navy font-semibold hover:text-nyati-orange-dark text-sm transition-colors"
                     >                      {pt('csrPage.impactStories.readMore')}
                       <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />

@@ -34,7 +34,7 @@ export default function CompactInfoCard({ title, imageSrc, description, linkPath
         <p className="text-gray-600 text-sm leading-relaxed mb-4">{description}</p>
         <Link
           href={linkPath}
-          className="text-nyati-navy hover:text-nyati-orange text-sm font-semibold flex items-center"
+          className="text-nyati-navy hover:text-nyati-orange-dark text-sm font-semibold flex items-center"
         >
           LEARN MORE
           <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

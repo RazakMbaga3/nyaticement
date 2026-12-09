@@ -27,7 +27,7 @@ export default function FeaturesGrid() {
     {
       id: 3,
       title: t('sustainability.title') || t('sustainabilityPage.title'),
-      image: '/images/img/nyati92.jpg',
+      image: '/images/img/nyati92-opt.jpg',
       text: t('sustainability.description') || t('sustainabilityPage.description'),
       link: '/sustainability'
     }
@@ -83,6 +83,7 @@ export default function FeaturesGrid() {
                   src={feature.image}
                   alt={feature.title}
                   fill
+                  sizes="(min-width: 1280px) 416px, (min-width: 768px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-nyati-navy/90 via-nyati-navy/10 to-transparent"></div>
@@ -99,7 +100,7 @@ export default function FeaturesGrid() {
                 </p>
                 <Link
                   href={feature.link}
-                  className="group/link mt-auto pt-4 border-t border-gray-100 inline-flex items-center gap-2 text-sm font-semibold text-nyati-navy transition-colors hover:text-nyati-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nyati-orange"
+                  className="group/link mt-auto pt-4 border-t border-gray-100 inline-flex items-center gap-2 text-sm font-semibold text-nyati-navy transition-colors hover:text-nyati-orange-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nyati-orange"
                 >
                   <span>{t('common.readMore')}</span>
                   <svg

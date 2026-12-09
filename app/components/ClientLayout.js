@@ -16,8 +16,10 @@ export default function ClientLayout({ children }) {
   const { isLoading } = useLanguage();
   const pathname = usePathname();
   
-  // Check if we're on a news article page to avoid duplicate language switchers
-  const isNewsArticlePage = pathname && pathname.startsWith('/news/') && pathname !== '/news';
+  // News article pages (/news/<numeric id>) render their own language switcher.
+  // Category listings (/news/company, /news/csr, /news/products) do not, so
+  // they must keep the global one.
+  const isNewsArticlePage = !!pathname && /^\/news\/\d+\/?$/.test(pathname);
   
   return (
     <>

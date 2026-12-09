@@ -358,6 +358,7 @@ export default function CertificationsClient({ certifications }) {
             alt="Our Certifications"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>
@@ -437,7 +438,7 @@ export default function CertificationsClient({ certifications }) {
                           </motion.div>
                         </div>
                       )}
-                      <h3 className="text-lg font-semibold text-nyati-navy mb-3 group-hover:text-nyati-orange transition-colors">
+                      <h3 className="text-lg font-semibold text-nyati-navy mb-3 group-hover:text-nyati-orange-dark transition-colors">
                         {item.title}
                       </h3>
                       {item.subItems && item.subItems.length > 0 && (

@@ -87,7 +87,7 @@ export default function NewProductCard({ product, index }: NewProductCardProps) 
             {title}
           </h2>
           {subtitle && (
-            <h3 className="text-base font-semibold mb-3 text-nyati-orange">
+            <h3 className="text-base font-semibold mb-3 text-nyati-orange-dark">
               {subtitle}
             </h3>
           )}
@@ -163,7 +163,7 @@ export default function NewProductCard({ product, index }: NewProductCardProps) 
           {/* Show More/Less Button */}
           {((features.length > 3) || (applications.length > 3)) && (
             <motion.button
-              className="mt-4 text-nyati-navy text-sm font-semibold flex items-center hover:text-nyati-orange transition-colors duration-300"
+              className="mt-4 text-nyati-navy text-sm font-semibold flex items-center hover:text-nyati-orange-dark transition-colors duration-300"
               onClick={() => setIsExpanded(!isExpanded)}
               whileTap={{ scale: 0.97, transition: springUI }}
               initial={{ opacity: 0 }}

@@ -30,6 +30,7 @@ export default function PackagingOption({ image, title, description, index }: Pa
             src={image}
             alt={title}
             fill
+            sizes="(min-width: 1152px) 368px, (min-width: 768px) 33vw, 100vw"
             className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
             onError={() => {
               console.log(`Error loading image: ${image}`);

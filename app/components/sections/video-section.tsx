@@ -5,6 +5,7 @@ import { useRef, useState } from 'react'
 import { motion, useInView, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 import { useTranslations } from '@/app/hooks/useTranslations'
+import { useLanguage } from '@/app/contexts/LanguageContext'
 import { springUI } from '@/app/lib/motion-presets'
 import SectionHeader from '@/app/components/ui/SectionHeader'
 
@@ -49,6 +50,9 @@ export default function VideoSection() {
   const isInView = useInView(ref, { once: true, amount: 0.1 })
   const [activeTab, setActiveTab] = useState('videos')
   const { t } = useTranslations()
+  const { language } = useLanguage()
+  const playLabel = (title: string) =>
+    language === 'sw' ? `Cheza video: ${title}` : `Play video: ${title}`
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -137,14 +141,14 @@ export default function VideoSection() {
                 variants={itemVariants}
               >
                 <motion.div
-                  className="bg-white rounded-sm shadow-xl overflow-hidden group transition-all duration-500 hover:shadow-2xl transform hover:-translate-y-1"
-                  whileHover={{ y: -5, transition: springUI }}
+                  className="bg-white border border-gray-200 overflow-hidden group"
                 >
                   <div className="aspect-video relative overflow-hidden">
                     <Image
                       src={mainVideo.thumbnail}
                       alt={t(mainVideo.titleKey) || mainVideo.defaultTitle}
                       fill
+                      sizes="(min-width: 1024px) 66vw, 100vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10 flex items-center justify-center">
@@ -152,11 +156,12 @@ export default function VideoSection() {
                         href={mainVideo.url}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={playLabel(t(mainVideo.titleKey) || mainVideo.defaultTitle)}
                         className="w-20 h-20 rounded-full bg-nyati-orange/90 flex items-center justify-center transform transition-transform duration-500"
                         whileHover={{ scale: 1.1, transition: springUI }}
                         whileTap={{ scale: 0.9, transition: springUI }}
                       >
-                        <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                           <path d="M8 5v14l11-7z" />
                         </svg>
                       </motion.a>
@@ -171,7 +176,7 @@ export default function VideoSection() {
                       href={mainVideo.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center font-semibold text-nyati-navy hover:text-nyati-orange transition-colors duration-300 group/link"
+                      className="inline-flex items-center font-semibold text-nyati-navy hover:text-nyati-orange-dark transition-colors duration-300 group/link"
                       whileHover={{ x: 5, transition: springUI }}
                     >
                       <span>{t('videos.watchOnYouTube')}</span>
@@ -199,7 +204,7 @@ export default function VideoSection() {
                 {secondaryVideos.map((video, index) => (
                   <motion.div
                     key={index}
-                    className="bg-white rounded-sm shadow-lg overflow-hidden group transition-all duration-300 hover:shadow-xl transform hover:-translate-y-1"
+                    className="bg-white border border-gray-200 overflow-hidden group"
                     variants={itemVariants}
                   >
                     <div className="flex flex-col sm:flex-row lg:flex-col">
@@ -207,6 +212,7 @@ export default function VideoSection() {
                           src={video.thumbnail}
                           alt={t(video.titleKey) || video.defaultTitle}
                           fill
+                          sizes="(min-width: 1024px) 33vw, 100vw"
                           className="object-cover"
                         />
                         <div className="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -214,11 +220,12 @@ export default function VideoSection() {
                             href={video.url}
                             target="_blank"
                             rel="noopener noreferrer"
+                            aria-label={playLabel(t(video.titleKey, video.defaultTitle))}
                             className="w-12 h-12 rounded-full bg-nyati-orange flex items-center justify-center"
                             whileHover={{ scale: 1.1, transition: springUI }}
                             whileTap={{ scale: 0.9, transition: springUI }}
                           >
-                            <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                               <path d="M8 5v14l11-7z" />
                             </svg>
                           </motion.a>
@@ -230,7 +237,7 @@ export default function VideoSection() {
                           href={video.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-sm inline-flex items-center font-semibold text-nyati-navy hover:text-nyati-orange transition-colors duration-300"
+                          className="text-sm inline-flex items-center font-semibold text-nyati-navy hover:text-nyati-orange-dark transition-colors duration-300"
                           whileHover={{ x: 3, transition: springUI }}
                         >                          <span>{t('videos.watchVideo')}</span>
                           <svg className="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -250,7 +257,7 @@ export default function VideoSection() {
                     href="https://www.youtube.com/channel/UChjS00dKvqhw0uSoepoqIIQ"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center bg-nyati-navy hover:bg-nyati-navy/5 text-white px-6 py-3 rounded-sm transition-colors duration-300 shadow-md"
+                    className="inline-flex items-center bg-nyati-navy hover:bg-nyati-navy/90 text-white px-6 py-3 transition-colors duration-300"
                     whileHover={{ scale: 1.05, transition: springUI }}
                     whileTap={{ scale: 0.95, transition: springUI }}
                   >
@@ -275,7 +282,7 @@ export default function VideoSection() {
               className="mt-12"
             >
               <motion.div
-                className="max-w-4xl mx-auto bg-gradient-to-br from-nyati-navy to-navy-700 rounded-sm shadow-xl p-8 text-white"
+                className="max-w-4xl mx-auto bg-gradient-to-br from-nyati-navy to-navy-700 p-8 text-white"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
