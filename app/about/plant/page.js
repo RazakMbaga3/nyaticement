@@ -200,7 +200,7 @@ export default function PlantPage() {
         </div>
       </section>
 
-      <main className="container mx-auto px-4 max-w-6xl py-12">
+      <div className="container mx-auto px-4 max-w-6xl py-12">
         {/* Introduction */}
         <motion.div
           variants={fadeIn}
@@ -286,7 +286,7 @@ export default function PlantPage() {
             ))
           }
         </motion.div>
-      </main>
+      </div>
     </div>
   );
 }

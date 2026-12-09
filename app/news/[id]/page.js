@@ -200,7 +200,7 @@ export default function NewsArticlePage({ params }) {
         </div>
       </section>
 
-      <main className="relative mt-6 z-30">
+      <div className="relative mt-6 z-30">
         <div className="container mx-auto px-4 max-w-5xl">
           <div className="bg-white border border-gray-200 p-8 md:p-12 mb-12">
             {/* Article Content */}
@@ -396,12 +396,8 @@ export default function NewsArticlePage({ params }) {
             </Link>
           </div>
           
-          {/* Bottom decorative element */}
-          <div className="flex justify-center mb-8">
-            <div className="w-32 h-1 bg-gradient-to-r from-nyati-navy via-nyati-orange to-nyati-green"></div>
-          </div>
         </div>
-      </main>
+      </div>
     </div>
   )
 }

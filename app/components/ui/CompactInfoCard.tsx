@@ -17,6 +17,7 @@ export default function CompactInfoCard({ title, imageSrc, description, linkPath
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
       transition={{ delay: index * 0.1 }}
       className="bg-white border border-gray-200 overflow-hidden transition-all hover:border-nyati-orange"
     >

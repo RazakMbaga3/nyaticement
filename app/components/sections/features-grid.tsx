@@ -1,5 +1,6 @@
 'use client'
 
+import SectionHeader from '@/app/components/ui/SectionHeader'
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import Image from 'next/image'
@@ -61,17 +62,8 @@ export default function FeaturesGrid() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="max-w-3xl mb-10 pb-8 border-b border-nyati-navy/10"
         >
-          <div className="flex items-center gap-2.5 mb-4">
-            <span className="block w-7 h-0.5 bg-nyati-orange" />
-            <span className="text-nyati-navy text-xs font-bold tracking-[0.18em] uppercase">
-              {t('homePage.featuresSubtitle')}
-            </span>
-          </div>
-          <h2 className="text-2xl md:text-4xl font-bold text-nyati-navy">
-            {t('homePage.featuresTitle')}
-          </h2>
+          <SectionHeader eyebrow={t('homePage.featuresSubtitle')} title={t('homePage.featuresTitle')} />
         </motion.div>
 
         <motion.div

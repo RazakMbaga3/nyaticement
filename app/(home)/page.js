@@ -11,7 +11,7 @@ import CTABanner from '@/app/components/sections/cta-banner'
 
 export default function Home() {
   return (
-    <main className="overflow-hidden">
+    <div className="overflow-hidden">
       <Hero />
       <StatsStrip />
       <ProductsSlider />
@@ -19,6 +19,6 @@ export default function Home() {
       <VideoSection />
       <BlogHighlights />
       <CTABanner />
-    </main>
+    </div>
   )
 }

@@ -1,5 +1,6 @@
 ﻿'use client';
 
+import SectionHeader from '@/app/components/ui/SectionHeader'
 import { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -263,21 +264,19 @@ export default function EnhancedCSRPage() {
         </div>
       </section>
 
-      <main className="py-12">
+      <div className="py-12">
         {/* CSR Initiatives Section */}
-        <div className="container mx-auto px-4 max-w-6xl py-16">
+        <div className="container mx-auto px-4 max-w-7xl py-16">
           <motion.div
             variants={fadeIn}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="text-center mb-12"
-          >            <h2 className="text-3xl font-bold text-nyati-green mb-4">
-              {pt('csrPage.approach.title')}
-            </h2>
-            <p className="text-gray-700 max-w-4xl mx-auto">
-              {pt('csrPage.approach.description')}
-            </p>
+            className=" mb-12"
+          >            <SectionHeader
+              title={pt('csrPage.approach.title')}
+              intro={pt('csrPage.approach.description')}
+            />
           </motion.div>
 
           {/* Initiatives Grid */}
@@ -331,15 +330,13 @@ export default function EnhancedCSRPage() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="bg-gray-50 py-4"
+          className="bg-gray-50 py-16"
         >
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="text-center mb-6">              <h2 className="text-3xl font-bold text-nyati-green mb-4">
-                {pt('csrPage.impactStories.title')}
-              </h2>
-              <p className="text-gray-700 max-w-3xl mx-auto">
-                {pt('csrPage.impactStories.description')}
-              </p>
+            <div className=" mb-6">              <SectionHeader
+                title={pt('csrPage.impactStories.title')}
+                intro={pt('csrPage.impactStories.description')}
+              />
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -402,22 +399,17 @@ export default function EnhancedCSRPage() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="bg-white py-6"
+          className="bg-white py-16"
         >
-          <div className="container mx-auto px-4 max-w-6xl">
-          <div className="text-center mb-2">            <h2 className="text-3xl font-bold text-nyati-green mb-4">
-              {pt('csrPage.getInvolved.title')}
-            </h2>
-            <p className="text-gray-700 max-w-3xl mx-auto">
-              {pt('csrPage.getInvolved.description')}
-            </p>
-            </div>
-          </div>
+          <div className="container mx-auto px-4 max-w-7xl">
+            <SectionHeader
+              title={pt('csrPage.getInvolved.title')}
+              intro={pt('csrPage.getInvolved.description')}
+            />
 
           <div className="grid md:grid-cols-2 gap-8">
             <motion.div 
-              whileHover={{ y: -10 }}
-              className="bg-gray-50 border border-gray-200 p-8"
+              className="bg-gray-50 border border-gray-200 hover:border-nyati-orange transition-colors p-8"
             >
               <div className="w-16 h-16 bg-nyati-green/10 flex items-center justify-center mb-2">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-nyati-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -441,8 +433,7 @@ export default function EnhancedCSRPage() {
             </motion.div>
 
             <motion.div 
-              whileHover={{ y: -10 }}
-              className="bg-gray-50 border border-gray-200 p-8"
+              className="bg-gray-50 border border-gray-200 hover:border-nyati-orange transition-colors p-8"
             >
               <div className="w-16 h-16 bg-nyati-green/10 flex items-center justify-center mb-2">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-nyati-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -465,6 +456,7 @@ export default function EnhancedCSRPage() {
               </Link>
             </motion.div>
           </div>
+          </div>
         </motion.section>
 
         {/* Newsletter Section */}
@@ -478,11 +470,7 @@ export default function EnhancedCSRPage() {
           <Newsletter />
         </motion.div>
 
-        {/* Bottom decorative element */}
-        <div className="flex justify-center mb-8">
-          <div className="w-32 h-1 bg-gradient-to-r from-nyati-green via-nyati-orange to-nyati-navy"></div>
-        </div>
-      </main>
+      </div>
     </div>
   )
 }

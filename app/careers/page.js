@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useLanguage } from '@/app/contexts/LanguageContext'
 import { useTranslations } from '@/app/hooks/useTranslations'
@@ -163,9 +162,9 @@ export default function CareersPage() {
       </section>
       <div className="container mx-auto px-4">
         {/* Main content */}
-        <div className="relative bg-white min-h-screen z-10 border border-gray-200 mt-12">
-          <div className="bg-white w-full h-full">
-            <main className="py-16">
+        <div className="relative z-10">
+          <div className="w-full">
+            <div className="py-16 md:py-20">
                 <div className="container mx-auto px-4 max-w-6xl">
                   {/* Mission Statement - More compact */}
                   <motion.div 
@@ -195,11 +194,11 @@ export default function CareersPage() {
                     variants={containerVariants}
                     className="mb-10"
                   >
-                    <div className="flex items-center mb-6">
-                      <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-                      <h2 className="text-2xl md:text-3xl font-black px-4 text-nyati-navy">{pt('careersPage.joinTeam.title')}</h2>
-                      <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
-                    </div>
+                    <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('careersPage.joinTeam.title')}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                       {Array.isArray(pageTranslations?.careersPage?.joinTeam?.values) ? 
@@ -316,11 +315,11 @@ export default function CareersPage() {
                       variants={containerVariants}
                       className="lg:col-span-7"
                     >
-                      <div className="flex items-center mb-4">
-                        <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-                        <h2 className="text-2xl md:text-3xl font-black px-4 text-nyati-navy">{pt('careersPage.whyWorkWithUs.title')}</h2>
-                        <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
-                      </div>
+                      <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('careersPage.whyWorkWithUs.title')}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
                       
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {Array.isArray(pageTranslations?.careersPage?.whyWorkWithUs?.benefits) ? 
@@ -401,26 +400,15 @@ export default function CareersPage() {
                     transition={{ duration: 0.6 }}
                     className="mt-12"
                   >
-                    <div className="bg-nyati-navy overflow-hidden relative border-t-2 border-nyati-orange">
-                      {/* Right side image */}
-                      <div className="absolute right-0 top-0 h-full w-full md:w-1/3 lg:w-2/5 z-0">
-                        <div className="relative w-full h-full">
-                          <Image
-                            src="/images/LakeCementStaffs91.jpg"
-                            alt="Join Our Team"
-                            fill
-                            className="object-cover"
-                          />
-                        </div>
-                      </div>
-                      
-                      {/* Content container */}
-                      <div className="relative z-10 p-6 lg:p-8 flex flex-col lg:flex-row items-start justify-between">
-                        <div className="flex-1 mb-6 lg:mb-0 max-w-2xl pr-0 md:pr-4">
+                    <div className="bg-nyati-navy overflow-hidden border-t-2 border-nyati-orange grid md:grid-cols-5">
+                      {/* Content */}
+                      <div className="md:col-span-3 p-6 lg:p-10 flex flex-col justify-center order-2 md:order-1">
+                        <div>
                           <motion.h2 
                             className="text-2xl lg:text-3xl font-black text-white mb-3"
                             initial={{ opacity: 0, y: 10 }}
                             whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
                             transition={{ duration: 0.7 }}
                           >
                             {pt('careersPage.cta.title')}
@@ -429,6 +417,7 @@ export default function CareersPage() {
                             className="text-lg text-white/90 leading-relaxed"
                             initial={{ opacity: 0, y: 10 }}
                             whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
                             transition={{ duration: 0.7, delay: 0.2 }}
                           >
                             {pt('careersPage.cta.description')} <span className="font-semibold text-nyati-light-orange">{pt('careersPage.cta.emailLabel')}</span>
@@ -438,24 +427,33 @@ export default function CareersPage() {
                             className="mt-6"
                             initial={{ opacity: 0, y: 10 }}
                             whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
                             transition={{ duration: 0.7, delay: 0.3 }}
                           >
-                            <Link 
-                              href="/contact" 
-                              className="inline-block bg-nyati-orange hover:bg-nyati-orange/90 text-white font-semibold px-8 py-4 transition-all duration-300"
+                            <a
+                              href={`mailto:${pt('careersPage.cta.emailLabel')}`}
+                              className="inline-block bg-nyati-orange hover:bg-nyati-orange/90 text-white font-semibold px-8 py-4 transition-colors duration-300"
                             >
                               {pt('careersPage.cta.buttonText')}
-                            </Link>
+                            </a>
                           </motion.div>
                         </div>
+                      </div>
+                      {/* Photo */}
+                      <div className="relative md:col-span-2 h-56 md:h-auto md:min-h-[280px] order-1 md:order-2">
+                        <Image
+                          src="/images/LakeCementStaffs91.jpg"
+                          alt="Lake Cement team members"
+                          fill
+                          sizes="(min-width: 768px) 40vw, 100vw"
+                          className="object-cover"
+                        />
                       </div>
                     </div>
                   </motion.section>
                 </div>
-              </main>
+              </div>
             </div>
-            {/* Additional white space to ensure footer overlap */}
-            <div className="bg-white h-32"></div>
           </div>
         </div>
       </div>

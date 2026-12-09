@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import { useLanguage } from '@/app/contexts/LanguageContext';
+import SectionHeader from '@/app/components/ui/SectionHeader';
 
 interface PostContent {
   title: string;
@@ -87,37 +88,37 @@ const categories = [
   {
     id: 'technical-knowledge',
     name: 'Technical Knowledge',
-    color: 'bg-blue-100 text-blue-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'construction-best-practices',
     name: 'Construction Best Practices',
-    color: 'bg-amber-100 text-amber-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'diy-home-building',
     name: 'DIY & Home Building',
-    color: 'bg-green-100 text-green-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'sustainability-innovation',
     name: 'Sustainability & Innovation',
-    color: 'bg-teal-100 text-teal-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'industry-insights',
     name: 'Industry Insights',
-    color: 'bg-violet-100 text-violet-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'application-guides',
     name: 'Application Guides',
-    color: 'bg-orange-100 text-orange-800',
+    color: 'bg-nyati-navy text-white',
   },
   {
     id: 'customer-spotlights',
     name: 'Customer Spotlights',
-    color: 'bg-red-100 text-red-800',
+    color: 'bg-nyati-navy text-white',
   }
 ];
 
@@ -126,12 +127,21 @@ export default function BlogHighlights() {
   const { language } = useLanguage();
 
   return (
-    <section className="py-16 bg-white">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-3 text-nyati-navy">{t('blog.title')}</h2>
-          <p className="text-lg text-nyati-gray">{t('blog.subtitle')}</p>
-        </div>
+    <section className="py-16 md:py-20 bg-gray-50 border-t border-gray-200">
+      <div className="container mx-auto px-4 max-w-7xl">
+        <SectionHeader
+          title={t('blog.title')}
+          intro={t('blog.subtitle')}
+          action={
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-nyati-navy hover:text-nyati-orange transition-colors"
+            >
+              {t('common.viewAll')}
+              <span aria-hidden="true">&rarr;</span>
+            </Link>
+          }
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {featuredPosts.map((post) => {
@@ -173,12 +183,6 @@ export default function BlogHighlights() {
             );
           })}
         </div>
-
-        <div className="text-center mt-10">
-          <Link href="/blog" className="btn-primary">
-            {t('common.viewAll')}
-          </Link>
-        </div>
       </div>
     </section>
   );
@@ -194,9 +198,9 @@ function getCategoryColor(category: string): string {
 
   // Fallback to hardcoded mapping for specific categories
   const categoryMap: Record<string, string> = {
-    'Technical Knowledge': 'bg-blue-100 text-blue-800',
-    'Construction Best Practices': 'bg-amber-100 text-amber-800',
-    'Industry Insights': 'bg-green-100 text-green-800'
+    'Technical Knowledge': 'bg-nyati-navy text-white',
+    'Construction Best Practices': 'bg-nyati-orange text-nyati-navy',
+    'Industry Insights': 'bg-gray-200 text-nyati-navy'
   };
 
   return categoryMap[category] || 'bg-gray-100 text-gray-800';

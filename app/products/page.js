@@ -1,5 +1,6 @@
 'use client'
 
+import SectionHeader from '@/app/components/ui/SectionHeader'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef, useState } from 'react'
 import Image from 'next/image'
@@ -407,18 +408,17 @@ export default function ProductsPage() {
       <section className="py-14 bg-nyati-navy border-t border-white/10">
         <div className="container mx-auto px-4">
           <motion.div 
-            className="mb-4 text-center"
+            className="mb-4 "
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-nyati-orange mb-4">
-              {pt('productsPage.features.title')}
-            </h2>
-            <p className="text-nyati-light-grey text-lg max-w-3xl mx-auto">
-              {pt('productsPage.features.description')}
-            </p>
+            <SectionHeader
+              title={pt('productsPage.features.title')}
+              intro={pt('productsPage.features.description')}
+              tone="dark"
+            />
           </motion.div>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
@@ -449,18 +449,16 @@ export default function ProductsPage() {
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <motion.div 
-            className="mb-6 text-center"
+            className="mb-6 "
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-nyati-navy mb-4">
-              {pt('productsPage.applications.title')}
-            </h2>
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto mb-8">
-              {pt('productsPage.applications.description')}
-            </p>
+            <SectionHeader
+              title={pt('productsPage.applications.title')}
+              intro={pt('productsPage.applications.description')}
+            />
           </motion.div>
           
           {/* Blog Card Grid Layout */}
@@ -501,18 +499,16 @@ export default function ProductsPage() {
       <section className="py-16 bg-white border-t border-gray-200">
         <div className="container mx-auto px-4">
           <motion.div
-            className="mb-10 text-center"
+            className="mb-10 "
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-nyati-navy mb-4">
-              {pt('productsPage.packaging.title')}
-            </h2>
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              {pt('productsPage.packaging.description')}
-            </p>
+            <SectionHeader
+              title={pt('productsPage.packaging.title')}
+              intro={pt('productsPage.packaging.description')}
+            />
           </motion.div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">

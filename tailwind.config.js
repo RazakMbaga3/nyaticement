@@ -6,6 +6,11 @@ module.exports = {
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
+    // One content width everywhere: `container` stops growing at 1280px
+    // (the same as max-w-7xl) so sections line up on very wide screens.
+    container: {
+      screens: { sm: '640px', md: '768px', lg: '1024px', xl: '1280px' },
+    },
     extend: {
       colors: {
         nyati: {

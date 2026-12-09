@@ -45,16 +45,11 @@ export default function RelatedNews({ articles }) {
       viewport={{ once: true }}
       className="mb-16"
     >
-      <div className="flex items-center mb-8">
-        <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-        <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-display">
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-          </svg>
-          RELATED NEWS
-        </h2>
-        <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
-      </div>
+      <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">Related News</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
       
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {articles.map((article) => (

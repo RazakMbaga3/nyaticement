@@ -16,43 +16,43 @@ const categoriesData = {
     { 
       id: 'technical-knowledge', 
       name: 'Technical Knowledge', 
-      color: 'bg-blue-100 text-blue-800',
+      color: 'bg-nyati-navy text-white',
       description: 'In-depth technical articles on cement properties and applications'
     },
     { 
       id: 'construction-best-practices', 
       name: 'Construction Best Practices', 
-      color: 'bg-amber-100 text-amber-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Professional techniques and methodologies for optimal construction'
     },
     { 
       id: 'diy-home-building', 
       name: 'DIY & Home Building', 
-      color: 'bg-green-100 text-green-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Guides for homeowners and small-scale construction projects'
     },
     { 
       id: 'sustainability-innovation', 
       name: 'Sustainability & Innovation', 
-      color: 'bg-teal-100 text-teal-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Environmental initiatives and forward-thinking approaches'
     },
     { 
       id: 'industry-insights', 
       name: 'Industry Insights', 
-      color: 'bg-violet-100 text-violet-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Market trends and developments in the cement and construction sectors'
     },
     { 
       id: 'application-guides', 
       name: 'Application Guides', 
-      color: 'bg-orange-100 text-orange-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Specific use-cases and applications for different cement types'
     },
     { 
       id: 'customer-spotlights', 
       name: 'Customer Spotlights', 
-      color: 'bg-red-100 text-red-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Success stories and case studies featuring Nyati Cement products'
     }
   ],
@@ -60,43 +60,43 @@ const categoriesData = {
     { 
       id: 'technical-knowledge', 
       name: 'Ujuzi wa Kiufundi', 
-      color: 'bg-blue-100 text-blue-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Makala za kina za kiufundi juu ya sifa za saruji na matumizi'
     },
     { 
       id: 'construction-best-practices', 
       name: 'Mbinu Bora za Ujenzi', 
-      color: 'bg-amber-100 text-amber-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Mbinu za kitaalamu na methodolojia kwa ujenzi bora'
     },
     { 
       id: 'diy-home-building', 
       name: 'DIY & Ujenzi wa Nyumba', 
-      color: 'bg-green-100 text-green-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Miongozo kwa wamiliki wa nyumba na miradi ya ujenzi mdogo'
     },
     { 
       id: 'sustainability-innovation', 
       name: 'Uendelevu & Ubunifu', 
-      color: 'bg-teal-100 text-teal-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Mipango ya mazingira na mitazamo ya mawazo ya mbele'
     },
     { 
       id: 'industry-insights', 
       name: 'Ufahamu wa Tasnia', 
-      color: 'bg-violet-100 text-violet-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Mienendo ya soko na maendeleo katika sekta ya saruji na ujenzi'
     },
     { 
       id: 'application-guides', 
       name: 'Miongozo ya Matumizi', 
-      color: 'bg-orange-100 text-orange-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Matumizi maalum na utumiaji wa aina tofauti za saruji'
     },
     { 
       id: 'customer-spotlights', 
       name: 'Taarifa za Wateja', 
-      color: 'bg-red-100 text-red-800',
+      color: 'bg-nyati-navy text-white',
       description: 'Hadithi za mafanikio na tafiti za kesi zinazojumuisha bidhaa za Saruji ya Nyati'
     }
   ]
@@ -352,7 +352,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <main className="py-12">
+      <div className="py-12">
         {/* Categories Filter Bar - Updated with click handlers */}
         <div className="bg-white shadow py-4 sticky top-0 z-30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-auto">
@@ -528,7 +528,7 @@ export default function BlogPage() {
             </form>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   )
 }

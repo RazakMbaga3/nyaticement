@@ -177,7 +177,7 @@ export default function CodeOfConductPage() {
           </div>
         </div>
       </section>
-      <main className="container mx-auto px-4 max-w-5xl py-8">
+      <div className="container mx-auto px-4 max-w-5xl py-8">
         {/* Introduction with Card Layout */}
         <motion.section 
           initial={{ opacity: 0, y: 20 }}
@@ -207,11 +207,11 @@ export default function CodeOfConductPage() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mb-8"
         >
-          <div className="flex items-center mb-6">
-            <div className="h-px flex-grow bg-gradient-to-r from-transparent to-blue-200"></div>
-            <h2 className="text-xl md:text-2xl font-bold px-4 text-nyati-navy">{pt('coreValues.title')}</h2>
-            <div className="h-px flex-grow bg-gradient-to-l from-transparent to-blue-200"></div>
-          </div>
+          <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('coreValues.title')}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {pageTranslations?.coreValues?.values?.map((value, index) => (
@@ -239,11 +239,11 @@ export default function CodeOfConductPage() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mb-8"
         >
-          <div className="flex items-center mb-6">
-            <div className="h-px flex-grow bg-gradient-to-r from-transparent to-blue-200"></div>
-            <h2 className="text-xl md:text-2xl font-bold px-4 text-nyati-navy">{pt('guidelines.title')}</h2>
-            <div className="h-px flex-grow bg-gradient-to-l from-transparent to-blue-200"></div>
-          </div>
+          <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('guidelines.title')}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
 
           <div className="space-y-2">
             {pageTranslations?.guidelines?.items?.map((guideline, index) => (
@@ -313,7 +313,7 @@ export default function CodeOfConductPage() {
             ))}
           </div>
         </motion.section>
-      </main>
+      </div>
     </div>
   );
 }

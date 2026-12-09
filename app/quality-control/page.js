@@ -261,6 +261,7 @@ export default function QualityControlPage() {
                   <motion.div 
                     initial={{ width: 0 }}
                     whileInView={{ width: "100%" }}
+                    viewport={{ once: true }}
                     transition={{ delay: 0.2, duration: 0.5 }}
                     className="h-0.5 bg-nyati-orange/40 mb-2"
                   />

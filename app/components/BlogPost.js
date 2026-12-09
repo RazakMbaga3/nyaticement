@@ -45,21 +45,21 @@ const BlogPost = ({
     
     const categories = {
       // English categories
-      'Technical Knowledge': 'bg-blue-100 text-blue-800',
-      'Construction Best Practices': 'bg-amber-100 text-amber-800',
-      'DIY & Home Building': 'bg-green-100 text-green-800',
-      'Sustainability & Innovation': 'bg-teal-100 text-teal-800',
-      'Industry Insights': 'bg-violet-100 text-violet-800',
-      'Application Guides': 'bg-orange-100 text-orange-800',
-      'Customer Spotlights': 'bg-red-100 text-red-800',
+      'Technical Knowledge': 'bg-nyati-navy text-white',
+      'Construction Best Practices': 'bg-nyati-navy text-white',
+      'DIY & Home Building': 'bg-nyati-navy text-white',
+      'Sustainability & Innovation': 'bg-nyati-navy text-white',
+      'Industry Insights': 'bg-nyati-navy text-white',
+      'Application Guides': 'bg-nyati-navy text-white',
+      'Customer Spotlights': 'bg-nyati-navy text-white',
       // Swahili categories
-      'Ujuzi wa Kiufundi': 'bg-blue-100 text-blue-800',
-      'Mbinu Bora za Ujenzi': 'bg-amber-100 text-amber-800',
-      'DIY & Ujenzi wa Nyumba': 'bg-green-100 text-green-800',
-      'Uendelevu & Ubunifu': 'bg-teal-100 text-teal-800',
-      'Ufahamu wa Tasnia': 'bg-violet-100 text-violet-800',
-      'Miongozo ya Matumizi': 'bg-orange-100 text-orange-800',
-      'Taarifa za Wateja': 'bg-red-100 text-red-800'
+      'Ujuzi wa Kiufundi': 'bg-nyati-navy text-white',
+      'Mbinu Bora za Ujenzi': 'bg-nyati-navy text-white',
+      'DIY & Ujenzi wa Nyumba': 'bg-nyati-navy text-white',
+      'Uendelevu & Ubunifu': 'bg-nyati-navy text-white',
+      'Ufahamu wa Tasnia': 'bg-nyati-navy text-white',
+      'Miongozo ya Matumizi': 'bg-nyati-navy text-white',
+      'Taarifa za Wateja': 'bg-nyati-navy text-white'
     };
     
     return categories[categoryName] || 'bg-gray-100 text-gray-800';

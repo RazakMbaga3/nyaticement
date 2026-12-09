@@ -14,6 +14,7 @@ export default function AdvantageItem({ title, description, index }: AdvantageIt
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
       transition={{ delay: index * 0.1 }}
       whileHover={{ scale: 1.02, transition: springUI }}
       className="bg-white border border-gray-200 p-6 transition-all hover:border-nyati-orange group"

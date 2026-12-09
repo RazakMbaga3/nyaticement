@@ -6,6 +6,7 @@ import { motion, useInView, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 import { useTranslations } from '@/app/hooks/useTranslations'
 import { springUI } from '@/app/lib/motion-presets'
+import SectionHeader from '@/app/components/ui/SectionHeader'
 
 const mainVideo = {
   titleKey: 'videos.mainVideo.title',
@@ -70,29 +71,23 @@ export default function VideoSection() {
   }
 
   return (
-    <section
-      ref={ref}
-      className="py-8 bg-gradient-to-b from-white to-gray-50 max-w-7xl mx-auto"
-    >
-      <div className="container mx-auto px-4">
+    <section ref={ref} className="py-16 md:py-20 bg-white">
+      <div className="container mx-auto px-4 max-w-7xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7 }}
-          className="max-w-3xl mx-auto text-center mb-4"
+          className="mb-8"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-nyati-navy mb-2">
-            {t('homePage.videoTitle')}
-          </h2>
-          <p className="text-gray-600 text-lg">
-            {t('videos.description')}
-          </p>
+          <SectionHeader
+            title={t('homePage.videoTitle')}
+            intro={t('videos.description')}
+            className="mb-0 pb-6 border-b-0"
+          />
 
           {/* Tabs */}
-          <div className="flex justify-center mt-2 border-b border-gray-200">
+          <div className="flex border-b border-gray-200">
             <motion.button
-              whileHover={{ scale: 1.05, transition: springUI }}
-              whileTap={{ scale: 0.95, transition: springUI }}
               onClick={() => setActiveTab('videos')}
               className={`px-6 py-3 font-medium text-sm transition-all duration-300 relative ${
                 activeTab === 'videos'
@@ -108,8 +103,6 @@ export default function VideoSection() {
               )}
             </motion.button>
             <motion.button
-              whileHover={{ scale: 1.05, transition: springUI }}
-              whileTap={{ scale: 0.95, transition: springUI }}
               onClick={() => setActiveTab('audio')}
               className={`px-6 py-3 font-medium text-sm transition-all duration-300 relative ${
                 activeTab === 'audio'

@@ -1,5 +1,6 @@
 ﻿'use client'
 
+import SectionHeader from '@/app/components/ui/SectionHeader'
 import { useState, useEffect, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -166,19 +167,19 @@ export default function NewsPage() {
         </div>
       </section>
 
-      <main className="pt-10 pb-20">
+      <div className="pt-10 pb-20">
         <div className="container mx-auto px-4 max-w-7xl">
           {/* Introduction Section */}          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="mb-10 text-center max-w-3xl mx-auto"
+            className="mb-2"
           >
-            <h2 className="text-nyati-navy text-2xl md:text-3xl font-bold mb-4 font-display">{pt('newsPage.introduction.title') || 'BUILDING STRONGER COMMUNITIES'}</h2>
-            <p className="text-gray-700">
-              {pt('newsPage.introduction.description') || 'Discover how Lake Cement is leading the industry with innovative technology, superior products, and meaningful community initiatives. Our news section showcases our commitment to excellence in everything we do.'}
-            </p>
+            <SectionHeader
+              title={pt('newsPage.introduction.title') || 'BUILDING STRONGER COMMUNITIES'}
+              intro={pt('newsPage.introduction.description') || 'Discover how Lake Cement is leading the industry with innovative technology, superior products, and meaningful community initiatives. Our news section showcases our commitment to excellence in everything we do.'}
+            />
           </motion.div>
           
          
@@ -190,16 +191,11 @@ export default function NewsPage() {
               whileInView="visible"
               viewport={{ once: true }}
               className="mb-16"
-            >              <div className="flex items-center mb-8">
-                <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-                <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-display">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 5h14M5 12h14m-7-7v14" />
-                  </svg>
-                  {pt('newsPage.sections.featured') || 'FEATURED NEWS'}
-                </h2>
-                <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
-              </div>
+            >              <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('newsPage.sections.featured') || 'FEATURED NEWS'}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
               
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 {featuredArticles.slice(0, 2).map((article) => (
@@ -285,16 +281,11 @@ export default function NewsPage() {
             whileInView="visible"
             viewport={{ once: true }}
             className="mb-16"
-          >            <div className="flex items-center mb-8">
-              <div className="h-px flex-grow bg-gradient-to-r from-transparent to-gray-200"></div>
-              <h2 className="text-2xl font-bold text-nyati-navy px-6 flex items-center font-display">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2 text-nyati-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
-                </svg>
-                {pt('newsPage.sections.allNews') || 'ALL NEWS'}
-              </h2>
-              <div className="h-px flex-grow bg-gradient-to-l from-transparent to-gray-200"></div>
-            </div>
+          >            <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('newsPage.sections.allNews') || 'ALL NEWS'}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
             
             {filteredArticles.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -372,12 +363,8 @@ export default function NewsPage() {
             <Newsletter />
           </motion.div>
           
-          {/* Bottom decorative element */}
-          <div className="flex justify-center mb-8">
-            <div className="w-32 h-1 bg-gradient-to-r from-nyati-navy via-nyati-orange to-nyati-green"></div>
-          </div>
         </div>
-      </main>
+      </div>
     </div>
   )
 }

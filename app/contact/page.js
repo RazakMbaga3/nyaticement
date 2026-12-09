@@ -313,17 +313,11 @@ export default function ContactPage() {
           variants={containerVariants}
           className="mb-16"
         >
-          <div className="relative mb-12 flex items-center">
-            <div className="flex-grow h-px bg-gray-200"></div>            <h2 className="section-title px-4 mb-0 flex items-center">
-              <span className="mr-3 text-nyati-orange">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                </svg>
-              </span>
-              {pt('contactPage.offices.title') || 'Our Offices'}
-            </h2>
-            <div className="flex-grow h-px bg-gray-200"></div>
-          </div>
+          <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('contactPage.offices.title') || 'Our Offices'}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
           
           {/* Two-column layout on desktop, stacked on mobile */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -445,17 +439,11 @@ export default function ContactPage() {
 
         {/* Contact Form and Maps Section */}
         <div className="mb-16">
-          <div className="relative mb-12 flex items-center">
-            <div className="flex-grow h-px bg-gray-200"></div>            <h2 className="section-title px-4 mb-0 flex items-center">
-              <span className="mr-3 text-nyati-orange">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                </svg>
-              </span>
-              {pt('contactPage.form.title') || 'Get in Touch'}
-            </h2>
-            <div className="flex-grow h-px bg-gray-200"></div>
-          </div>
+          <div className="flex items-center gap-4 mb-8">
+  <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('contactPage.form.title') || 'Get in Touch'}</h2>
+  <div className="h-px flex-grow bg-gray-200" />
+</div>
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             {/* Form Section */}
@@ -693,10 +681,6 @@ export default function ContactPage() {
           </div>
         </div>
        
-        {/* Bottom decorative element */}
-        <div className="flex justify-center mb-8">
-          <div className="w-24 h-1 bg-gradient-to-r from-nyati-navy via-nyati-orange to-nyati-navy"></div>
-        </div>
       </div>
     </div>
   )
