@@ -143,14 +143,15 @@ export default function AboutPage() {
             variants={fadeIn}
             className="mb-8"
           >
-            <motion.div className="flex items-center mb-4">
-              <motion.h2 
+            <motion.div className="flex items-center gap-4 mb-8">
+              <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+              <motion.h2
                 variants={slideUp}
-                className="text-nyati-navy text-2xl md:text-3xl font-black"
+                className="text-nyati-navy text-xl md:text-2xl font-bold mb-0"
               >
-                ABOUT US
+                About Us
               </motion.h2>
-              <div className="h-px flex-grow bg-gray-200 ml-4"></div>
+              <div className="h-px flex-grow bg-gray-200"></div>
             </motion.div>
             
             <motion.div 
@@ -217,28 +218,30 @@ export default function AboutPage() {
               variants={fadeIn}
               className="mb-12"
             >
-              <div className="text-center mb-6">
-                <h2 className="text-2xl md:text-3xl font-black text-nyati-navy">Our Core Values</h2>
+              <div className="flex items-center gap-4 mb-8">
+                <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+                <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">Our Core Values</h2>
+                <div className="h-px flex-grow bg-gray-200" />
               </div>
               
-              <div className="grid md:grid-cols-4 gap-4">
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <CoreValueCard 
-                  icon="âš–ï¸"
+                  index={0}
                   title="Integrity"
                   description="Honest and accurate reporting of performance, both internally and externally, creating an environment conducive to proper business conduct."
                 />
                 <CoreValueCard 
-                  icon="ðŸ¤"
+                  index={1}
                   title="Responsibility"
                   description="Protecting our stakeholders' interests is our responsibility, making it the core of all our policies and management decisions."
                 />
                 <CoreValueCard 
-                  icon="ðŸ”’"
+                  index={2}
                   title="Trust"
                   description="We are the trustees of the trust reposed on us by our stakeholders, guiding our actions and decisions at every level."
                 />
                 <CoreValueCard 
-                  icon="ðŸ‘¥"
+                  index={3}
                   title="Cooperative Effort"
                   description="We recognize that our society and surrounding communities are important stakeholders, making us responsible to practice good corporate citizenship."
                 />

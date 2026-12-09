@@ -2,6 +2,7 @@
 
 import { motion, useInView } from 'framer-motion';
 import Image from 'next/image';
+import CoreValueCard from '@/app/components/ui/CoreValueCard';
 import { useScroll, useTransform } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { useLanguage } from '@/app/contexts/LanguageContext';
@@ -96,34 +97,6 @@ const CompactInfoCard = ({ title, imageSrc, description, linkPath, index }) => {
   );
 };
 
-// Core Values Card Component
-const CoreValueCard = ({ icon, title, description }) => {
-  const [isHovered, setIsHovered] = useState(false);
-  
-  return (
-    <motion.div
-      variants={cardVariant}
-      whileHover="hover"
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      className="bg-white border border-gray-200 overflow-hidden relative group"
-    >
-      <div className={`p-5 transition-all duration-300 ${isHovered ? 'bg-nyati-light-orange bg-opacity-5' : ''}`}>
-        <div className="flex mb-3">
-          <div className="w-12 h-12 bg-nyati-orange/10 flex items-center justify-center mr-3">
-            <span className="text-nyati-orange text-xl">{icon}</span>
-          </div>
-          <h3 className="text-lg font-bold text-nyati-navy self-center">{title}</h3>
-        </div>
-        
-        <div className={`transition-all duration-300 ${isHovered ? 'max-h-60 opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}>
-          <p className="text-sm text-nyati-navy">{description}</p>
-        </div>
-      </div>
-    </motion.div>
-  );
-};
-
 // Advantage Item Component
 const AdvantageItem = ({ title, description, index }) => {
   return (
@@ -138,8 +111,8 @@ const AdvantageItem = ({ title, description, index }) => {
           <span className="text-nyati-orange text-lg font-bold">{index + 1}</span>
         </div>
         <div className="p-3">
-          <h3 className="text-nyati-navy font-bold">{title}</h3>
-          <p className="text-xs text-gray-600">{description}</p>
+          <h3 className="text-base text-nyati-navy font-bold mb-1">{title}</h3>
+          <p className="text-sm text-gray-600 mb-0">{description}</p>
         </div>
       </div>
     </motion.div>
@@ -256,21 +229,22 @@ export default function AboutUsPage() {
         </div>
       </section>
 
-      <main className="py-12">
+      <div className="py-12">
         <div className="container mx-auto px-4 py-8">
           <div className="max-w-6xl mx-auto">
             <motion.div
               variants={fadeIn}
               className="mb-8"
             >
-              <motion.div className="flex items-center mb-4">
-                <motion.h2
-                  variants={slideUp}
-                  className="text-nyati-navy text-2xl md:text-3xl font-bold"
-                >
+              <motion.div className="flex items-center gap-4 mb-8">
+              <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+              <motion.h2
+                variants={slideUp}
+                className="text-nyati-navy text-xl md:text-2xl font-bold mb-0"
+              >
                   {pt('aboutUsPage.aboutSection.title')}
                 </motion.h2>
-                <div className="h-px flex-grow bg-gray-200 ml-4"></div>
+                <div className="h-px flex-grow bg-gray-200"></div>
               </motion.div>
               
               <motion.div 
@@ -355,16 +329,18 @@ export default function AboutUsPage() {
                 variants={fadeIn}
                 className="mb-12"
               >
-                <div className="text-center mb-6">
-                  <h2 className="text-2xl font-bold text-nyati-navy">{pt('aboutUsPage.coreValues.title')}</h2>
-                </div>
+                <div className="flex items-center gap-4 mb-8">
+                <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
+                <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{pt('aboutUsPage.coreValues.title')}</h2>
+                <div className="h-px flex-grow bg-gray-200" />
+              </div>
                 
-                <div className="grid md:grid-cols-4 gap-4">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
                   {Array.isArray(pageTranslations?.aboutUsPage?.coreValues?.values) ?
                     pageTranslations.aboutUsPage.coreValues.values.map((value, index) => (
                       <CoreValueCard 
                         key={index}
-                        icon={value.icon}
+                        index={index}
                         title={value.title}
                         description={value.description}
                       />
@@ -372,22 +348,22 @@ export default function AboutUsPage() {
                     :
                     <>
                       <CoreValueCard 
-                        icon="âš–ï¸"
+                        index={0}
                         title="Integrity"
                         description="Honest and accurate reporting of performance, both internally and externally, creating an environment conducive to proper business conduct."
                       />
                       <CoreValueCard 
-                        icon="ðŸ¤"
+                        index={1}
                         title="Responsibility"
                         description="Protecting our stakeholders' interests is our responsibility, making it the core of all our policies and management decisions."
                       />
                       <CoreValueCard 
-                        icon="ðŸ”’"
+                        index={2}
                         title="Trust"
                         description="We are the trustees of the trust reposed on us by our stakeholders, guiding our actions and decisions at every level."
                       />
                       <CoreValueCard 
-                        icon="ðŸ‘¥"
+                        index={3}
                         title="Cooperative Effort"
                         description="We recognize that our society and surrounding communities are important stakeholders, making us responsible to practice good corporate citizenship."
                       />
@@ -474,7 +450,7 @@ export default function AboutUsPage() {
             </motion.div>
           </div>
         </div>
-      </main>
+      </div>
     </div>
   );
 }
