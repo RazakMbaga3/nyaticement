@@ -3,7 +3,7 @@
     "home": "Nyumbani",
     "about": "Kuhusu Sisi",
     "products": "Bidhaa",
-    "quality": "Udhibiti Ubora",
+    "quality": "Udhibiti wa Ubora",
     "distribution": "Usambazaji",
     "sustainability": "Uendelevu",
     "news": "Habari",
@@ -19,32 +19,33 @@
   "hero": {
     "title": "Teknolojia ya Kisasa",
     "subtitle": "Saruji Inayoaminika kwa",
-    "description": "Lake Cement inatengeneza saruji yenye nguvu na inayodumu kwa muda mrefu. Chapa yetu ya Nyati Cement inafanya vizuri Tanzania na nchi jirani.",
+    "description": "Lake Cement inatengeneza saruji yenye nguvu zaidi na inayodumu kwa muda mrefu. Nyati Cement ni chapa ya saruji inayoongoza Tanzania na nchi jirani.",
     "cta": "Wasiliana Nasi",
     "badges": {
       "ownClinker": "Klinka Yetu",
       "ownPower": "Umeme Wetu",
-      "consistentQuality": "Ubora Endelevu"
+      "consistentQuality": "Ubora Thabiti"
     },
-    "strongDurable": "Ujenzi Bora",
-    "construction": "na Wakudumu",
-    "certifications": "Vyeti vya Vipimo na Kisheria",
+    "strongDurable": "Ujenzi Imara",
+    "construction": "na wa Kudumu",
+    "eyebrow": "Ubora na Vyeti",
+    "certifications": "Vyeti Vyetu",
     "productCard": {
-      "title": "Saruji ya Nyati",
-      "description": "Chaguo namba #1 Tanzania kwa nguvu na kudumu"
+      "title": "Nyati Cement",
+      "description": "Chaguo #1 Tanzania kwa nguvu na uimara"
     }
   },
   "about": {
     "title": "Kuhusu Lake Cement",
-    "description": "Lake Cement Ltd ni kiwanda kinachoongoza kwa uzalishaji wa saruji nchini Tanzania, kinajitoa kutoa bidhaa za saruji zenye ubora wa hali ya juu kupitia teknolojia ya kisasa na taratibu endelevu.",
+    "description": "Lake Cement Ltd ni kiwanda kinachoongoza kwa uzalishaji wa saruji nchini Tanzania, kimejizatiti kutoa bidhaa za saruji zenye ubora wa hali ya juu kupitia teknolojia ya kisasa na taratibu endelevu.",
     "readMore": "Soma Zaidi"
   },
   "products": {
     "title": "Bidhaa Zetu",
     "description": "Tunatoa bidhaa bora za saruji zinazofaa kwa mahitaji yote ya ujenzi.",
     "viewAll": "Angalia Bidhaa Zote",
-    "sliderTitle": "Bidhaa za Saruji ya Nyati",
-    "sliderDescription": "Bidhaa zetu za saruji ni bora kwa matumizi mbalimbali kuanzia michanganyiko isiyo na unyevu na michanganyiko iliyo tayari kwa madhumuni ya jumla hadi uimara wa juu zege iliyoimarishwa mapema. Gundua bidhaa zetu za saruji maalum ili kupata inayofaa kwa kila kazi ya ujenzi.",
+    "sliderTitle": "Bidhaa za Nyati Cement",
+    "sliderDescription": "Bidhaa zetu za saruji zinafaa kwa matumizi mbalimbali, kuanzia michanganyiko konda (dry-lean mixes) na zege tayari la matumizi ya jumla hadi vipengele vya zege vyenye nguvu ya juu vinavyotengenezwa awali (precast) na zege lililokazwa awali (pre-stressed). Gundua aina zetu za saruji maalum ili kupata inayofaa kwa kila kazi ya ujenzi.",
     "navigation": {
       "previous": "Bidhaa iliyotangulia",
       "next": "Bidhaa inayofuata",
@@ -56,7 +57,7 @@
         "description": "Nguvu ya haraka ya awali kwa miradi ya ujenzi unayohitaji uharaka",
         "specs": {
           "1": "Ukuzaji wa nguvu wa mapema",
-          "2": "Inafaa kwa konkriti iliyotengenezwa kabla",
+          "2": "Inafaa kwa zege linalotengenezwa awali",
           "3": "Kufanya kazi kwa urahisi"
         }
       },
@@ -73,7 +74,7 @@
         "name": "Nyati Premium OPC (CEM I OPC 42.5N)",
         "description": "CEM I OPC 42.5N kwa matumizi maalum",
         "specs": {
-          "1": "Kiwango cha juu cha klinker safi",
+          "1": "Kiwango cha juu cha klinka safi",
           "2": "Nguvu ya juu",
           "3": "Ujenzi maalum"
         }
@@ -90,8 +91,8 @@
     }
   },
   "quality": {
-    "title": "Udhibiti Ubora",
-    "description": "Mifumo yetu ya kisasa ya udhibiti ubora inahakikisha ubora endelevu katika kila mfuko wa saruji.",
+    "title": "Udhibiti wa Ubora",
+    "description": "Mifumo yetu ya kisasa ya udhibiti wa ubora inahakikisha ubora thabiti katika kila mfuko wa saruji.",
     "learnMore": "Jifunze Zaidi",
     "hero": {
       "title": "Ubora Usiopungua",
@@ -110,7 +111,7 @@
         "assured": "Ubora Uliohakikishwa"
       }
     },
-    "intro": "Ubora wa bidhaa zetu, ni wa muhimu sana kwetu. Viwango vyetu vikali vinasimamiwa na sera yetu ya ubora.",
+    "intro": "Ubora wa bidhaa zetu ni wa muhimu sana kwetu. Viwango vyetu vikali vinasimamiwa na sera yetu ya ubora.",
     "policy": {
       "title": "SERA YA UBORA",
       "policies": [
@@ -127,26 +128,26 @@
     "technologies": "Ili kuhakikisha ubora katika mchakato wetu wa uzalishaji, tumeanzisha teknolojia zifuatazo katika Kiwanda chetu.",
     "features": [
       {
-        "text": "Teknolojia ya kisasa ya mchakato mkavu kwa ajili ya kuzalisha sementi. Inasimamiwa na <strong>ufuatiliaji wa video wa kiotomatiki wa masaa 24</strong> katika eneo la kuchomea.",
+        "text": "Teknolojia ya kisasa ya mchakato mkavu kwa ajili ya kuzalisha saruji. Inafuatiliwa na <strong>mfumo wa video wa kiotomatiki unaofanya kazi saa 24</strong> katika eneo la kuchomea.",
         "image": "/images/quality/quality-img1.svg"
       },
       {
-        "text": "<strong>Maabara iliyojihidhishiwa vyema na spectrometer ya XRF</strong> kwa ajili ya kuchukua sampuli na kupima kila saa ili kuhakikisha na kudumisha ubora wa sementi.",
+        "text": "<strong>Maabara ya kiwango cha kimataifa yenye vifaa kamili na spectrometer ya XRF</strong> kwa ajili ya kuchukua sampuli na kupima kila saa ili kuhakikisha na kudumisha ubora wa saruji.",
         "image": "/images/quality/quality-img2.svg"
       },
       {
-        "text": "<strong>Chumba cha kudhibiti kiliyohakikishwa na kompyuta</strong> kikamilifu na Vituo vya Kudhibiti Motor vya akili (MCCs) na vidhibiti vya vipimo vya kisasa kwa ajili ya kufuatilia uendeshaji wa kiwanda kizima.",
+        "text": "<strong>Chumba kikuu cha udhibiti kinachoendeshwa kikamilifu kwa kompyuta</strong>, chenye Vituo vya Kudhibiti Mota (MCCs) vya kisasa na vifaa vya hali ya juu vya kupima na kudhibiti kwa ajili ya kufuatilia uendeshaji wa kiwanda kizima.",
         "image": "/images/quality/quality-img3.svg"
       },
       {
-        "text": "<strong>Ngawanyishi za ufanisi wa juu</strong> zimewekwa kwenye (rola) malighafi na mashine za sementi. Zinatoa mgawanyiko sahihi zaidi na hivyo kupunguza kusaga kupita kiasi na kuongeza ufanisi wa nishati ya mashine.",
+        "text": "<strong>Vitenganishi (classifiers) vya ufanisi wa juu</strong> vimewekwa kwenye kinu cha malighafi (roller) na vinu vya saruji. Vinatoa utenganishaji sahihi zaidi na hivyo kupunguza usagaji kupita kiasi na kuongeza ufanisi wa nishati wa vinu.",
         "image": "/images/quality/quality-img4.svg"
       }
     ],
     "commitment": {
       "title": "DHAMIRA YETU YA UBORA",
-      "paragraph1": "Kwa ubora wa saruji ya nyati sio mchakato tu, ni ahadi yetu. Timu yetu ya maabara iliyojitolea hufanya uchunguzi wa kina katika kila hatua ya uzalishaji, kutoka kwa malighafi hadi bidhaa ya mwisho, ili kuhakikisha ubora thabiti.",
-      "paragraph2": "Saruji yetu hukaguliwa ubora wa zaidi ya 40 kabla ya kuwafikia wateja, huku sampuli zikijaribiwa kwa nguvu ya kubana, muda wa kuweka na muundo wa kemikali. Mtazamo huu makini hutuwezesha kukidhi mara kwa mara mahitaji ya viwango vya shirika la viwango Tanzania.",
+      "paragraph1": "Kwa Nyati Cement, ubora si mchakato tu—ni ahadi yetu. Timu yetu ya maabara iliyojitolea hufanya uchunguzi wa kina katika kila hatua ya uzalishaji, kutoka kwa malighafi hadi bidhaa ya mwisho, ili kuhakikisha ubora thabiti.",
+      "paragraph2": "Saruji yetu hupitia ukaguzi wa ubora zaidi ya 40 kabla ya kuwafikia wateja, huku sampuli zikijaribiwa kwa nguvu ya kubana, muda wa kuweka na muundo wa kemikali. Mtazamo huu makini hutuwezesha kuzidi mara kwa mara mahitaji ya Shirika la Viwango Tanzania (TBS).",
       "tags": {
         "iso": "Imeidhinishwa na ISO",
         "tbs": "Imeidhinishwa na TBS",
@@ -157,16 +158,16 @@
       "title": "MCHAKATO WETU WA UHAKIKISHO WA UBORA",
       "steps": [
         {
-          "title": "01. Sehemu wa Malighafi",
+          "title": "01. Uchaguzi wa Malighafi",
           "text": "Tunatoa kwa uangalifu na kuchagua chokaa bora zaidi, udongo na malighafi nyingine. Kila kundi hufanyiwa uchanganuzi wa kemikali ili kuhakikisha utungaji bora zaidi kabla ya kuingiza mchakato wetu wa uzalishaji."
         },
         {
-          "title": "02. Udhibiti vya Utengenezaji",
+          "title": "02. Udhibiti wa Utengenezaji",
           "text": "Kupitia mchakato wa uzalishaji, mifumo yetu ya kiotomatiki inaendelea kufuatilia na kurekebisha vigezo ili kudumisha ubora thabiti. Waendeshaji wetu wenye ujuzi husimamia mifumo hii, kwa kutumia uzoefu wa miaka mingi ya ujuzi."
         },
         {
           "title": "03. Uchunguzi wa Maabara",
-          "text": "Maabara yetu ya hali ya juu hufanya uchunguzi mkali katika kila hatua. Kutoka kwa malighafi hadi bidhaa za mwisho, tunathibitisha kuwa kila kundi linatimiza viwango vyetu halisi kabla ya kuondoka kwenye kituo chetu."
+          "text": "Maabara yetu ya hali ya juu hufanya uchunguzi mkali katika kila hatua. Kutoka kwa malighafi hadi bidhaa za mwisho, tunathibitisha kuwa kila kundi linatimiza viwango vyetu vikali kabla ya kuondoka kwenye kituo chetu."
         },
         {
           "title": "04. Uthibitishaji na Utiifu",
@@ -174,13 +175,13 @@
         },
         {
           "title": "05. Uboreshaji Endelevu",
-          "text": "Tunatathimini kwa mara kwa mara michakato na bidhaa zetu, tukitafuta njia za kuboresha ubora na utendaji. Maoni ya wateja na utafiti wa soko huongoza juhudi zetu za ubunifu zinazoendelea."
+          "text": "Tunatathmini mara kwa mara michakato na bidhaa zetu, tukitafuta njia za kuboresha ubora na utendaji. Maoni ya wateja na utafiti wa soko huongoza juhudi zetu za ubunifu zinazoendelea."
         }
       ]
     },
     "banner": {
       "title": "Pata Uzoefu Tofauti wa Nyati",
-      "text": "Tazama kwa nini makandarasi na wajenzi kote Tanzania wanaiamini Saruji ya Nyati kwa miradi yao yenye uhitaji makubwa.",
+      "text": "Tazama kwa nini makandarasi na wajenzi kote Tanzania wanaiamini Nyati Cement kwa miradi yao yenye mahitaji makubwa.",
       "cta": "Wasiliana Nasi Leo"
     }
   },
@@ -219,7 +220,7 @@
     "submitEmail": "Tuma",
     "aboutUs": "Kuhusu Sisi",
     "products": "Bidhaa",
-    "qualityControl": "Udhibiti Ubora",
+    "qualityControl": "Udhibiti wa Ubora",
     "distribution": "Usambazaji",
     "sustainability": "Uendelevu",
     "careers": "Ajira",
@@ -252,26 +253,26 @@
   },
   "homePage": {
     "featuresTitle": "Vigezo Vyetu",
-    "featuresSubtitle": "Kwa nini uchague Saruji ya Nyati",
+    "featuresSubtitle": "Kwa nini uchague Nyati Cement",
     "blogTitle": "Habari na Makala",
     "blogSubtitle": "Maelezo kutoka kwa wataalamu wetu",
-    "videoTitle": "Kituo cha Media",
+    "videoTitle": "Kituo cha Habari",
     "bannerTitle": "Tunahudumia Tanzania Nzima",
     "bannerDescription": "Upatikanaji rahisi wa bidhaa zetu kupitia vituo vya usambazaji nchini kote"
   },
   "videos": {
     "title": "Video na Matangazo",
     "watchVideos": "Tazama Video",
-    "listenAudio": "Sikiza Sauti",
+    "listenAudio": "Sikiliza Sauti",
     "commercials": "Matangazo",
-    "description": "Chunguza matangazo yetu yanayoonyesha nguvu na uimara wa Saruji ya Nyati. Ona chapa yetu ikifanya kazi kupitia video na kusikiliza matangazo ya sauti.",
+    "description": "Chunguza matangazo yetu yanayoonyesha nguvu na uimara wa Nyati Cement. Ona chapa yetu ikifanya kazi kupitia video na kusikiliza matangazo ya sauti.",
     "watchOnYouTube": "Tazama kwenye YouTube",
     "watchVideo": "Tazama Video",
     "visitYouTubeChannel": "Tembelea Kituo Chetu cha YouTube",
-    "listenOnYouTube": "Sikiza kwenye YouTube",
+    "listenOnYouTube": "Sikiliza kwenye YouTube",
     "mainVideo": {
       "title": "Hakuna kama Nyati",
-      "description": "Pata uzoefu wa nguvu na uimara wa Saruji ya Nyati katika tangazo letu maarufu."
+      "description": "Pata uzoefu wa nguvu na uimara wa Nyati Cement katika tangazo letu maarufu."
     },
     "secondaryVideos": {
       "video1": {
@@ -290,8 +291,8 @@
       }
     },
     "radioCommercials": {
-      "title": "Matangazo ya Redio ya Saruji ya Nyati",
-      "description": "Sikiza matangazo yetu maarufu ya redio yanayoonyesha ubora, nguvu, na uimara wa bidhaa za Saruji ya Nyati. Matangazo yetu yanasisitiza kwa nini Saruji ya Nyati ni chaguo linalopendelewa kwa miradi ya ujenzi Tanzania na nchi jirani.",
+      "title": "Matangazo ya Redio ya Nyati Cement",
+      "description": "Sikiliza matangazo yetu maarufu ya redio yanayoonyesha ubora, nguvu, na uimara wa bidhaa za Nyati Cement. Matangazo yetu yanasisitiza kwa nini Nyati Cement ni chaguo linalopendelewa kwa miradi ya ujenzi Tanzania na nchi jirani.",
       "instruction": "Bofya mojawapo ya vipindi vya redio hapa chini ili kusikiliza matangazo yetu kwenye YouTube."
     }
   },
@@ -315,7 +316,7 @@
   "homeBuilder": {
     "title": "Kujenga Ndoto na Nyati",
     "subtitle": "Kutoka Msingi hadi Kumaliza",
-    "description": "Tazama mwongozo wetu, ushauri wa wataalamu, na orodha za kina ili kukusaidia kujenga nyumba yako ya ndoto kwa uhakika ukitumia bidhaa za Saruji ya Nyati.",
+    "description": "Tazama mwongozo wetu, ushauri wa wataalamu, na orodha za kina ili kukusaidia kujenga nyumba yako ya ndoto kwa uhakika ukitumia bidhaa za Nyati Cement.",
     "forHomeBuilders": "Kwa Wajenzi wa Nyumba",
     "forInfrastructure": "Kwa Miundombinu",
     "forCommercial": "Kwa Biashara"
@@ -440,18 +441,13 @@
     },
     "nyati42": {
       "title": "Nyati Duramax 42",
-      "description": "Saruji ya matumizi mbalimbali kwa matumizi ya konkriti ya muundo",
+      "description": "Saruji ya matumizi mbalimbali kwa matumizi ya zege la miundo",
       "features": "Ukuzaji wa nguvu wa juu kwa miradi ya ujenzi yenye mahitaji makubwa"
     },
     "nyati42r": {
       "title": "Nyati Super 42",
       "description": "Saruji inayoganda haraka kwa ujenzi wa haraka",
       "features": "Ukuzaji wa nguvu mzuri wa mapema kwa kuondoa fomu haraka na ujenzi wa haraka"
-    },
-    "nyati53": {
-      "title": "Nyati 53",
-      "description": "Saruji ya nguvu nyingi kwa ujenzi maalum",
-      "features": "Nguvu ya juu kwa konkriti ya utendaji wa juu na matumizi maalum"
     }
   },
   "careersPage": {
@@ -543,7 +539,7 @@
     "latest": "Habari za Hivi Karibuni",
     "pressReleases": "Taarifa kwa Vyombo vya Habari",
     "events": "Matukio",
-    "mediaKit": "Mawsiliano ya Vyombo vya Habari"
+    "mediaKit": "Mawasiliano ya Vyombo vya Habari"
   },
   "ui": {
     "features": "Vipengele",

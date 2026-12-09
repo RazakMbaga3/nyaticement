@@ -30,8 +30,8 @@ export default function CompressiveStrengthTestingPage() {
     ],
     sw: [
       {
-        title: 'Umuhimu wa Uwiano wa Maji-Saruji katika Udhabiti wa Zege',
-        excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+        title: 'Umuhimu wa Uwiano wa Maji-Saruji katika Uimara wa Zege',
+        excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
         category: 'Ujuzi wa Kiufundi',
         date: 'Aprili 4, 2025',
         readTime: 'Dakika 8 za kusoma',
@@ -215,7 +215,7 @@ export default function CompressiveStrengthTestingPage() {
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -226,7 +226,7 @@ export default function CompressiveStrengthTestingPage() {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Have questions?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -239,7 +239,7 @@ export default function CompressiveStrengthTestingPage() {
       ) : (
         <React.Fragment>
           <p className="lead text-xl mb-6">
-            Tunapotathmini ubora wa saruji, nguvu ya kubana ni kipimo muhimu zaidi cha utendaji. Inaonyesha mzigo gani muundo unaweza kubeba kwa usalama, inaathiri udhabiti, na ni ishara kuu ya ubora wa saruji. Katika Saruji ya Nyati, tunadumisha viwango vya juu vya upimaji vinavyozidi mahitaji ya tasnia, tukihakikisha kila mfuko unatoa utendaji bora na wa kutegemewa kwa miradi yako ya ujenzi.
+            Tunapotathmini ubora wa saruji, nguvu ya kubana ni kipimo muhimu zaidi cha utendaji. Inaonyesha mzigo gani muundo unaweza kubeba kwa usalama, inaathiri uimara, na ni ishara kuu ya ubora wa saruji. Katika Saruji ya Nyati, tunadumisha viwango vya juu vya upimaji vinavyozidi mahitaji ya tasnia, tukihakikisha kila mfuko unatoa utendaji bora na wa kutegemewa kwa miradi yako ya ujenzi.
           </p>
           
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
@@ -257,7 +257,7 @@ export default function CompressiveStrengthTestingPage() {
             Nguvu ya kubana ni mzigo wa juu zaidi ambao kifaa kinaweza kustahimili kabla ya kushindwa chini ya msukumo. Kwa zege, kwa kawaida inapimwa kwa megapascals (MPa) au pounds kwa inch mraba (psi) na kupimwa kwa kutumia msukumo unaoongezeka kwenye sampuli za zege hadi zikipasuka au kuvunjika.
           </p>
           <p className="mt-4">
-            Sifa hii ya msingi inaamua uwezo wa muundo kubeba mzigo na ni ishara muhimu ya sifa nyingine muhimu ikiwa ni pamoja na udhabiti, kupenyeza, na upinzani dhidi ya hali ya hewa. Wakati zege limeundwa hasa kupinga nguvu za kubana (kinyume na nguvu za mvutano), upimaji wa nguvu ya kubana unatoa ufahamu wa utendaji wa jumla katika vigezo vingi.
+            Sifa hii ya msingi inaamua uwezo wa muundo kubeba mzigo na ni ishara muhimu ya sifa nyingine muhimu ikiwa ni pamoja na uimara, kupenyeza, na upinzani dhidi ya hali ya hewa. Wakati zege limeundwa hasa kupinga nguvu za kubana (kinyume na nguvu za mvutano), upimaji wa nguvu ya kubana unatoa ufahamu wa utendaji wa jumla katika vigezo vingi.
           </p>
 
           <div className="bg-nyati-cream p-6 rounded-sm my-8">
@@ -278,7 +278,7 @@ export default function CompressiveStrengthTestingPage() {
             </div>
             
             <div className="bg-green-50 p-6 rounded-sm">
-              <h3 className="text-lg font-bold text-nyati-navy mb-3">Kiashiria cha Udhabiti</h3>
+              <h3 className="text-lg font-bold text-nyati-navy mb-3">Kiashiria cha Uimara</h3>
               <p>
                 Nguvu ya juu ya kubana kwa kawaida inahusiana na msongamano ulioongezeka, kupenyeza kwa chini, na upinzani mkubwa dhidi ya mashambulizi ya kemikali, mzunguko wa kuganda/kuyeyuka, na hali ya hewa kwa ujumla.
               </p>
@@ -384,14 +384,14 @@ export default function CompressiveStrengthTestingPage() {
             Upimaji wa nguvu ya kubana ni muhimu kwa kuhakikisha ubora na utegemezi wa miundo ya zege. Kwa kuelewa mambo yanayoathiri nguvu ya kubana na kufuata mbinu bora, unaweza kupata matokeo bora katika miradi yako ya ujenzi.
           </p>
           <p className="mt-4">
-            Saruji ya Nyati imejitolea kutoa bidhaa za ubora wa juu ambazo kila wakati zinakidhi au kuzidi mahitaji ya nguvu, kukupa imani katika udhabiti na utendaji wa miundo yako.
+            Saruji ya Nyati imejitolea kutoa bidhaa za ubora wa juu ambazo kila wakati zinakidhi au kuzidi mahitaji ya nguvu, kukupa imani katika uimara na utendaji wa miundo yako.
           </p>
 
           <div className="flex items-center mt-8 border-t border-gray-200 pt-8">
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -402,7 +402,7 @@ export default function CompressiveStrengthTestingPage() {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Una maswali?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

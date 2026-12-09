@@ -173,7 +173,7 @@ const allPostsData = {
     },
     {
       id: 'monsoon-construction',
-      title: 'Monsoon Construction Guide: Building with Cement During Rainy Seasons',
+      title: 'Rainy Season Construction Guide: Building with Cement in Wet Conditions',
       excerpt: 'Essential tips for ensuring quality construction during Tanzania\'s rainy seasons.',
       image: '/images/blog/monsoon.webp',
       date: 'April 04, 2025',
@@ -208,8 +208,8 @@ const allPostsData = {
     },
     {
       id: 'water-cement-ratio',
-      title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+      title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
       image: '/images/blog/water-cement-ratio.jpg',
       date: 'Machi 26, 2025',
       category: 'Ujuzi wa Kiufundi',
@@ -219,8 +219,8 @@ const allPostsData = {
     },
     {
       id: 'concrete-curing',
-      title: 'Kuelewa Uimarishaji wa Zege: Mbinu Bora kwa Nguvu ya Juu',
-      excerpt: 'Kuwa mtaalamu wa sanaa ya utiaji dawa sahihi wa zege ili kupata nguvu bora na udhabiti katika miradi yako ya ujenzi.',
+      title: 'Utunzaji wa Zege (Curing): Mbinu Bora kwa Nguvu ya Juu',
+      excerpt: 'Kuwa mtaalamu wa sanaa ya utunzaji (kumwagilia) sahihi wa zege ili kupata nguvu bora na uimara katika miradi yako ya ujenzi.',
       image: '/images/blog/concrete-curing.jpg',
       date: 'Machi 24, 2025',
       category: 'Mbinu Bora za Ujenzi',
@@ -424,7 +424,7 @@ export default function BlogPage() {
                   </div>
                   
                   {/* Title */}
-                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
+                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange-dark transition-colors">
                     <Link href={post.slug}>
                       {post.title}
                     </Link>
@@ -478,7 +478,7 @@ export default function BlogPage() {
                   </div>
                   
                   {/* Title */}
-                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange transition-colors">
+                  <h2 className="text-xl font-bold text-gray-800 mb-2 line-clamp-2 hover:text-nyati-orange-dark transition-colors">
                     <Link href={post.slug}>
                       {post.title}
                     </Link>
@@ -513,8 +513,13 @@ export default function BlogPage() {
               }
             </p>
             <form className="max-w-lg mx-auto flex flex-col sm:flex-row gap-3">
+              <label htmlFor="blog-newsletter-email" className="sr-only">
+                {language === 'en' ? 'Email address' : 'Anwani ya barua pepe'}
+              </label>
               <input 
+                id="blog-newsletter-email"
                 type="email" 
+                autoComplete="email"
                 placeholder={language === 'en' ? 'Your email address' : 'Anwani yako ya barua pepe'} 
                 className="flex-1 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-nyati-orange"
                 required

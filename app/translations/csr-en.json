@@ -40,10 +40,10 @@
       },
       {
         "title": "ENVIRONMENT",
-        "description": "In order to minimise our impact on the environment and cut pollution and waste, we have undertaken following initiatives:",
+        "description": "In order to minimise our impact on the environment and cut pollution and waste, we have undertaken the following initiatives:",
         "bullets": [
           { "icon": "♻️", "text": "Conducting energy conservation and waste reduction campaigns" },
-          { "icon": "💡", "text": "Substituting power guzzling bulbs and equipment with energy-efficient alternatives" },
+          { "icon": "💡", "text": "Substituting power-hungry bulbs and equipment with energy-efficient alternatives" },
           { "icon": "🏭", "text": "Procuring the coal for the power plant from local sources in order to maintain a smaller carbon footprint" }
         ],
         "image": "/images/aboutus/csr_2.png",
@@ -53,8 +53,8 @@
         "title": "EMPLOYEES & SUPPLIERS",
         "description": "We continuously engage with our employees and suppliers in order to align their expectations with our ambitions. Here are some ways in which we maintain a mutually enriching relationship with these stakeholders:",
         "bullets": [
-          { "icon": "🔍", "text": "By being open and honest about our products, their benefit and their limitation" },
-          { "icon": "📋", "text": "Going beyond the minimum legal requirement when dealing with employees and promoting best practice in the workplace" }
+          { "icon": "🔍", "text": "By being open and honest about our products, their benefits and limitations" },
+          { "icon": "📋", "text": "Going beyond the minimum legal requirements when dealing with employees and promoting best practice in the workplace" }
         ],
         "image": "/images/aboutus/csr_3.png",
         "altText": "Employees and suppliers illustration"

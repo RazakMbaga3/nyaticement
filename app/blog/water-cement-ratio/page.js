@@ -33,7 +33,7 @@ export default function WaterCementRatioPage() {
   return (
     <BlogPost 
       title="The Role of Water-Cement Ratio in Concrete Durability"
-      titleSw="Umuhimu wa Uwiano wa Maji-Saruji katika Udhabiti wa Zege"
+      titleSw="Umuhimu wa Uwiano wa Maji-Saruji katika Uimara wa Zege"
       date="April 4, 2025"
       dateSw="Aprili 4, 2025"
       author="Nyati Cement Technical Team"
@@ -45,7 +45,7 @@ export default function WaterCementRatioPage() {
       relatedPosts={{ en: relatedPosts, sw: relatedPosts.map(post => ({
         ...post,
         title: post.title === 'Understanding Cement Grades: Choosing the Right Nyati Cement for Your Project' ? 'Kuelewa Daraja (Grade) za Saruji: Kuchagua Saruji ya Nyati Sahihi kwa Mradi Wako' : 'Kuelewa Utibuaji wa Zege: Mbinu Bora za Nguvu ya Juu',
-        excerpt: post.excerpt === 'Learn how to select the perfect cement grade for your specific construction needs with our comprehensive guide.' ? 'Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina.' : 'Jifunze mbinu bora za kutibu zege ili kufikia nguvu na udhabiti bora katika miradi yako ya ujenzi.',
+        excerpt: post.excerpt === 'Learn how to select the perfect cement grade for your specific construction needs with our comprehensive guide.' ? 'Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina.' : 'Jifunze mbinu bora za kutibu zege ili kufikia nguvu na uimara bora katika miradi yako ya ujenzi.',
         category: post.category === 'Technical Knowledge' ? 'Ujuzi wa Kiufundi' : 'Mbinu Bora za Ujenzi',
         date: post.date === 'March 28, 2025' ? 'Machi 28, 2025' : 'Inakuja Hivi Karibuni',
         readTime: post.readTime === '7 min read' ? 'Dakika 7 za kusoma' : 'Dakika 6 za kusoma',
@@ -56,13 +56,6 @@ export default function WaterCementRatioPage() {
           <p className="lead text-xl mb-6">
             When mixing concrete, the proportion of water to cement is arguably the single most important factor determining the quality of your final product. This ratio, known as the water-cement ratio (w/c ratio), significantly impacts concrete's strength, durability, and workability. Understanding and controlling this critical balance is essential for successful construction projects, from small residential pours to major infrastructure.
           </p>
-
-          <div className="my-8 rounded-r-sm overflow-hidden relative aspect-w-16 aspect-h-9 bg-gray-100">
-            {/* Placeholder for actual image */}
-            <div className="absolute inset-0 flex items-center justify-center bg-nyati-orange/10">
-              <span className="text-nyati-navy font-bold">[Featured Image: Concrete being mixed with controlled water content]</span>
-            </div>
-          </div>
 
           <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">What is Water-Cement Ratio?</h2>
           <p>
@@ -295,7 +288,7 @@ export default function WaterCementRatioPage() {
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -306,7 +299,7 @@ export default function WaterCementRatioPage() {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Have questions?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -319,14 +312,8 @@ export default function WaterCementRatioPage() {
       ) : (
         <React.Fragment>
           <p className="lead text-xl mb-6">
-            Unapochanganya zege, uwiano wa maji na saruji ni jambo muhimu zaidi linaloamua ubora wa bidhaa ya mwisho. Uwiano huu, unaojulikana kama uwiano wa maji-saruji (w/c ratio), unaathiri sana nguvu, udhabiti, na urahisi wa kufanya kazi wa zege. Kuelewa na kudhibiti uwiano huu ni muhimu kwa mafanikio ya miradi ya ujenzi, kutoka kwa kazi ndogo za makazi hadi miundombinu mikubwa.
+            Unapochanganya zege, uwiano wa maji na saruji ni jambo muhimu zaidi linaloamua ubora wa bidhaa ya mwisho. Uwiano huu, unaojulikana kama uwiano wa maji-saruji (w/c ratio), unaathiri sana nguvu, uimara, na urahisi wa kufanya kazi wa zege. Kuelewa na kudhibiti uwiano huu ni muhimu kwa mafanikio ya miradi ya ujenzi, kutoka kwa kazi ndogo za makazi hadi miundombinu mikubwa.
           </p>
-
-          <div className="my-8 rounded-r-sm overflow-hidden relative aspect-w-16 aspect-h-9 bg-gray-100">
-            <div className="absolute inset-0 flex items-center justify-center bg-nyati-orange/10">
-              <span className="text-nyati-navy font-bold">[Picha Kuu: Zege likichanganywa na kiasi sahihi cha maji]</span>
-            </div>
-          </div>
 
           <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">Uwiano wa Maji-Saruji ni Nini?</h2>
           <p>
@@ -352,9 +339,9 @@ export default function WaterCementRatioPage() {
           <p className="mt-3">
             Saruji na maji vinapochanganywa, hutokea mmenyuko wa kemikali unaoitwa hydration, unaounda gel ya calcium silicate hydrate (C-S-H) inayounganisha kokoto. Maji ya ziada kuliko yanayohitajika kwa hydration huacha mashimo kwenye zege baada ya kuyeyuka, hivyo kupunguza msongamano na nguvu.
           </p>
-          <h3 className="text-xl font-bold text-nyati-navy mt-6 mb-3">2. Udhabiti</h3>
+          <h3 className="text-xl font-bold text-nyati-navy mt-6 mb-3">2. Uimara</h3>
           <p>
-            Udhabiti wa zege ni uwezo wake wa kupinga hali ya hewa, kemikali, msuguano, na uharibifu mwingine kwa muda. Uwiano wa w/c unaathiri udhabiti kwa njia kadhaa:
+            Uimara wa zege ni uwezo wake wa kupinga hali ya hewa, kemikali, msuguano, na uharibifu mwingine kwa muda. Uwiano wa w/c unaathiri uimara kwa njia kadhaa:
           </p>
           <ul className="list-disc pl-6 mt-3 mb-6 space-y-2">
             <li>
@@ -372,7 +359,7 @@ export default function WaterCementRatioPage() {
           </ul>
           <h3 className="text-xl font-bold text-nyati-navy mt-6 mb-3">3. Urahisi wa Kufanya Kazi</h3>
           <p>
-            Urahisi wa kufanya kazi unaelezea jinsi zege linavyoweza kuwekwa, kushindiliwa, na kumaliziwa kwa urahisi. Uwiano mkubwa wa w/c huongeza urahisi wa kufanya kazi lakini hupunguza nguvu na udhabiti. Hii huleta changamoto katika usanifu wa mchanganyiko wa zege:
+            Urahisi wa kufanya kazi unaelezea jinsi zege linavyoweza kuwekwa, kushindiliwa, na kumaliziwa kwa urahisi. Uwiano mkubwa wa w/c huongeza urahisi wa kufanya kazi lakini hupunguza nguvu na uimara. Hii huleta changamoto katika usanifu wa mchanganyiko wa zege:
           </p>
           <div className="grid md:grid-cols-2 gap-6 my-6">
             <div className="bg-red-50 p-4 rounded-r-sm border-l-4 border-red-400">
@@ -382,7 +369,7 @@ export default function WaterCementRatioPage() {
                 <li>Hupunguza gharama za kazi</li>
                 <li>Ngumu kidogo</li>
                 <li>Kupasuka na kukauka zaidi</li>
-                <li>Udhabiti mdogo</li>
+                <li>Uimara mdogo</li>
                 <li>Upenyezaji mkubwa</li>
               </ul>
             </div>
@@ -390,7 +377,7 @@ export default function WaterCementRatioPage() {
               <h4 className="font-bold text-nyati-navy mb-2">Uwiano Mdogo wa W/C</h4>
               <ul className="list-disc pl-5 space-y-1 text-sm">
                 <li>Ngumu zaidi</li>
-                <li>Udhabiti bora</li>
+                <li>Uimara bora</li>
                 <li>Upenyezaji mdogo</li>
                 <li>Kupasuka na kukauka kidogo</li>
                 <li>Inahitaji ujuzi zaidi kuweka na kumalizia</li>
@@ -527,7 +514,7 @@ export default function WaterCementRatioPage() {
           </ul>
           <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">Hitimisho</h2>
           <p>
-            Uwiano wa maji-saruji ni kipimo msingi kinachoathiri sana ubora wa zege. Kwa kuelewa na kudhibiti uwiano huu, wahandisi, wakandarasi, na mafundi wanaweza kupata uwiano bora wa nguvu, udhabiti, na urahisi wa kufanya kazi kulingana na matumizi yao.
+            Uwiano wa maji-saruji ni kipimo msingi kinachoathiri sana ubora wa zege. Kwa kuelewa na kudhibiti uwiano huu, wahandisi, wakandarasi, na mafundi wanaweza kupata uwiano bora wa nguvu, uimara, na urahisi wa kufanya kazi kulingana na matumizi yao.
           </p>
           <p className="mt-4">
             Unapotumia bidhaa za Saruji ya Nyati, fuata uwiano wa w/c unaopendekezwa kwa matumizi yako ili kupata utendaji na kudumu bora. Kumbuka kuwa hata mabadiliko madogo kwenye uwiano wa w/c yanaweza kuathiri sana ubora wa zege la mwisho.
@@ -540,7 +527,7 @@ export default function WaterCementRatioPage() {
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -551,7 +538,7 @@ export default function WaterCementRatioPage() {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Una maswali?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

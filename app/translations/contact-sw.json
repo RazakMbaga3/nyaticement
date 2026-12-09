@@ -7,7 +7,7 @@
     "hero": {
       "title": "Wasiliana",
       "titleSpan": "Nasi",
-      "description": "Una swali au unahitaji usaidizi? Timu yetu ipo hapa kukusaidia. Tunalenga kujibu maswali yote ndani ya masaa 24.",
+      "description": "Una swali au unahitaji usaidizi? Timu yetu ipo hapa kukusaidia. Tunalenga kujibu maswali yote ndani ya saa 24.",
       "breadcrumbs": {
         "home": "Nyumbani",
         "contact": "Wasiliana"
@@ -35,7 +35,7 @@
           "title": "Ofisi Kuu",
           "name": "IPN Pathak",
           "position": "Mkuu wa Biashara wa Kimkakati",
-          "address": "Ghorofa ya Kwanza, ATC House, Plot 773/40, Ohio Street,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
+          "address": "Ghorofa ya Kwanza, ATC House, Plot 773/40, Ohio Street,\nS.L.P. 40707, Dar es Salaam, Tanzania",
           "phone": "Simu: +255 22 2139610",
           "email": "indra.pathak@lakecement.co.tz"
         },
@@ -43,8 +43,8 @@
           "title": "Kiwanda",
           "name": "Pavan Gandhi",
           "position": "Afisa Mkuu wa Uendeshaji wa Kiwanda",
-          "address": "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
-          "phone": "Simu:  +255 777 286 841",
+          "address": "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nS.L.P. 40707, Dar es Salaam, Tanzania",
+          "phone": "Simu: +255 777 286 841",
           "email": "pavan.gandhi@lakecement.co.tz"
         }
       },
@@ -52,7 +52,7 @@
         "title": "Mauzo na Masoko",
         "regions": [
           {
-            "region": "Dar Es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Miradi",
+            "region": "Dar es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Miradi",
             "phone": "Simu: +255 713 556 004",
             "email": "sales@lakecement.co.tz"
           },

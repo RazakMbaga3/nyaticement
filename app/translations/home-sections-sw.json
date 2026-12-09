@@ -1,0 +1,101 @@
+{
+  "statsStrip": {
+    "grades": { "label": "Aina za Saruji", "sub": "Kwa kila aina ya ujenzi" },
+    "capacity": { "label": "Uwezo wa Uzalishaji", "sub": "Uzalishaji thabiti kila siku", "suffix": "T/siku" },
+    "dealers": { "label": "Mawakala Nchi Nzima", "sub": "Katika mikoa yote" },
+    "years": { "label": "Miaka ya Ubora", "sub": "Tunaaminiwa na wajenzi" }
+  },
+  "ctaBanner": {
+    "eyebrow": "Anza Kujenga",
+    "titleLead": "Uko Tayari Kujenga",
+    "titleAccent": "Imara Zaidi?",
+    "body": "Wasiliana na timu yetu ili upate wakala wa Nyati Cement aliye karibu nawe, au uombe bei ya mzigo mkubwa kwa mradi wako ujao, uwe mdogo au mkubwa.",
+    "findDealer": "Tafuta Wakala",
+    "downloadBrochure": "Pakua Brosha",
+    "quickLinksLabel": "Viungo vya haraka",
+    "links": {
+      "products": "Bidhaa",
+      "quality": "Ubora",
+      "distribution": "Usambazaji",
+      "contact": "Wasiliana Nasi"
+    }
+  },
+  "gradeFinder": {
+    "eyebrow": "Pata Daraja Lako",
+    "heading": "Unajenga nini?",
+    "intro": "Tuambie aina ya mradi wako, nasi tutakuonyesha daraja la Nyati Cement lililotengenezwa kwa kazi hiyo.",
+    "recommended": "Daraja Linalopendekezwa",
+    "viewSpec": "Angalia Vipimo vya Kiufundi",
+    "alsoWorks": "Pia inafaa:",
+    "types": {
+      "masonry": {
+        "label": "Uashi na Matofali",
+        "reason": "Nguvu ya kuaminika kwa gharama nafuu, kwa chokaa cha ujenzi, kupiga plasta na kufyatua matofali."
+      },
+      "foundation": {
+        "label": "Misingi na Barabara",
+        "reason": "Nguvu thabiti na urahisi wa kufanyia kazi, kwa kuimarisha barabara na kazi za kihandisi kwa ujumla."
+      },
+      "readymix": {
+        "label": "Kiwanda cha Zege Tayari (Ready-Mix)",
+        "reason": "Utendaji uliosawazishwa na joto la chini, imetengenezwa kwa michanganyiko maalum ya eneo la kazi na ya zege tayari (RMC)."
+      },
+      "precast": {
+        "label": "Zege la Kufyatuliwa (Precast) na Zege la Nondo",
+        "reason": "Nguvu kubwa ya mapema kwa bidhaa za zege zinazohitajika haraka na majengo ya zege la nondo."
+      },
+      "largescale": {
+        "label": "Maghorofa, Madaraja na Mabwawa",
+        "reason": "Nguvu ya juu na umiminikaji mzuri kwa miradi mikubwa yenye mahitaji makubwa ya kimuundo."
+      }
+    }
+  },
+  "navBlurbs": {
+    "about": "Historia na uongozi wetu",
+    "plant": "Uzalishaji na uwezo",
+    "certifications": "Viwango vya ISO na TBS",
+    "csr": "Mchango wetu kwa jamii",
+    "codeOfConduct": "Jinsi tunavyofanya biashara",
+    "brochure": "Pakua wasifu wa kampuni",
+    "super42": "42.5R — nguvu ya mapema kwa haraka",
+    "duramax42": "42.5N — uwiano na matumizi mengi",
+    "opc": "CEM I — nguvu kwa kazi maalum",
+    "max32": "32.5N — uashi kwa gharama nafuu"
+  },
+  "newsCsr": {
+    "allInitiatives": "Mipango Yote",
+    "readMore": "Soma Zaidi",
+    "emptyTitle": "Hakuna mipango iliyopatikana",
+    "emptyBody": "Jaribu kutafuta upya au chagua kundi lingine.",
+    "impactTitle": "Mchango Wetu",
+    "impact": {
+      "schools": "Shule Zilizosaidiwa",
+      "community": "Wanajamii Walionufaika",
+      "blood": "Michango ya Damu",
+      "trees": "Miti Iliyopandwa"
+    },
+    "getInvolvedTitle": "Jiunge Nasi",
+    "partnerTitle": "Shirikiana Nasi",
+    "partnerBody": "Katika Lake Cement, tunaamini kwamba mchango wenye maana kwa jamii unahitaji ushirikiano. Tunakaribisha ushirikiano na taasisi na watu binafsi wanaoshiriki dhamira yetu ya maendeleo endelevu na uwezeshaji wa jamii.",
+    "partners": {
+      "community": {
+        "title": "Asasi za Kijamii",
+        "body": "Shirikiana nasi katika miradi ya maendeleo ya ndani na programu za kuwafikia wananchi."
+      },
+      "education": {
+        "title": "Taasisi za Elimu",
+        "body": "Shirikiana nasi katika programu za kukuza ujuzi na kusaidia elimu."
+      },
+      "government": {
+        "title": "Taasisi za Serikali",
+        "body": "Fanya kazi nasi katika miradi ya miundombinu ya umma na utoaji wa huduma."
+      }
+    },
+    "contactTitle": "Wasiliana Nasi",
+    "contactBody": "Ungependa kujua zaidi kuhusu mipango yetu ya CSR au kujadili fursa za ushirikiano? Wasiliana na timu yetu ya Uwajibikaji kwa Jamii:",
+    "emailLabel": "Barua Pepe",
+    "phoneLabel": "Simu",
+    "addressLabel": "Anwani",
+    "address": "Lake Cement Ltd, Kiwanja Na. 1, Eneo la Viwanda, Kimbiji, Kigamboni, Dar es Salaam, Tanzania"
+  }
+}

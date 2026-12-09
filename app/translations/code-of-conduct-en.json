@@ -29,7 +29,7 @@
   },
   "introduction": {
     "title": "Our Commitment",
-    "content": "The Code of Conduct for members of the Board of Directors and Senior Management helps maintain the standards of business conduct at Lake Cement and ensures compliance with legal requirements. The purpose of this Code is to promote ethical conduct by setting the tone right at the top and deter any kind of wrongdoing. The matters covered in this Code are of utmost importance to the Company and all its stakeholders."
+    "content": "The Code of Conduct for members of the Board of Directors and Senior Management helps maintain the standards of business conduct at Lake Cement and ensures compliance with legal requirements. The purpose of this Code is to promote ethical conduct by setting the tone at the top and to deter any kind of wrongdoing. The matters covered in this Code are of utmost importance to the Company and all its stakeholders."
   },
   "coreValues": {
     "title": "Our Core Values",
@@ -47,12 +47,12 @@
       {
         "icon": "handshake",
         "title": "Trust",
-        "description": "We are the trustees of the trust reposed on us by our stakeholders, guiding our actions and decisions at every level."
+        "description": "We are the trustees of the trust reposed in us by our stakeholders, guiding our actions and decisions at every level."
       },
       {
         "icon": "users",
         "title": "Cooperative Effort",
-        "description": "We recognize that our society and surrounding communities are important stakeholders, making us responsible to practice good corporate citizenship."
+        "description": "We recognize that our society and surrounding communities are important stakeholders, making us responsible for practising good corporate citizenship."
       }
     ]
   },
@@ -62,23 +62,23 @@
       {
         "icon": "random",
         "title": "Avoiding Conflict of Interest",
-        "content": "The Company expects that its Directors and Senior Management team members should be scrupulous in avoiding any situation of conflict of interest with the Company. This is an area in which it is impossible to provide a comprehensive code but the guiding principle, at Nyati is that any conflict or a potential conflict must be discussed with the top management for guidance and appropriate action."
+        "content": "The Company expects that its Directors and Senior Management team members should be scrupulous in avoiding any situation of conflict of interest with the Company. This is an area in which it is impossible to provide a comprehensive code but the guiding principle at Lake Cement is that any conflict or a potential conflict must be discussed with the top management for guidance and appropriate action."
       },
       {
         "icon": "user-secret",
         "title": "Maintenance of Confidentiality",
-        "content": "Nyati strongly emphasises that its Directors, Senior Management team members and other employees shall maintain strict confidentiality with respect to its confidential information or that of any customer, supplier or any other business associate of the Company to which the Company has a duty to maintain confidentiality, except when such disclosure is legally mandated or is authorised. Similarly, the use of any confidential information for one's own advantage / profit is strictly prohibited."
+        "content": "Lake Cement strongly emphasises that its Directors, Senior Management team members and other employees shall maintain strict confidentiality with respect to its confidential information or that of any customer, supplier or any other business associate of the Company to which the Company has a duty to maintain confidentiality, except when such disclosure is legally mandated or is authorised. Similarly, the use of any confidential information for one's own advantage / profit is strictly prohibited."
       },
       {
         "icon": "laptop",
         "title": "Usage of Electronic Resources",
-        "content": "Usage of electronic resources is an integral part of our business. The Company expects that electronic resources would be used for business purposes of the Company only and would be used in ethical, effective and lawful manner."
+        "content": "Usage of electronic resources is an integral part of our business. The Company expects that electronic resources would be used for business purposes of the Company only and would be used in an ethical, effective and lawful manner."
       },
       {
         "icon": "building",
         "title": "Good Corporate Citizenship",
         "contentList": {
-          "intro": "In business dealings for the Company's business each member is expected to be a good corporate citizen and embrace the following principles:",
+          "intro": "In the Company's business dealings, each member is expected to be a good corporate citizen and embrace the following principles:",
           "items": [
             {
               "title": "Relationship with Stakeholders:",
@@ -89,7 +89,7 @@
               "description": "Fully comply with all applicable laws and regulations, avoiding practices which are unlawful or may damage the Company's reputation."
             },
             {
-              "title": "A Gender Friendly Work Place:",
+              "title": "A Gender-Friendly Workplace:",
               "description": "Committed to a gender friendly workplace with equal opportunities and prevention of harassment."
             },
             {

@@ -2,7 +2,7 @@ import { buildMetadata } from '@/app/lib/seo';
 
 export const metadata = buildMetadata({
   path: '/blog/tanzania-infrastructure-boom',
-  title: "Tanzania's Infrastructure Boom: The Role of Quality Cement",
-  description: "Explore Tanzania's infrastructure development and how quality cement contributes to building durable, sustainable projects.",
+  title: "Tanzania's Infrastructure Boom and Cement",
+  description: "How quality cement supports Tanzania's infrastructure growth, from roads and bridges to housing, and the role Nyati Cement plays in durable construction.",
   type: 'article',
 });

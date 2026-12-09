@@ -35,7 +35,7 @@
           "title": "Corporate Office",
           "name": "IPN Pathak",
           "position": "Strategic Business Head",
-          "address": "First Floor, ATC House, Plot 773/40, Ohio Street,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
+          "address": "First Floor, ATC House, Plot 773/40, Ohio Street,\nP.O. Box 40707, Dar es Salaam, Tanzania",
           "phone": "Tel: +255 22 2139610",
           "email": "indra.pathak@lakecement.co.tz"
         },
@@ -43,8 +43,8 @@
           "title": "Plant",
           "name": "Pavan Gandhi",
           "position": "Chief Plant Operations Officer",
-          "address": "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nPO Box-40707, Dar-Es-Salaam, Tanzania",
-          "phone": "Tel:  +255 777 286 841",
+          "address": "Kimbiji, Plot No. 265, Municipal Council - Temeke,\nP.O. Box 40707, Dar es Salaam, Tanzania",
+          "phone": "Tel: +255 777 286 841",
           "email": "pavan.gandhi@lakecement.co.tz"
         }
       },
@@ -52,12 +52,12 @@
         "title": "Sales and Marketing",
         "regions": [
           {
-            "region": "Dar Es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Projects",
+            "region": "Dar es Salaam | Pwani | Kilimanjaro | Arusha | Tanga - Projects",
             "phone": "Tel: +255 713 556 004",
             "email": "sales@lakecement.co.tz"
           },
           {
-            "region": "Morogoro | Dodoma | Singida | Southern Highland",
+            "region": "Morogoro | Dodoma | Singida | Southern Highlands",
             "phone": "Tel: +255 677 111 083",
             "email": "ajit.singh@lakecement.co.tz"
           },
@@ -80,7 +80,7 @@
         "lastName": "Last Name",
         "contactNumber": "Contact Number",
         "email": "Email",
-        "firmName": "Firm's Name",
+        "firmName": "Company Name",
         "address": "Address",
         "message": "Your Message"
       },

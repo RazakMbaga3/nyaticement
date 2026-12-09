@@ -3,7 +3,7 @@
     "hero": {
       "breadcrumb": {
         "home": "Nyumbani",
-        "careers": "Kazi"
+        "careers": "Ajira"
       },
       "title": "Tujenge Kesho Yetu",
       "highlight": "Pamoja",
@@ -67,7 +67,7 @@
     },
     "cta": {
       "title": "Uko Tayari Kujiunga na Timu Yetu?",
-      "description": "Tuna shauku kuhusu saruji yetu. Ikiwa una nia ya kufanya vizuri na kukua zaidi, tuma wasifu wako kwa",
+      "description": "Tuna shauku kuhusu saruji yetu. Ikiwa unataka kufanikiwa na kukua pamoja nasi, tuma CV yako kwa barua pepe kupitia",
       "emailLabel": "career@lakecement.co.tz",
       "buttonText": "Tuma Wasifu Wako"
     }

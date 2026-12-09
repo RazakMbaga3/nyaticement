@@ -30,8 +30,8 @@ const relatedPostsData = {
   ],
   sw: [
     {
-      title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+      title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
       category: 'Ujuzi wa Kiufundi',
       date: 'Inakuja Hivi Karibuni',
       readTime: '6 dakika za kusoma',
@@ -39,7 +39,7 @@ const relatedPostsData = {
     },
     {
       title: 'Kwanini Nguvu ya Shinikizo la Saruji ni Muhimu: Viwango vya Upimaji vya Saruji ya Nyati',
-      excerpt: 'Elewa umuhimu wa upimaji wa nguvu za kushindilia na jinsi Nyati inavyohakikisha ubora endelevu.',
+      excerpt: 'Elewa umuhimu wa upimaji wa nguvu ya kubana na jinsi Nyati inavyohakikisha ubora endelevu.',
       category: 'Ujuzi wa Kiufundi',
       date: 'Inakuja Hivi Karibuni',
       readTime: '5 dakika za kusoma',
@@ -83,16 +83,9 @@ export default function CementGradesPage() {
         </p>
       ) : (
         <p className="lead text-xl mb-6">
-          Unapoanza mradi wowote wa ujenzi, kuchagua daraja sahihi la saruji ni muhimu kwa kuhakikisha uzima wa muundo, udhabiti, na gharama nafuu. Saruji ya Nyati, inayotengenezwa na Lake Cement Ltd., inatoa daraja nyingi za saruji zilizoundwa kwa matumizi maalum. Mwongozo huu utakusaidia kuelewa daraja za saruji na kuchagua bidhaa sahihi ya Nyati kwa mahitaji yako ya ujenzi.
+          Unapoanza mradi wowote wa ujenzi, kuchagua daraja sahihi la saruji ni muhimu kwa kuhakikisha uzima wa muundo, uimara, na gharama nafuu. Saruji ya Nyati, inayotengenezwa na Lake Cement Ltd., inatoa daraja nyingi za saruji zilizoundwa kwa matumizi maalum. Mwongozo huu utakusaidia kuelewa daraja za saruji na kuchagua bidhaa sahihi ya Nyati kwa mahitaji yako ya ujenzi.
         </p>
       )}
-
-      {/* Optional featured image */}      <div className="my-8 rounded-sm overflow-hidden relative aspect-w-16 aspect-h-9 bg-gray-100">
-        {/* Placeholder for actual image */}
-        <div className="absolute inset-0 flex items-center justify-center bg-nyati-orange/10">
-          <span className="text-nyati-navy font-bold">{language === 'en' ? '[Featured Image: Various cement grades being used in construction]' : '[Picha ya Mada: Daraja mbalimbali za saruji zikitumika katika ujenzi]'}</span>
-        </div>
-      </div>
 
       <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'What Do Cement Grade Numbers Mean?' : 'Namba za Daraja la Saruji Zinamaanisha Nini?'}</h2>
       {language === 'en' ? (
@@ -101,7 +94,7 @@ export default function CementGradesPage() {
         </p>
       ) : (
         <p>
-          Namba katika daraja za saruji (kama vile 32.5N au 42.5R) zinaonesha nguvu za chini za kustahimili shindikizo katika megapascali (MPa) ambazo saruji itafikia baada ya siku 28 za kuimarisha. Herufi inaonesha kiwango cha muda cha ukuaji wa nguvu:
+          Namba katika daraja za saruji (kama vile 32.5N au 42.5R) zinaonesha nguvu ya chini ya kubana katika megapascali (MPa) ambazo saruji itafikia baada ya siku 28 za kuimarisha. Herufi inaonesha kiwango cha muda cha ukuaji wa nguvu:
         </p>
       )}
       <ul className="list-disc pl-6 mt-3 mb-6">
@@ -125,7 +118,7 @@ export default function CementGradesPage() {
             'Kadiri namba ya daraja inavyozidi kuwa kubwa, ndivyo zege la mwisho litakavyokuwa imara zaidi. Alama ya "R" inamaanisha saruji inaganda haraka na kupata nguvu mapema - inafaa kwa miradi yenye ratiba za muda mfupi.'
           }
         </p>
-      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Cement CEM II A-L 42.5R: For Fast-Track Projects' : 'Saruji ya Nyati CEM II A-L 42.5R: Kwa Miradi ya Haraka'}</h2>
+      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Super 42 (CEM II A-L 42.5R): For Fast-Track Projects' : 'Saruji ya Nyati Super 42 (CEM II A-L 42.5R): Kwa Miradi ya Haraka'}</h2>
       <div className="bg-navy-50 p-6 rounded-lg mb-6 border-l-4 border-nyati-navy">
         <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Key Features:' : 'Sifa Muhimu:'}</h3>
         <ul className="list-disc pl-6 mb-4">
@@ -137,7 +130,7 @@ export default function CementGradesPage() {
           ) : (
             <>
               <li>Ukuaji bora wa nguvu za mapema (21-22 MPa kwa siku 2)</li>
-              <li>Nguvu ya juu ya kushindilia ya mwisho (42.5-52 MPa kwa siku 28)</li>
+              <li>Nguvu ya juu ya mwisho ya kubana (42.5-52 MPa kwa siku 28)</li>
             </>
           )}
         </ul>
@@ -167,15 +160,15 @@ export default function CementGradesPage() {
           )}
         </ul>
         
-        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati 42.5R:' : 'Kwa Nini Uchague Nyati 42.5R:'}</h3>
+        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati Super 42:' : 'Kwa Nini Uchague Nyati Super 42:'}</h3>
         <p>
           {language === 'en' ? 
-            'When time is critical but strength cannot be compromised, Nyati 42.5R allows faster formwork removal, earlier loading of structures, and quicker project completion while maintaining exceptional long-term durability.' 
+            'When time is critical but strength cannot be compromised, Nyati Super 42 allows faster formwork removal, earlier loading of structures, and quicker project completion while maintaining exceptional long-term durability.' 
           : 
-            'Wakati muda ni muhimu lakini nguvu haiwezi kupunguzwa, Nyati 42.5R inaruhusu kuondolewa kwa fomu haraka zaidi, kupakia mapema kwa miundo, na kukamilisha mradi haraka zaidi huku ikidumisha udhabiti wa kipekee wa muda mrefu.'
+            'Wakati muda ni muhimu lakini nguvu haiwezi kupunguzwa, Nyati Super 42 inaruhusu kuondolewa kwa fomu haraka zaidi, kupakia mapema kwa miundo, na kukamilisha mradi haraka zaidi huku ikidumisha uimara wa kipekee wa muda mrefu.'
           }
         </p>
-      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Cement CEM II B-M 42.5N: The All-Purpose Performer' : 'Saruji ya Nyati CEM II B-M 42.5N: Mtendaji wa Madhumuni Yote'}</h2>
+      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Duramax 42 (CEM II B-M 42.5N): The All-Purpose Performer' : 'Saruji ya Nyati Duramax 42 (CEM II B-M 42.5N): Mtendaji wa Madhumuni Yote'}</h2>
       <div className="bg-amber-50 p-6 rounded-lg mb-6 border-l-4 border-nyati-orange">
         <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Key Features:' : 'Sifa Muhimu:'}</h3>
         <ul className="list-disc pl-6 mb-4">
@@ -191,7 +184,7 @@ export default function CementGradesPage() {
               <li>Nguvu za Awali za Kawaida</li>
               <li>Uwiano mzuri wa ukuaji wa nguvu</li>
               <li>Urahisi wa kuchanganya na kutumika</li>
-              <li>Nguvu ya juu ya mwisho ya kushindilia (42.5-51 MPa kwa siku 28)</li>
+              <li>Nguvu ya juu ya mwisho ya kubana (42.5-51 MPa kwa siku 28)</li>
             </>
           )}
         </ul>
@@ -217,7 +210,7 @@ export default function CementGradesPage() {
           )}
         </ul>
         
-        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati 42.5N:' : 'Kwa Nini Uchague Nyati 42.5N:'}</h3>
+        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati Duramax 42:' : 'Kwa Nini Uchague Nyati Duramax 42:'}</h3>
         <p>
           {language === 'en' ? 
             'This versatile grade offers an optimal balance between workability and strength development, making it suitable for most construction applications while providing superior long-term performance.' 
@@ -225,7 +218,7 @@ export default function CementGradesPage() {
             'Daraja hili lenye uwezo mbalimbali linatoa uwiano bora kati ya kufanya kazi kwa urahisi na ukuaji wa nguvu, kuifanya ifae kwa matumizi mengi ya ujenzi huku ikitoa utendaji bora wa muda mrefu.'
           }
         </p>
-      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Cement CEM II B-L 32.5N: For General Construction' : 'Saruji ya Nyati CEM II B-L 32.5N: Kwa Ujenzi wa Kawaida'}</h2>
+      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Max 32 (CEM II B-L 32.5N): For General Construction' : 'Saruji ya Nyati Max 32 (CEM II B-L 32.5N): Kwa Ujenzi wa Kawaida'}</h2>
       <div className="bg-green-50 p-6 rounded-lg mb-6 border-l-4 border-green-600">
         <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Key Features:' : 'Sifa Muhimu:'}</h3>
         <ul className="list-disc pl-6 mb-4">
@@ -265,15 +258,15 @@ export default function CementGradesPage() {
           )}
         </ul>
         
-        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati 32.5N:' : 'Kwa Nini Uchague Nyati 32.5N:'}</h3>
+        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati Max 32:' : 'Kwa Nini Uchague Nyati Max 32:'}</h3>
         <p>
           {language === 'en' ? 
-            'When working on projects that don\'t require high early strength but need good workability and reduced heat generation, 32.5N provides a cost-effective solution without sacrificing quality.' 
+            'When working on projects that don\'t require high early strength but need good workability and reduced heat generation, Nyati Max 32 provides a cost-effective solution without sacrificing quality.' 
           : 
-            'Unapofanya kazi kwenye miradi ambayo haitaji nguvu za juu mapema lakini inahitaji kufanya kazi vizuri na uzalishaji wa joto uliopunguzwa, 32.5N hutoa suluhisho lenye gharama nafuu bila kuathiri ubora.'
+            'Unapofanya kazi kwenye miradi ambayo haitaji nguvu za juu mapema lakini inahitaji kufanya kazi vizuri na uzalishaji wa joto uliopunguzwa, Nyati Max 32 hutoa suluhisho lenye gharama nafuu bila kuathiri ubora.'
           }
         </p>
-      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Cement CEM I OPC 42.5N: The Pure Portland Option' : 'Saruji ya Nyati CEM I OPC 42.5N: Chaguo la Portland Safi'}</h2>
+      </div>      <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">{language === 'en' ? 'Nyati Premium OPC (CEM I OPC 42.5N): The Pure Portland Option' : 'Saruji ya Nyati Premium OPC (CEM I OPC 42.5N): Chaguo la Portland Safi'}</h2>
       <div className="bg-violet-50 p-6 rounded-lg mb-6 border-l-4 border-violet-600">
         <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Key Features:' : 'Sifa Muhimu:'}</h3>
         <ul className="list-disc pl-6 mb-4">
@@ -309,7 +302,7 @@ export default function CementGradesPage() {
           )}
         </ul>
         
-        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati OPC 42.5N:' : 'Kwa Nini Uchague Nyati OPC 42.5N:'}</h3>
+        <h3 className="text-xl font-bold text-nyati-navy mb-3">{language === 'en' ? 'Why Choose Nyati Premium OPC:' : 'Kwa Nini Uchague Nyati Premium OPC:'}</h3>
         <p>
           {language === 'en' ? 
             'When specifications call for pure Portland cement or when creating specialized concrete mixes with specific additives, this grade provides the ideal foundation.' 
@@ -401,7 +394,7 @@ export default function CementGradesPage() {
         <div className="mr-4">
           <Link 
             href="/blog" 
-            className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+            className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
           >
             <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -412,7 +405,7 @@ export default function CementGradesPage() {
         <div className="ml-auto">
           <Link 
             href="/contact" 
-            className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+            className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
           >
             {language === 'en' ? 'Have questions?' : 'Una maswali?'}
             <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

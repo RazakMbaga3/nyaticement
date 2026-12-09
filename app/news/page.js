@@ -132,10 +132,12 @@ export default function NewsPage() {
       <section className="relative min-h-[55vh] lg:min-h-[60vh] overflow-hidden bg-nyati-navy">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/crb.webp"
-            alt="Latest News and Updates"
+            src="/images/news/news-hero.webp"
+            alt="Nyati Cement exhibition stand with visitors and mascots"
             fill
             priority
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
+            quality={85}
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25"></div>

@@ -29,7 +29,7 @@
   },
   "introduction": {
     "title": "Ahadi Yetu",
-    "content": "Kanuni za Maadili kwa wanachama wa Bodi ya Wakurugenzi na Usimamizi wa Juu husaidia kudumisha viwango vya mwenendo wa biashara katika Lake Cement na kuhakikisha kufuata matakwa ya kisheria. Madhumuni ya Kanuni hii ni kukuza mwenendo wa kimaadili kwa kuweka sauti sahihi juu zaidi na kuzuia aina yoyote ya makosa. Mambo yanayoshughulikiwa katika Kanuni hii ni ya umuhimu mkubwa kwa Kampuni na wadau wake wote."
+    "content": "Kanuni za Maadili kwa wanachama wa Bodi ya Wakurugenzi na Usimamizi wa Juu husaidia kudumisha viwango vya mwenendo wa biashara katika Lake Cement na kuhakikisha kufuata matakwa ya kisheria. Madhumuni ya Kanuni hii ni kukuza mwenendo wa kimaadili kwa kuonyesha mfano kuanzia uongozi wa juu na kuzuia aina yoyote ya makosa. Mambo yanayoshughulikiwa katika Kanuni hii ni ya umuhimu mkubwa kwa Kampuni na wadau wake wote."
   },
   "coreValues": {
     "title": "Maadili Yetu ya Msingi",
@@ -62,12 +62,12 @@
       {
         "icon": "random",
         "title": "Kuepuka Mgongano wa Maslahi",
-        "content": "Kampuni inatarajia kuwa Wakurugenzi wake na wanachama wa timu ya Usimamizi wa Juu wanapaswa kuwa makini katika kuepuka hali yoyote ya mgongano wa maslahi na Kampuni. Hii ni eneo ambalo haiwezekani kutoa kanuni kamili lakini kanuni ya mwongozo, katika Nyati ni kwamba mgongano wowote au mgongano wa uwezekano lazima ujadiliwe na usimamizi wa juu kwa mwongozo na hatua inayofaa."
+        "content": "Kampuni inatarajia kuwa Wakurugenzi wake na wanachama wa timu ya Usimamizi wa Juu wanapaswa kuwa makini katika kuepuka hali yoyote ya mgongano wa maslahi na Kampuni. Hii ni eneo ambalo haiwezekani kutoa kanuni kamili lakini kanuni ya mwongozo katika Lake Cement ni kwamba mgongano wowote au mgongano wa uwezekano lazima ujadiliwe na usimamizi wa juu kwa mwongozo na hatua inayofaa."
       },
       {
         "icon": "user-secret",
         "title": "Kudumisha Usiri",
-        "content": "Nyati inasisitiza sana kuwa Wakurugenzi wake, wanachama wa timu ya Usimamizi wa Juu na wafanyakazi wengine watadumisha usiri mkali kuhusiana na habari zake za siri au za mteja yeyote, mtoaji au mshirika mwingine wa biashara wa Kampuni ambaye Kampuni ina wajibu wa kudumisha usiri, isipokuwa wakati ambapo ufichuaji huo unahitajika kisheria au umeidhinishwa. Vivyo hivyo, matumizi ya taarifa yoyote ya siri kwa faida / faida ya mtu binafsi imepigwa marufuku kabisa."
+        "content": "Lake Cement inasisitiza sana kuwa Wakurugenzi wake, wanachama wa timu ya Usimamizi wa Juu na wafanyakazi wengine watadumisha usiri mkali kuhusiana na habari zake za siri au za mteja yeyote, mtoaji au mshirika mwingine wa biashara wa Kampuni ambaye Kampuni ina wajibu wa kudumisha usiri, isipokuwa wakati ambapo ufichuaji huo unahitajika kisheria au umeidhinishwa. Vivyo hivyo, matumizi ya taarifa yoyote ya siri kwa faida / faida ya mtu binafsi imepigwa marufuku kabisa."
       },
       {
         "icon": "laptop",
@@ -76,9 +76,9 @@
       },
       {
         "icon": "building",
-        "title": "Uraia Mwema wa Ushirika",
+        "title": "Uraia Mwema wa Kampuni",
         "contentList": {
-          "intro": "Katika shughuli za biashara kwa biashara ya Kampuni kila mwanachama anatarajiwa kuwa raia mzuri wa kicorporate na kukumbatia kanuni zifuatazo:",
+          "intro": "Katika shughuli za biashara za Kampuni, kila mwanachama anatarajiwa kuwa raia mwema wa kampuni na kukumbatia kanuni zifuatazo:",
           "items": [
             {
               "title": "Uhusiano na Wadau:",

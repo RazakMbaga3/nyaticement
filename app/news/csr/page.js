@@ -8,6 +8,8 @@ import { useLanguage } from '@/app/contexts/LanguageContext';
 import { useTranslations } from '@/app/hooks/useTranslations';
 import csrEn from '../../translations/csr-en.json';
 import csrSw from '../../translations/csr-sw.json';
+import homeEn from '../../translations/home-sections-en.json';
+import homeSw from '../../translations/home-sections-sw.json';
 
 // Define CSR pillars const
 const csrPillars = [
@@ -26,7 +28,7 @@ const csrNewsArticles = [
       sw: "Nyati Cement Yatoa Mifuko ya Saruji kwa Ajili ya Ujenzi wa Shule"
     },
     excerpts: {
-      en: "Nyati Cement Donates 400 bags to the Bagamoyo District Commissioner for the construction of School. Showing our commitment to CSR and support for education infrastructure development in local communities.",
+      en: "Nyati Cement donated 400 bags of cement to the Bagamoyo District Commissioner for school construction, showing our commitment to CSR and support for education infrastructure development in local communities.",
       sw: "Nyati Cement yatoa mifuko 400 kwa Mkuu wa Wilaya ya Bagamoyo kwa ajili ya ujenzi wa Shule. Ikionyesha dhamira yetu ya CSR na msaada kwa maendeleo ya miundombinu ya elimu katika jamii za ndani."
     },
     date: "2024-01-25",
@@ -85,6 +87,7 @@ export default function CSRNewsPage() {  // Get language context and translation
   // Page-specific translations, statically bundled (no client round-trip, no
   // build-time "missing" false alarms from an async load that hasn't resolved yet)
   const pageTranslations = language === 'sw' ? csrSw : csrEn;
+  const copy = (language === 'sw' ? homeSw : homeEn).newsCsr;
 
   // Helper function to get page translations
   const pt = (key) => {
@@ -209,7 +212,8 @@ export default function CSRNewsPage() {  // Get language context and translation
             {/* Search Input */}
             <div className="relative w-full md:w-auto flex-grow max-w-md">
               <input
-                type="text"
+                type="search"
+                aria-label={language === 'sw' ? 'Tafuta habari za CSR' : 'Search CSR news'}
                 placeholder={pt('csrPage.search.placeholder')}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -251,7 +255,7 @@ export default function CSRNewsPage() {  // Get language context and translation
           >
             <div className="flex items-center gap-4 mb-8">
   <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
-  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{activeCategory === 'all' ? (language === 'sw' ? 'Mipango Yote' : 'All Initiatives') : pt(`csrPage.pillars.${activeCategory === 'health' ? 'healthcare' : activeCategory}.name`)}</h2>
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{activeCategory === 'all' ? copy.allInitiatives : pt(`csrPage.pillars.${activeCategory === 'health' ? 'healthcare' : activeCategory}.name`)}</h2>
   <div className="h-px flex-grow bg-gray-200" />
 </div>
 
@@ -261,15 +265,14 @@ export default function CSRNewsPage() {  // Get language context and translation
                   <motion.div 
                     key={article.id}
                     variants={itemVariants}
-                    className="bg-white border border-gray-200 overflow-hidden transition-all duration-300 group"
-                    whileHover={{ y: -5 }}
+                    className="bg-white border border-gray-200 overflow-hidden group"
                   >
                     <div className="relative h-52 overflow-hidden">
                       <Image 
                         src={article.image} 
                         alt={getLocalizedContent(article.titles, language)} 
                         fill
-                        className="object-cover transition-transform group-hover:scale-105"
+                        className="object-cover"
                       />                      <div className="absolute top-0 right-0 m-3">
                         <span className="bg-nyati-green text-white text-xs px-2 py-1 rounded-full uppercase font-semibold tracking-wide">
                           {pt(`csrPage.pillars.${article.pillar === 'health' ? 'healthcare' : article.pillar}.name`)}
@@ -293,7 +296,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                           rel="noopener noreferrer" 
                           className="inline-flex items-center text-nyati-navy font-semibold hover:text-nyati-orange text-sm transition-colors"
                         >
-                          {language === 'sw' ? 'Soma Zaidi' : 'Read More'}
+                          {copy.readMore}
                           <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                           </svg>
@@ -303,7 +306,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                           href={`/news/${article.id}`}
                           className="inline-flex items-center text-nyati-navy font-semibold hover:text-nyati-orange text-sm transition-colors"
                         >
-                          {language === 'sw' ? 'Soma Zaidi' : 'Read More'}
+                          {copy.readMore}
                           <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                           </svg>
@@ -319,10 +322,10 @@ export default function CSRNewsPage() {  // Get language context and translation
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
                 <h3 className="text-xl font-bold text-gray-700 mb-2">
-                  {language === 'sw' ? 'Hakuna mipango iliyopatikana' : 'No initiatives found'}
+                  {copy.emptyTitle}
                 </h3>
                 <p className="text-gray-500">
-                  {language === 'sw' ? 'Jaribu kutafuta au kuchagua kategoria tofauti.' : 'Try adjusting your search or selecting a different category.'}
+                  {copy.emptyBody}
                 </p>
               </div>
             )}
@@ -338,7 +341,7 @@ export default function CSRNewsPage() {  // Get language context and translation
           >
             <div className="flex items-center gap-4 mb-8">
   <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
-  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">Our Impact</h2>
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{copy.impactTitle}</h2>
   <div className="h-px flex-grow bg-gray-200" />
 </div>
             
@@ -351,7 +354,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                     </svg>
                   </div>
                   <h3 className="text-3xl font-bold text-nyati-green mb-2">15+</h3>
-                  <p className="text-gray-600">Schools Supported</p>
+                  <p className="text-gray-600">{copy.impact.schools}</p>
                 </div>
                 
                 <div className="text-center p-4">
@@ -361,7 +364,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                     </svg>
                   </div>
                   <h3 className="text-3xl font-bold text-nyati-green mb-2">5,000+</h3>
-                  <p className="text-gray-600">Community Members Impacted</p>
+                  <p className="text-gray-600">{copy.impact.community}</p>
                 </div>
                 
                 <div className="text-center p-4">
@@ -371,7 +374,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                     </svg>
                   </div>
                   <h3 className="text-3xl font-bold text-nyati-green mb-2">500+</h3>
-                  <p className="text-gray-600">Blood Donations</p>
+                  <p className="text-gray-600">{copy.impact.blood}</p>
                 </div>
                 
                 <div className="text-center p-4">
@@ -381,7 +384,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                     </svg>
                   </div>
                   <h3 className="text-3xl font-bold text-nyati-green mb-2">10,000+</h3>
-                  <p className="text-gray-600">Trees Planted</p>
+                  <p className="text-gray-600">{copy.impact.trees}</p>
                 </div>
               </div>
             </div>
@@ -397,16 +400,16 @@ export default function CSRNewsPage() {  // Get language context and translation
           >
             <div className="flex items-center gap-4 mb-8">
   <span className="block w-7 h-0.5 bg-nyati-orange shrink-0" aria-hidden="true" />
-  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">Get Involved</h2>
+  <h2 className="text-xl md:text-2xl font-bold text-nyati-navy mb-0">{copy.getInvolvedTitle}</h2>
   <div className="h-px flex-grow bg-gray-200" />
 </div>
             
             <div className="bg-white border border-gray-200 overflow-hidden">
               <div className="grid grid-cols-1 md:grid-cols-2">
                 <div className="p-8">
-                  <h3 className="text-xl font-bold mb-4 text-nyati-green">Partner With Us</h3>
+                  <h3 className="text-xl font-bold mb-4 text-nyati-green">{copy.partnerTitle}</h3>
                   <p className="text-gray-700 mb-6">
-                    At Lake Cement, we believe that meaningful social impact requires collaboration. We welcome partnerships with organizations and individuals who share our commitment to sustainable development and community empowerment.
+                    {copy.partnerBody}
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-start">
@@ -416,8 +419,8 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Community Organizations</h4>
-                        <p className="text-gray-600 text-sm">Partner with us on local development initiatives and outreach programs.</p>
+                        <h4 className="font-semibold text-nyati-navy">{copy.partners.community.title}</h4>
+                        <p className="text-gray-600 text-sm">{copy.partners.community.body}</p>
                       </div>
                     </div>
                     <div className="flex items-start">
@@ -427,8 +430,8 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Educational Institutions</h4>
-                        <p className="text-gray-600 text-sm">Collaborate on skills development and educational support programs.</p>
+                        <h4 className="font-semibold text-nyati-navy">{copy.partners.education.title}</h4>
+                        <p className="text-gray-600 text-sm">{copy.partners.education.body}</p>
                       </div>
                     </div>
                     <div className="flex items-start">
@@ -438,16 +441,16 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Government Agencies</h4>
-                        <p className="text-gray-600 text-sm">Work together on public infrastructure and service delivery initiatives.</p>
+                        <h4 className="font-semibold text-nyati-navy">{copy.partners.government.title}</h4>
+                        <p className="text-gray-600 text-sm">{copy.partners.government.body}</p>
                       </div>
                     </div>
                   </div>
                 </div>
                 <div className="bg-nyati-green/5 p-8">
-                  <h3 className="text-xl font-bold mb-4 text-nyati-green">Contact Us</h3>
+                  <h3 className="text-xl font-bold mb-4 text-nyati-green">{copy.contactTitle}</h3>
                   <p className="text-gray-700 mb-6">
-                    Interested in learning more about our CSR initiatives or discussing potential partnerships? Reach out to our Corporate Social Responsibility team:
+                    {copy.contactBody}
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-start">
@@ -457,7 +460,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Email</h4>
+                        <h4 className="font-semibold text-nyati-navy">{copy.emailLabel}</h4>
                         <p className="text-gray-600 text-sm">csr@lakecement.co.tz</p>
                       </div>
                     </div>
@@ -468,7 +471,7 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Phone</h4>
+                        <h4 className="font-semibold text-nyati-navy">{copy.phoneLabel}</h4>
                         <p className="text-gray-600 text-sm">+255 (0) 22 123 4567</p>
                       </div>
                     </div>
@@ -480,8 +483,8 @@ export default function CSRNewsPage() {  // Get language context and translation
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-nyati-navy">Address</h4>
-                        <p className="text-gray-600 text-sm">Lake Cement Ltd, Plot 1, Industrial Area, Kimbiji, Kigamboni, Dar es Salaam, Tanzania</p>
+                        <h4 className="font-semibold text-nyati-navy">{copy.addressLabel}</h4>
+                        <p className="text-gray-600 text-sm">{copy.address}</p>
                       </div>
                     </div>
                   </div>

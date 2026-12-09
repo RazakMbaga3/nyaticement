@@ -39,7 +39,7 @@ const relatedPostsData = {
     },
     {
       title: '',
-      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
       date: 'Machi 26, 2025',
       category: 'Ujuzi wa Kiufundi',
       slug: '/blog/water-cement-ratio',
@@ -135,7 +135,7 @@ export default function BuildingYourDreamHomePage() {
           <h3>Concrete Mixture</h3>
           <p>For a strong foundation, the right cement mixture is crucial:</p>
           <ul>
-            <li>Use Nyati 42.5R cement for foundations due to its high strength and durability</li>
+            <li>Use Nyati Super 42 cement for foundations due to its high strength and durability</li>
             <li>Mix at a ratio prescribed by your structural engineer</li>
             <li>Maintain a water-cement ratio as recommended by construction experts for optimal strength</li>
             <li>Mix thoroughly until you achieve a consistent texture</li>
@@ -143,7 +143,7 @@ export default function BuildingYourDreamHomePage() {
 
           <div className="bg-navy-50 border-l-4 border-navy-900 p-4 my-6">
             <p className="font-bold">Pro Tip:</p>
-            <p>Never compromise on foundation quality. Using high-quality Nyati 42.5R cement for your foundation will ensure the long-term stability of your entire structure with its superior load-bearing capacity and early strength development.</p>
+            <p>Never compromise on foundation quality. Using high-quality Nyati Super 42 cement for your foundation will ensure the long-term stability of your entire structure with its superior load-bearing capacity and early strength development.</p>
           </div>
 
           <h3>Pouring the Foundation</h3>
@@ -163,7 +163,7 @@ export default function BuildingYourDreamHomePage() {
             <li>Create reinforcement cages using steel bars as specified by your structural engineer</li>
             <li>Place the cages at designated points along the foundation</li>
             <li>Build formwork around the reinforcement</li>
-            <li>Use Nyati 42.5R cement at a ratio prescribed by an engineer for columns</li>
+            <li>Use Nyati Super 42 cement at a ratio prescribed by an engineer for columns</li>
             <li>Pour the concrete and vibrate to remove air pockets</li>
             <li>Allow columns to cure for the duration recommended by your structural engineer</li>
           </ul>
@@ -182,7 +182,7 @@ export default function BuildingYourDreamHomePage() {
           <ul>
             <li>Set up formwork and reinforcement for beams</li>
             <li>Connect beam reinforcement to column reinforcement</li>
-            <li>Use Nyati 42.5R cement mixture as advised by an engineer for optimal strength</li>
+            <li>Use Nyati Super 42 cement mixture as advised by an engineer for optimal strength</li>
             <li>Ensure proper curing with regular watering as directed by your construction expert</li>
           </ul>
 
@@ -191,7 +191,7 @@ export default function BuildingYourDreamHomePage() {
           <h3>Bricklaying</h3>
           <p>Quality brickwork requires precision and the right mortar:</p>
           <ul>
-            <li>Use Nyati 32.5N cement for mortar at a ratio advised by a professional mason</li>
+            <li>Use Nyati Max 32 cement for mortar at a ratio advised by a professional mason</li>
             <li>Lay out the first course of bricks to mark wall positions</li>
             <li>Build corners first as guides for wall height and alignment</li>
             <li>Use a string line between corners to ensure straight walls</li>
@@ -200,15 +200,15 @@ export default function BuildingYourDreamHomePage() {
           </ul>
 
           <div className="bg-green-50 border-l-4 border-green-500 p-4 my-6">
-            <p className="font-bold">Why Nyati 32.5N for Mortar?</p>
-            <p>Nyati 32.5N offers superior adhesion that eliminates the need for extra lime in plasters. Its great workability and plasticity makes it perfect for creating smooth, durable mortar joints with excellent bonding properties.</p>
+            <p className="font-bold">Why Nyati Max 32 for Mortar?</p>
+            <p>Nyati Max 32 offers superior adhesion that eliminates the need for extra lime in plasters. Its great workability and plasticity makes it perfect for creating smooth, durable mortar joints with excellent bonding properties.</p>
           </div>
 
           <h3>Creating Openings</h3>
           <p>Plan for doors and windows during wall construction:</p>
           <ul>
             <li>Use temporary supports (lintels) above door and window openings</li>
-            <li>Construct permanent concrete lintels with Nyati 42.5R cement</li>
+            <li>Construct permanent concrete lintels with Nyati Super 42 cement</li>
             <li>Allow lintels to cure fully before removing temporary supports, as advised by your engineer</li>
           </ul>
 
@@ -226,7 +226,7 @@ export default function BuildingYourDreamHomePage() {
           <p>For flat concrete roofs:</p>
           <ul>
             <li>Build formwork and reinforcement for the roof slab</li>
-            <li>Use Nyati 42.5R cement at a ratio prescribed by an engineer for high-grade concrete with superior load-bearing capacity</li>
+            <li>Use Nyati Super 42 cement at a ratio prescribed by an engineer for high-grade concrete with superior load-bearing capacity</li>
             <li>Consider adding waterproofing admixtures to the mix</li>
             <li>Pour the concrete and level carefully</li>
             <li>Cure for the duration recommended by your structural engineer before adding further waterproofing</li>
@@ -234,7 +234,7 @@ export default function BuildingYourDreamHomePage() {
 
           <div className="bg-amber-50 border-l-4 border-amber-500 p-4 my-6">
             <p className="font-bold">Important Note:</p>
-            <p>Proper curing is essential for concrete strength development. Always keep newly poured concrete moist for the duration recommended by your engineer to achieve maximum strength. With Nyati 42.5R, you'll notice faster strength development thanks to its high initial strength properties.</p>
+            <p>Proper curing is essential for concrete strength development. Always keep newly poured concrete moist for the duration recommended by your engineer to achieve maximum strength. With Nyati Super 42, you'll notice faster strength development thanks to its high initial strength properties.</p>
           </div>
 
           <h2>6. Finishing Work</h2>
@@ -242,7 +242,7 @@ export default function BuildingYourDreamHomePage() {
           <h3>Plastering</h3>
           <p>Smooth walls require quality plastering:</p>
           <ul>
-            <li>Mix Nyati 32.5N cement with fine sand at the ratio prescribed by your mason for plastering</li>
+            <li>Mix Nyati Max 32 cement with fine sand at the ratio prescribed by your mason for plastering</li>
             <li>Apply a thin scratch coat first to ensure adhesion</li>
             <li>Follow with a leveling coat at the thickness recommended by your plastering professional</li>
             <li>Finish with a thin final coat for a smooth surface</li>
@@ -261,8 +261,8 @@ export default function BuildingYourDreamHomePage() {
           <h3>Flooring</h3>
           <p>Durable floors start with proper concrete:</p>
           <ul>
-            <li>Create a base layer with Nyati 32.5N cement mixed according to your contractor's specifications</li>
-            <li>For the finish layer, use Nyati 42.5R with a stronger mix as advised by your flooring expert for higher durability</li>
+            <li>Create a base layer with Nyati Max 32 cement mixed according to your contractor's specifications</li>
+            <li>For the finish layer, use Nyati Super 42 with a stronger mix as advised by your flooring expert for higher durability</li>
             <li>Consider adding floor hardeners for high-traffic areas</li>
             <li>Allow the floor to cure fully before applying tiles or other finishes, as recommended by your contractor</li>
           </ul>
@@ -280,7 +280,7 @@ export default function BuildingYourDreamHomePage() {
           <h3>Coastal Regions</h3>
           <p>For homes near the ocean:</p>
           <ul>
-            <li>Use Nyati 42.5R cement for all structural elements to resist salt corrosion</li>
+            <li>Use Nyati Super 42 cement for all structural elements to resist salt corrosion</li>
             <li>Increase concrete cover over reinforcement as specified by your coastal construction expert</li>
             <li>Consider additional waterproofing treatments</li>
           </ul>
@@ -290,7 +290,7 @@ export default function BuildingYourDreamHomePage() {
           <ul>
             <li>Ensure proper roof overhangs to protect walls, as designed by your architect</li>
             <li>Create adequate drainage around the house</li>
-            <li>Use Nyati 42.5R cement for external applications where water resistance is critical</li>
+            <li>Use Nyati Super 42 cement for external applications where water resistance is critical</li>
             <li>Consider raised foundations to prevent flooding, as advised by your engineer</li>
           </ul>
 
@@ -316,7 +316,7 @@ export default function BuildingYourDreamHomePage() {
           <div className="mr-4">
             <Link 
               href="/blog" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -327,7 +327,7 @@ export default function BuildingYourDreamHomePage() {
           <div className="ml-auto">
             <Link 
               href="/products" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               Explore our cement products
               <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -387,14 +387,14 @@ export default function BuildingYourDreamHomePage() {
           <h3>Mchanganyiko wa Zege</h3>
           <p>Kwa msingi imara, mchanganyiko sahihi wa saruji ni muhimu:</p>
           <ul>
-            <li>Tumia saruji ya Nyati 42.5R kwa misingi kwa sababu ya uimara wake wa juu</li>
+            <li>Tumia saruji ya Nyati Super 42 kwa misingi kwa sababu ya uimara wake wa juu</li>
             <li>Changanya kwa uwiano uliopendekezwa na mhandisi wako</li>
             <li>Dumisha uwiano wa maji-saruji kama inavyopendekezwa na wataalamu wa ujenzi</li>
             <li>Koroga vizuri hadi upate mchanganyiko wa aina moja</li>
           </ul>
           <div className="bg-navy-50 border-l-4 border-navy-900 p-4 my-6">
             <p className="font-bold">Dokezo la Kitaalamu:</p>
-            <p>Usikubali ubora wa msingi upungue. Kutumia saruji bora ya Nyati 42.5R kwenye msingi wako kutahakikisha uimara wa muda mrefu wa jengo lako lote kutokana na uwezo wake mkubwa wa kubeba mizigo na kupata nguvu mapema.</p>
+            <p>Usikubali ubora wa msingi upungue. Kutumia saruji bora ya Nyati Super 42 kwenye msingi wako kutahakikisha uimara wa muda mrefu wa jengo lako lote kutokana na uwezo wake mkubwa wa kubeba mizigo na kupata nguvu mapema.</p>
           </div>
           <h3>Kumimina Msingi</h3>
           <p>Kumimina kwa uangalifu kunahakikisha msingi imara:</p>
@@ -411,7 +411,7 @@ export default function BuildingYourDreamHomePage() {
             <li>Tengeneza nguzo za chuma kulingana na maelekezo ya mhandisi</li>
             <li>Weka nguzo kwenye maeneo yaliyopangwa kwenye msingi</li>
             <li>Sanidi fomu za mbao kuzunguka nguzo</li>
-            <li>Tumia saruji ya Nyati 42.5R kwa uwiano uliopendekezwa na mhandisi</li>
+            <li>Tumia saruji ya Nyati Super 42 kwa uwiano uliopendekezwa na mhandisi</li>
             <li>Mimina zege na tumia mtetemeshi kuondoa hewa</li>
             <li>Acha nguzo zikauke kwa muda uliopendekezwa na mhandisi</li>
           </ul>
@@ -428,14 +428,14 @@ export default function BuildingYourDreamHomePage() {
           <ul>
             <li>Sanidi fomu na chuma kwa boriti</li>
             <li>Unganisha chuma cha boriti na cha nguzo</li>
-            <li>Tumia mchanganyiko wa saruji ya Nyati 42.5R kama inavyoshauriwa na mhandisi</li>
+            <li>Tumia mchanganyiko wa saruji ya Nyati Super 42 kama inavyoshauriwa na mhandisi</li>
             <li>Dumisha unyevu wa boriti kwa kumwagilia mara kwa mara kama inavyoshauriwa na mtaalamu</li>
           </ul>
           <h2>4. Ujenzi wa Kuta</h2>
           <h3>Ujenzi wa Matofali</h3>
           <p>Kazi bora ya matofali inahitaji usahihi na mota bora:</p>
           <ul>
-            <li>Tumia saruji ya Nyati 32.5N kwa mota kwa uwiano uliopendekezwa na fundi</li>
+            <li>Tumia saruji ya Nyati Max 32 kwa mota kwa uwiano uliopendekezwa na fundi</li>
             <li>Weka safu ya kwanza ya matofali kuonyesha nafasi ya kuta</li>
             <li>Jenga pembe kwanza kama mwongozo wa urefu na usawa wa kuta</li>
             <li>Tumia kamba kati ya pembe ili kuhakikisha kuta ni nyoofu</li>
@@ -443,14 +443,14 @@ export default function BuildingYourDreamHomePage() {
             <li>Kagua usawa wa wima mara kwa mara</li>
           </ul>
           <div className="bg-green-50 border-l-4 border-green-500 p-4 my-6">
-            <p className="font-bold">Kwa Nini Nyati 32.5N kwa Mota?</p>
-            <p>Nyati 32.5N ina uwezo bora wa kushikamana unaoondoa haja ya chokaa cha ziada kwenye plasta. Urahisi wake wa kufanya kazi na plastiki hufanya iwe bora kwa kuunda viungio vya mota vyenye uimara na mshikamano mzuri.</p>
+            <p className="font-bold">Kwa Nini Nyati Max 32 kwa Mota?</p>
+            <p>Nyati Max 32 ina uwezo bora wa kushikamana unaoondoa haja ya chokaa cha ziada kwenye plasta. Urahisi wake wa kufanya kazi na plastiki hufanya iwe bora kwa kuunda viungio vya mota vyenye uimara na mshikamano mzuri.</p>
           </div>
           <h3>Kuunda Nafasi za Milango na Madirisha</h3>
           <p>Panga milango na madirisha wakati wa ujenzi wa kuta:</p>
           <ul>
             <li>Tumia nguzo za muda juu ya nafasi za milango na madirisha</li>
-            <li>Tengeneza nguzo za kudumu za zege kwa saruji ya Nyati 42.5R</li>
+            <li>Tengeneza nguzo za kudumu za zege kwa saruji ya Nyati Super 42</li>
             <li>Acha nguzo zikauke kikamilifu kabla ya kuondoa nguzo za muda, kama inavyoshauriwa na mhandisi</li>
           </ul>
           <h2>5. Ujenzi wa Paa</h2>
@@ -465,20 +465,20 @@ export default function BuildingYourDreamHomePage() {
           <p>Kwa paa tambarare za zege:</p>
           <ul>
             <li>Sanidi fomu na chuma kwa sakafu ya paa</li>
-            <li>Tumia saruji ya Nyati 42.5R kwa uwiano uliopendekezwa na mhandisi kwa uimara wa juu</li>
+            <li>Tumia saruji ya Nyati Super 42 kwa uwiano uliopendekezwa na mhandisi kwa uimara wa juu</li>
             <li>Fikiria kuongeza viongezwa vya kuzuia maji</li>
             <li>Mimina zege na usawazishe vizuri</li>
             <li>Acha sakafu ikauke kwa muda uliopendekezwa kabla ya kuongeza kinga zaidi ya maji</li>
           </ul>
           <div className="bg-amber-50 border-l-4 border-amber-500 p-4 my-6">
             <p className="font-bold">Angalizo Muhimu:</p>
-            <p>Kutibu zege ni muhimu kwa ukuaji wa nguvu. Daima hakikisha zege jipya linadumishwa na unyevu kwa muda uliopendekezwa ili kupata uimara wa juu. Ukiwa na Nyati 42.5R, utaona ukuaji wa nguvu wa haraka kutokana na sifa zake za nguvu za awali.</p>
+            <p>Kutibu zege ni muhimu kwa ukuaji wa nguvu. Daima hakikisha zege jipya linadumishwa na unyevu kwa muda uliopendekezwa ili kupata uimara wa juu. Ukiwa na Nyati Super 42, utaona ukuaji wa nguvu wa haraka kutokana na sifa zake za nguvu za awali.</p>
           </div>
           <h2>6. Kazi za Kumalizia</h2>
           <h3>Upakaji wa Plasta</h3>
           <p>Kuta laini zinahitaji upakaji wa plasta bora:</p>
           <ul>
-            <li>Changanya saruji ya Nyati 32.5N na mchanga laini kwa uwiano uliopendekezwa na fundi</li>
+            <li>Changanya saruji ya Nyati Max 32 na mchanga laini kwa uwiano uliopendekezwa na fundi</li>
             <li>Paka safu nyembamba ya mwanzo ili kuhakikisha mshikamano</li>
             <li>Endelea na safu ya kusawazisha kwa unene uliopendekezwa na fundi</li>
             <li>Malizia kwa safu nyembamba kwa uso laini</li>
@@ -495,8 +495,8 @@ export default function BuildingYourDreamHomePage() {
           <h3>Sakafu</h3>
           <p>Sakafu imara huanza na zege bora:</p>
           <ul>
-            <li>Tengeneza safu ya msingi kwa saruji ya Nyati 32.5N iliyochanganywa kulingana na maelekezo ya mkandarasi</li>
-            <li>Kwa safu ya juu, tumia Nyati 42.5R kwa mchanganyiko wenye nguvu zaidi kama inavyoshauriwa na mtaalamu wa sakafu</li>
+            <li>Tengeneza safu ya msingi kwa saruji ya Nyati Max 32 iliyochanganywa kulingana na maelekezo ya mkandarasi</li>
+            <li>Kwa safu ya juu, tumia Nyati Super 42 kwa mchanganyiko wenye nguvu zaidi kama inavyoshauriwa na mtaalamu wa sakafu</li>
             <li>Fikiria kuongeza viongezwa vya kuimarisha sakafu kwa maeneo yenye msongamano mkubwa</li>
             <li>Acha sakafu ikauke kikamilifu kabla ya kuweka vigae au kumalizia nyingine, kama inavyoshauriwa na mkandarasi</li>
           </ul>
@@ -511,7 +511,7 @@ export default function BuildingYourDreamHomePage() {
           <h3>Mikoa ya Pwani</h3>
           <p>Kwa nyumba karibu na bahari:</p>
           <ul>
-            <li>Tumia saruji ya Nyati 42.5R kwa vipengele vyote vya muundo ili kuzuia kutu ya chumvi</li>
+            <li>Tumia saruji ya Nyati Super 42 kwa vipengele vyote vya muundo ili kuzuia kutu ya chumvi</li>
             <li>Ongeza unene wa zege juu ya chuma kama inavyoshauriwa na mtaalamu wa ujenzi wa pwani</li>
             <li>Fikiria kuongeza tiba za ziada za kuzuia maji</li>
           </ul>
@@ -520,7 +520,7 @@ export default function BuildingYourDreamHomePage() {
           <ul>
             <li>Hakikisha paa lina upinde wa kutosha kulinda kuta, kama ilivyobuniwa na mbunifu</li>
             <li>Tengeneza mifereji bora ya maji kuzunguka nyumba</li>
-            <li>Tumia saruji ya Nyati 42.5R kwa matumizi ya nje ambapo upinzani wa maji ni muhimu</li>
+            <li>Tumia saruji ya Nyati Super 42 kwa matumizi ya nje ambapo upinzani wa maji ni muhimu</li>
             <li>Fikiria msingi ulioinuliwa kuzuia mafuriko, kama inavyoshauriwa na mhandisi</li>
           </ul>
           <h2>8. Vidokezo vya Matunzo kwa Kudumu</h2>
@@ -541,7 +541,7 @@ export default function BuildingYourDreamHomePage() {
           <div className="mr-4">
             <Link 
               href="/blog" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -552,7 +552,7 @@ export default function BuildingYourDreamHomePage() {
           <div className="ml-auto">
             <Link 
               href="/products" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               Chunguza bidhaa zetu za saruji
               <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

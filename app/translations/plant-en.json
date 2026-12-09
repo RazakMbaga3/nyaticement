@@ -35,12 +35,12 @@
         }
       ]
     },
-    "introduction": "Our integrated cement manufacturing unit, spread in an area of over 100 hectares, is the most modern, fully automated and energy-efficient plant of its kind in East Africa. The Plant, with a capacity of 1,000,000 Tons per annum, is located at Kimbiji village in Kigamboni District; just 45 km south of Dar es Salaam's central business district.",
+    "introduction": "Our integrated cement manufacturing unit, spread over more than 100 hectares, is the most modern, fully automated and energy-efficient plant of its kind in East Africa. The Plant, with a capacity of 1,000,000 Tons per annum, is located at Kimbiji village in Kigamboni District, just 45 km south of Dar es Salaam's central business district.",
     "features": [
       {
         "image": "/images/aboutus/the_plant-1.png",
         "title": "10 MW Captive Power Plant",
-        "description": "Tanzania's first cement plant to have captive power plant, ensuring uninterrupted production with consistent quality and enhanced equipment efficiency."
+        "description": "Tanzania's first cement plant to have a captive power plant, ensuring uninterrupted production with consistent quality and enhanced equipment efficiency."
       },
       {
         "image": "/images/aboutus/the_plant-2.png",
@@ -55,17 +55,17 @@
       {
         "image": "/images/aboutus/the_plant-4.png",
         "title": "Vertical Roller Mill",
-        "description": "Tanzania's First cement plant with vertical roller mill for higher energy efficiency."
+        "description": "Tanzania's first cement plant with a vertical roller mill for higher energy efficiency."
       },
       {
         "image": "/images/aboutus/the_plant-5.png",
         "title": "Clinker Storage",
-        "description": "A closed clinker storage yard for storing 30,000 MT clinker."
+        "description": "A closed clinker storage yard with capacity for 30,000 MT of clinker."
       },
       {
         "image": "/images/aboutus/the_plant-6.png",
         "title": "Stacker and Reclaimer",
-        "description": "Equipped with Stacker and Reclaimer for a homogenised feed to the raw mill."
+        "description": "Equipped with a stacker and reclaimer for a homogenised feed to the raw mill."
       }
     ]
   }

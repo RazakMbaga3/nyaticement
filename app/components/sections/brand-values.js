@@ -23,14 +23,14 @@ const values = [
     num: '03',
     title: 'Trust',
     description:
-      'We are the trustees of the trust reposed on us by our stakeholders, guiding our actions and decisions at every level.',
+      'We are the trustees of the trust reposed in us by our stakeholders, guiding our actions and decisions at every level.',
     accent: '#F49545',
   },
   {
     num: '04',
     title: 'Cooperative Effort',
     description:
-      'We recognize that our society and surrounding communities are important stakeholders, making us responsible to practice good corporate citizenship.',
+      'We recognize that our society and surrounding communities are important stakeholders, making us responsible for practising good corporate citizenship.',
     accent: '#F49545',
   },
 ]
@@ -65,7 +65,7 @@ export default function BrandValues() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <span className="block w-8 h-px bg-nyati-orange" />
-              <span className="text-nyati-navy text-xs font-bold tracking-[0.22em] uppercase">Our Foundation</span>
+              <span className="text-nyati-orange text-xs font-bold tracking-[0.22em] uppercase">Our Foundation</span>
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight">
               Core Values that

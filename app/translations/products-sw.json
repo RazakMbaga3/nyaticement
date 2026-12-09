@@ -7,7 +7,7 @@
       },
       "title": "Bidhaa za",
       "highlight": "Saruji Bora",
-      "description": "Gundua bidhaa zetu za saruji zenye ubora wa hali ya juu zilizotengezwa kwa ajili ya ubora katika kila mradi wa ujenzi."
+      "description": "Gundua bidhaa zetu za saruji zenye ubora wa hali ya juu zilizotengenezwa kwa ajili ya ubora katika kila mradi wa ujenzi."
     },
     "intro": {
       "text": "Bidhaa zetu za saruji bora zimeundwa kukidhi mahitaji mbalimbali ya ujenzi, kuanzia miradi ya kawaida ya ujenzi hadi matumizi maalum ya kihandisi."
@@ -18,7 +18,7 @@
     },
     "applications": {
       "title": "Matumizi Mbalimbali",
-      "description": "Kuanzia miradi midogo ya makazi hadi miundombinu mikubwa, Saruji ya Nyati inatoa matokeo ya kipekee katika matumizi mbalimbali."
+      "description": "Kuanzia miradi midogo ya makazi hadi miundombinu mikubwa, Nyati Cement inatoa matokeo ya kipekee katika matumizi mbalimbali."
     },
     "packaging": {
       "title": "Chaguo za Ufungaji",
@@ -30,88 +30,92 @@
         },
         {
           "title": "Mifuko Mikubwa ya Tani 1.5",
-          "description": "Suluhisho lenye ufanisi kwa miradi ya kati hadi kubwa, kupunguza muda wa kushughulika na taka za ufungashaji wakati wa kuongeza uzalishaji."
+          "description": "Suluhisho lenye ufanisi kwa miradi ya kati hadi mikubwa, linalopunguza muda wa kushughulikia mizigo na taka za ufungashaji huku likiongeza tija."
         },
         {
-          "title": "Magari ya Kusafirisha Saraji kwa Wingi",
-          "description": "Inafaa kwa miradi kubwa, ikitoa ufanisi wa hali ya juu na usafirishaji wa moja kwa moja kwa silos, kuondoa kabisa ufungashaji."
+          "title": "Magari ya Kusafirisha Saruji kwa Wingi",
+          "description": "Inafaa kwa miradi mikubwa, ikitoa ufanisi wa hali ya juu na usafirishaji wa moja kwa moja hadi kwenye silo, bila kuhitaji ufungashaji kabisa."
         }
       ]
     },
     "cta": {
-      "title": "Upo Tayari Kujenga kwa Ubora Zaidi?",
-      "description": "Wasiliana nasi leo kujadili jinsi bidhaa za Saruji ya Nyati zinaweza kukidhi mahitaji yako maalum ya ujenzi.",
+      "title": "Upo Tayari Kujenga na Nyati?",
+      "description": "Wasiliana nasi leo kujadili jinsi bidhaa za Nyati Cement zinavyoweza kukidhi mahitaji yako maalum ya ujenzi.",
       "button": "Wasiliana Nasi"
     },
     "products": [
       {
         "title": "Nyati Super 42 (CEM II A-L 42.5R)",
-        "description": "Imeundwa kwa miradi inayohitaji kuongezeka kwa uimara kwa haraka na udumishaji wa muda mrefu. Inafaa kwa kutengeneza matofali, zege lililotengezwa awali, zege lililokaza, na zege la daraja la juu kwa miundo ya nguvu kubwa kama madaraja na mabwawa.",
+        "subtitle": "Saruji ya Portland Chokaa, Daraja 42.5R",
+        "description": "Imeundwa kwa miradi inayohitaji kuongezeka kwa uimara kwa haraka na udumishaji wa muda mrefu. Inafaa kwa kutengeneza matofali, zege lililotengenezwa awali, zege lililokaza, na zege la daraja la juu kwa miundo ya nguvu kubwa kama madaraja na mabwawa.",
         "features": [
           "Nguvu ya Awali ya Juu",
-          "Nguvu ya Juu ya Mwisho ya Shinikizo",
+          "Nguvu ya Juu ya Mwisho ya Kubana",
           "Uimara wa Juu",
-          "Fineness Bora",
+          "Ulaini Bora",
           "Nguvu ya Juu ya Kiufundi"
         ],
         "applications": [
           "Matofali ya Ubora",
           "Zege la Daraja la Juu",
           "Miundo ya Zege Iliyoimarishwa",
-          "Miundo ya maji",
+          "Miundo ya Maji",
           "Zege Tayari (RMC)"
         ]
       },
       {
         "title": "Nyati Duramax 42 (CEM II B-M 42.5N)",
-        "description": "Saruji yenye utendaji wa hali ya juu kwa miundo imara na yenye kudumu. Inatoa urahisi wa kufanyiakazi na nguvu ya shinikizo, inaifanya kuwa bora kwa miradi ya kawaida ya ujenzi.",
+        "subtitle": "Saruji ya Portland Mchanganyiko, Daraja 42.5N",
+        "description": "Saruji yenye utendaji wa hali ya juu kwa miundo imara na yenye kudumu. Inatoa urahisi wa kufanyia kazi na nguvu ya kubana, hivyo kuifanya kuwa bora kwa miradi ya kawaida ya ujenzi.",
         "features": [
           "Uzalishaji wa Joto la Chini",
           "Nguvu ya Kawaida ya Awali",
-          "Urahisi wa Kufanyiakazi",
-          "Nguvu ya Juu ya Mwisho ya Shinikizo"
+          "Urahisi wa Kufanyia Kazi",
+          "Nguvu ya Juu ya Mwisho ya Kubana"
         ],
         "applications": [
           "Zege Imara Yenye Kudumu",
           "Mchanganyiko Maalum wa Eneo",
-          "Miundo ya maji",
+          "Miundo ya Maji",
           "Zege Lenye Nguvu Kubwa",
           "Zege Tayari (RMC)"
         ]
       },
       {
         "title": "Nyati Premium OPC (CEM I OPC 42.5N)",
-        "description": "Saruji bora inayojulikana kwa nguvu isiyolinganishwa, udumishaji, na utendaji wa kipekee. Chaguo bora kwa miundo muhimu na miradi kubwa kama majengo marefu, madaraja, na mabwawa.",
+        "subtitle": "Saruji ya Kawaida ya Portland (OPC)",
+        "description": "Saruji bora inayojulikana kwa nguvu ya juu, udumishaji, na utendaji wa kipekee. Chaguo bora kwa miundo muhimu na miradi mikubwa kama majengo marefu, madaraja, na mabwawa.",
         "features": [
           "Nguvu ya Awali ya Juu",
-          "Nguvu ya Juu ya Mwisho ya Shinikizo",
-          "Urahisi wa Kufanyiakazi na Mtiririko"
+          "Nguvu ya Juu ya Mwisho ya Kubana",
+          "Urahisi wa Kufanyia Kazi na Mtiririko"
         ],
         "applications": [
-          "Maajabu ya Kutengeneza Awali",
-          "Bora kwa Zege Lililoimarishwa",
+          "Vipengele vya Zege vya Kutengenezwa Awali",
+          "Zege Lililoimarishwa",
           "Zege la Daraja la Juu",
           "Ujenzi Maalum",
-          "Miundo ya Tayari-Mix",
-          "Miradi Kubwa"
+          "Zege Tayari (RMC)",
+          "Miradi Mikubwa"
         ]
       },
       {
         "title": "Nyati Max 32 (CEM II B-L 32.5N)",
-        "description": "Saruji ya kuaminika, ya matumizi ya kawaida kwa ujenzi wa kila siku. Inafaa kwa misingi, kuweka matofali, ujenzi wa mawe, na uimarishaji wa barabara, inatoa nguvu thabiti, urahisi wa kufanyiakazi, na matokeo ya kudumu.",
+        "subtitle": "Saruji ya Portland Chokaa, Daraja 32.5N",
+        "description": "Saruji ya kuaminika, ya matumizi ya kawaida kwa ujenzi wa kila siku. Inafaa kwa misingi, kuweka matofali, ujenzi wa mawe, na uimarishaji wa barabara, inatoa nguvu thabiti, urahisi wa kufanyia kazi, na matokeo ya kudumu.",
         "features": [
           "Kuweka kwa Kawaida",
-          "Urahisi wa Kufanyiakazi",
+          "Urahisi wa Kufanyia Kazi",
           "Uimara wa Juu",
-          "Fineness Bora",
+          "Ulaini Bora",
           "Ubora wa Juu wa Kushikamana"
         ],
         "applications": [
           "Uimarishaji wa Barabara",
           "Mota na Ujenzi kwa Matofali",
-          "lipu na sakafu",
+          "Lipu na Sakafu",
           "Kutengeneza Matofali kwa Gharama Nafuu",
-          "Kazi za jumla za uhandisi wa kiraia"
+          "Kazi za Jumla za Uhandisi wa Kiraia"
         ]
       }
     ],
@@ -120,10 +124,10 @@
         "title": "Utendaji Bora"
       },
       {
-        "title": "Urahisi wa Kufanyiakazi"
+        "title": "Urahisi wa Kufanyia Kazi"
       },
       {
-        "title": "Nguvu ya Juu ya Mwisho ya Shinikizo"
+        "title": "Nguvu ya Juu ya Mwisho ya Kubana"
       },
       {
         "title": "Nguvu ya Juu ya Kiufundi"
@@ -135,19 +139,19 @@
     "applicationItems": [
       {
         "title": "Matofali ya Ubora wa Juu",
-        "description": "Saruji ya Nyati inawawezesha watengenezaji wa matofali kuunda matofali ya ubora wa juu, mawe ya barabarani, na nguzo za zege zenye nguvu na uimara wa kipekee, zinazofaa kwa miradi ya makazi na ya kibiashara."
+        "description": "Nyati Cement inawawezesha watengenezaji wa matofali kuunda matofali ya ubora wa juu, mawe ya barabarani, na nguzo za zege zenye nguvu na uimara wa kipekee, zinazofaa kwa miradi ya makazi na ya kibiashara."
       },
       {
         "title": "Mchanganyiko Maalum wa Eneo",
-        "description": "Saruji ya Nyati inaunganishwa na vipanua saruji kama Fly Ash na Silica, kuruhusu mchanganyiko wa zege uliotengenezwa kulingana na mahitaji maalum ya mradi."
+        "description": "Nyati Cement inaunganishwa na vipanua saruji kama Fly Ash na Silica, kuruhusu mchanganyiko wa zege uliotengenezwa kulingana na mahitaji maalum ya mradi."
       },
       {
         "title": "Zege la Daraja la Juu",
-        "description": "Inatoa uwezo wa kipekee wa kubeba uzito na udumishaji wa muda mrefu kwa miradi kubwa ya ujenzi, kuanzia majengo marefu hadi miundombinu."
+        "description": "Inatoa uwezo wa kipekee wa kubeba uzito na udumishaji wa muda mrefu kwa miradi mikubwa ya ujenzi, kuanzia majengo marefu hadi miundombinu."
       },
       {
         "title": "Zege Tayari",
-        "description": "Saruji ya Nyati inafaa kwa viwanda vya Zege Tayari, ikihakikisha utengenezaji thabiti wa daraja mbalimbali za zege kukidhi mahitaji mbalimbali ya wateja."
+        "description": "Nyati Cement inafaa kwa viwanda vya Zege Tayari, ikihakikisha utengenezaji thabiti wa daraja mbalimbali za zege kukidhi mahitaji mbalimbali ya wateja."
       },
       {
         "title": "Miundo ya Maji",
@@ -159,11 +163,11 @@
       },
       {
         "title": "Mota na Ujenzi wa Mawe",
-        "description": "Hujenga viungo imara na za kuaminika katika matumizi ya mota na ujenzi wa mawe kwa muunganisho thabiti na wa kudumu katika miradi ya makazi na ya kibiashara."
+        "description": "Hujenga viungo imara na vya kuaminika katika matumizi ya mota na ujenzi wa mawe kwa muunganisho thabiti na wa kudumu katika miradi ya makazi na ya kibiashara."
       },
       {
         "title": "Ujenzi wa Kawaida",
-        "description": "Suluhisho kamili kwa kuta, sakafu, misingi, na miradi ya kawaida ya ujenzi yenye nguvu, uimara, na urahisi wa kufanyiakazi."
+        "description": "Suluhisho kamili kwa kuta, sakafu, misingi, na miradi ya kawaida ya ujenzi yenye nguvu, uimara, na urahisi wa kufanyia kazi."
       }
     ],
     "learnMore": "Jifunze Zaidi"

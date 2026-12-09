@@ -73,7 +73,7 @@ export default function TanzaniaInfrastructureBoomPage() {
 
           <div className="my-6 rounded-sm overflow-hidden relative aspect-w-16 aspect-h-9">
             <Image
-              src="/images/blog/bridge.jpg"
+              src="/images/blog/Bridge.jpg"
               alt="Tanzania's modern infrastructure development"
               width={1200}
               height={675}
@@ -101,19 +101,19 @@ export default function TanzaniaInfrastructureBoomPage() {
             <h3 className="text-xl font-bold text-nyati-navy mb-3">Infrastructure Development in Tanzania</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Major</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Major</div>
                 <div className="text-sm text-nyati-dark-grey">Infrastructure investments</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Multiple</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Multiple</div>
                 <div className="text-sm text-nyati-dark-grey">Large-scale projects</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Thousands</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Thousands</div>
                 <div className="text-sm text-nyati-dark-grey">Jobs created</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Significant</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Significant</div>
                 <div className="text-sm text-nyati-dark-grey">Cement demand</div>
               </div>
             </div>
@@ -236,14 +236,14 @@ export default function TanzaniaInfrastructureBoomPage() {
           <div className="bg-white p-6 rounded-sm shadow-sm my-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <h4 className="font-bold text-nyati-navy mb-2">Strength Development</h4>
+                <h3 className="text-lg font-bold text-nyati-navy mb-2">Strength Development</h3>
                 <p className="text-nyati-dark-grey">
                   Infrastructure projects typically require cement that delivers both early strength for efficient construction processes and high ultimate strength for long-term structural performance. Different infrastructure applications may have specific strength requirements based on their intended use and expected loads.
                 </p>
               </div>
               
               <div>
-                <h4 className="font-bold text-nyati-navy mb-2">Durability Factors</h4>
+                <h3 className="text-lg font-bold text-nyati-navy mb-2">Durability Factors</h3>
                 <p className="text-nyati-dark-grey mb-3">
                   Key durability considerations include:
                 </p>
@@ -269,7 +269,7 @@ export default function TanzaniaInfrastructureBoomPage() {
                 </p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>
-                    <strong>Nyati Duramx 42:</strong> High-performance cement with high ultimate strength (42.5 MPa), ideal for high grade concrete and applications requiring superior durability
+                    <strong>Nyati Duramax 42:</strong> High-performance cement with high ultimate strength (42.5 MPa), ideal for high grade concrete and applications requiring superior durability
                   </li>
                   <li>
                     <strong>Nyati Premium OPC:</strong> Premium cement with rapid high early strength ensuring long-lasting results for critical projects.
@@ -374,7 +374,7 @@ export default function TanzaniaInfrastructureBoomPage() {
 
           <div className="my-6 rounded-sm overflow-hidden relative aspect-w-16 aspect-h-9">
             <Image
-              src="/images/blog/bridge.jpg"
+              src="/images/blog/Bridge.jpg"
               alt="Maendeleo ya kisasa ya miundombinu Tanzania"
               width={1200}
               height={675}
@@ -402,19 +402,19 @@ export default function TanzaniaInfrastructureBoomPage() {
             <h3 className="text-xl font-bold text-nyati-navy mb-3">Maendeleo ya Miundombinu Tanzania</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Mikubwa</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Mikubwa</div>
                 <div className="text-sm text-nyati-dark-grey">Uwekezaji wa miundombinu</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Mingi</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Mingi</div>
                 <div className="text-sm text-nyati-dark-grey">Miradi mikubwa</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Maelfu</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Maelfu</div>
                 <div className="text-sm text-nyati-dark-grey">Ajira zilizotengenezwa</div>
               </div>
               <div className="text-center bg-white p-4 rounded-sm shadow-sm">
-                <div className="text-base font-bold text-nyati-orange mb-1">Muhimu</div>
+                <div className="text-base font-bold text-nyati-orange-dark mb-1">Muhimu</div>
                 <div className="text-sm text-nyati-dark-grey">Mahitaji ya saruji</div>
               </div>
             </div>
@@ -515,7 +515,7 @@ export default function TanzaniaInfrastructureBoomPage() {
               </div>
               <h3 className="text-lg font-bold text-nyati-navy mb-3">Usalama na Utegemezi</h3>
               <p className="text-nyati-dark-grey">
-                Saruji ya ubora wa juu hutoa nguvu, udhabiti, na upinzani dhidi ya hali za mazingira unaohitajika kuhakikisha usalama wa miundombinu. Hii ni muhimu hasa kwa miundo inayopaswa kustahimili mazingira magumu.
+                Saruji ya ubora wa juu hutoa nguvu, uimara, na upinzani dhidi ya hali za mazingira unaohitajika kuhakikisha usalama wa miundombinu. Hii ni muhimu hasa kwa miundo inayopaswa kustahimili mazingira magumu.
               </p>
             </div>
             
@@ -537,16 +537,16 @@ export default function TanzaniaInfrastructureBoomPage() {
           <div className="bg-white p-6 rounded-sm shadow-sm my-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <h4 className="font-bold text-nyati-navy mb-2">Ukuaji wa Nguvu</h4>
+                <h3 className="text-lg font-bold text-nyati-navy mb-2">Ukuaji wa Nguvu</h3>
                 <p className="text-nyati-dark-grey">
                   Miradi ya miundombinu kwa kawaida inahitaji saruji inayotoa nguvu ya mapema kwa mchakato wa ujenzi unaofaa na nguvu ya juu ya mwisho kwa utendaji wa muundo wa muda mrefu. Matumizi tofauti ya miundombinu yanaweza kuwa na mahitaji maalum ya nguvu kulingana na matumizi yaliyokusudiwa na mizigo inayotarajiwa.
                 </p>
               </div>
               
               <div>
-                <h4 className="font-bold text-nyati-navy mb-2">Sababu za Udhabiti</h4>
+                <h3 className="text-lg font-bold text-nyati-navy mb-2">Sababu za Uimara</h3>
                 <p className="text-nyati-dark-grey mb-3">
-                  Masuala muhimu ya udhabiti ni pamoja na:
+                  Masuala muhimu ya uimara ni pamoja na:
                 </p>
                 <ul className="list-disc pl-6 text-sm space-y-1">
                   <li>Upinzani dhidi ya maji na kemikali</li>
@@ -570,7 +570,7 @@ export default function TanzaniaInfrastructureBoomPage() {
                 </p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>
-                    <strong>Nyati Duramx 42:</strong> Saruji ya utendaji wa juu yenye nguvu ya juu ya mwisho (42.5 MPa), inafaa kwa zege la daraja la juu na matumizi yanayohitaji udhabiti bora
+                    <strong>Nyati Duramax 42:</strong> Saruji ya utendaji wa juu yenye nguvu ya juu ya mwisho (42.5 MPa), inafaa kwa zege la daraja la juu na matumizi yanayohitaji uimara bora
                   </li>
                   <li>
                     <strong>Nyati Premium OPC:</strong> Saruji bora yenye nguvu ya juu ya mapema inayohakikisha matokeo ya kudumu kwa miradi muhimu.

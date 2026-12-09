@@ -1,0 +1,101 @@
+{
+  "statsStrip": {
+    "grades": { "label": "Cement Grades", "sub": "For every build" },
+    "capacity": { "label": "Production Capacity", "sub": "Consistent daily output", "suffix": "T/day" },
+    "dealers": { "label": "Dealers Nationwide", "sub": "Across all regions" },
+    "years": { "label": "Years of Excellence", "sub": "Trusted by builders" }
+  },
+  "ctaBanner": {
+    "eyebrow": "Start Building",
+    "titleLead": "Ready to Build",
+    "titleAccent": "Stronger?",
+    "body": "Contact our team to find a Nyati Cement dealer near you, or request a bulk supply quote for your next project — big or small.",
+    "findDealer": "Find a Dealer",
+    "downloadBrochure": "Download Brochure",
+    "quickLinksLabel": "Quick links",
+    "links": {
+      "products": "Products",
+      "quality": "Quality",
+      "distribution": "Distribution",
+      "contact": "Contact"
+    }
+  },
+  "gradeFinder": {
+    "eyebrow": "Find Your Grade",
+    "heading": "What are you building?",
+    "intro": "Tell us your project type and we'll point you to the Nyati Cement grade built for it.",
+    "recommended": "Recommended Grade",
+    "viewSpec": "View Spec Sheet",
+    "alsoWorks": "Also works well:",
+    "types": {
+      "masonry": {
+        "label": "Masonry & Blockwork",
+        "reason": "Economical, reliable strength for mortars, plastering, and general block-making."
+      },
+      "foundation": {
+        "label": "Foundations & Roadwork",
+        "reason": "Consistent strength and workability for road stabilization and general civil works."
+      },
+      "readymix": {
+        "label": "Ready-Mix Concrete Plant",
+        "reason": "Balanced performance and low heat generation, built for custom on-site and RMC mixes."
+      },
+      "precast": {
+        "label": "Precast & Reinforced Concrete",
+        "reason": "High early strength for fast-turnaround precast units and reinforced structures."
+      },
+      "largescale": {
+        "label": "High-Rise, Bridges & Dams",
+        "reason": "Superior strength and flowability for large-scale, structurally demanding projects."
+      }
+    }
+  },
+  "navBlurbs": {
+    "about": "Our story & leadership",
+    "plant": "Production & capacity",
+    "certifications": "ISO & TBS standards",
+    "csr": "Community impact",
+    "codeOfConduct": "How we do business",
+    "brochure": "Download company profile",
+    "super42": "42.5R — fast early strength",
+    "duramax42": "42.5N — balanced & versatile",
+    "opc": "CEM I — specialized strength",
+    "max32": "32.5N — economical masonry"
+  },
+  "newsCsr": {
+    "allInitiatives": "All Initiatives",
+    "readMore": "Read More",
+    "emptyTitle": "No initiatives found",
+    "emptyBody": "Try adjusting your search or selecting a different category.",
+    "impactTitle": "Our Impact",
+    "impact": {
+      "schools": "Schools Supported",
+      "community": "Community Members Impacted",
+      "blood": "Blood Donations",
+      "trees": "Trees Planted"
+    },
+    "getInvolvedTitle": "Get Involved",
+    "partnerTitle": "Partner With Us",
+    "partnerBody": "At Lake Cement, we believe that meaningful social impact requires collaboration. We welcome partnerships with organizations and individuals who share our commitment to sustainable development and community empowerment.",
+    "partners": {
+      "community": {
+        "title": "Community Organizations",
+        "body": "Partner with us on local development initiatives and outreach programs."
+      },
+      "education": {
+        "title": "Educational Institutions",
+        "body": "Collaborate on skills development and educational support programs."
+      },
+      "government": {
+        "title": "Government Agencies",
+        "body": "Work together on public infrastructure and service delivery initiatives."
+      }
+    },
+    "contactTitle": "Contact Us",
+    "contactBody": "Interested in learning more about our CSR initiatives or discussing potential partnerships? Reach out to our Corporate Social Responsibility team:",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address",
+    "address": "Lake Cement Ltd, Plot 1, Industrial Area, Kimbiji, Kigamboni, Dar es Salaam, Tanzania"
+  }
+}

@@ -2,6 +2,7 @@ const newsArticles = [
  {
       id: 1,
       title: "Dar es Salaam Regional Commissioner Visits Lake Cement on Workers' Day",
+      seoTitle: "Regional Commissioner Visits Lake Cement",
       title_sw: "Mkuu wa Mkoa wa Dar es Salaam Azuru Lake Cement kwenye Siku ya Wafanyakazi",
       excerpt: "The Dar es Salaam Regional Commissioner, Hon. Chalamila, has announced upcoming inspections of workplaces, including factories, to assess employee relations and working conditions. Lake Cement welcomed this initiative as part of our commitment to maintaining excellent labor standards.",
       excerpt_sw: "Mkuu wa Mkoa wa Dar es Salaam, Mhe. Chalamila, ametangaza ukaguzi wa sehemu za kazi, ikiwemo viwanda, kuchunguza uhusiano wa wafanyakazi na mazingira ya kazi. Lake Cement imekaribisha mpango huu kama sehemu ya dhamira yetu ya kudumisha viwango bora vya kazi.",
@@ -52,11 +53,12 @@ const newsArticles = [
     },    {
       id: 2,
       title: "RC Chalamila Conducts Tour of Kigamboni District",
+      seoTitle: "RC Chalamila Tours Kigamboni District",
       title_sw: "RC Chalamila Afanya Ziara ya Wilaya ya Kigamboni",
       excerpt: "Dar es Salaam Regional Commissioner Albert Chalamila conducted an extensive tour of Kigamboni District to inspect various development projects and engage with community members. During his visit, he emphasized the government's commitment to infrastructure development and public service improvement.",
       excerpt_sw: "Mkuu wa Mkoa wa Dar es Salaam Albert Chalamila amefanya ziara kubwa katika Wilaya ya Kigamboni kukagua miradi mbalimbali ya maendeleo na kuwasiliana na wanajamii. Wakati wa ziara yake, alisisitizia kujitolea kwa serikali katika maendeleo ya miundombinu na uboreshaji wa huduma za umma.",
       fullContent: {
-        intro: "Dar es Salaam Regional Commissioner Hon. Albert Chalamila recently completed a comprehensive inspection tour of Kigamboni District, focusing on critical infrastructure projects that are transforming the rapidly developing area. The tour included visit to Nyati Cement Factory as great contributor to the area's development agenda.",
+        intro: "Dar es Salaam Regional Commissioner Hon. Albert Chalamila recently completed a comprehensive inspection tour of Kigamboni District, focusing on critical infrastructure projects that are transforming the rapidly developing area. The tour included a visit to Lake Cement's Nyati Cement plant, a major contributor to the area's development agenda.",
         intro_sw: "Mkuu wa Mkoa wa Dar es Salaam Mhe. Albert Chalamila hivi karibuni amekamilisha ziara ya ukaguzi wa kina ya Wilaya ya Kigamboni, akizingatia miradi muhimu ya miundombinu inayobadilisha eneo linaloendelea kwa kasi. Ziara hiyo ilijumuisha kutembelea Kiwanda cha Saruji cha Nyati kama mchangiaji mkubwa katika ajenda ya maendeleo ya eneo hilo.",
         paragraphs: [
           "The Regional Commissioner's visit to Kigamboni highlights the district's strategic importance in Dar es Salaam's urban expansion plans. With its coastal location and growing population, Kigamboni has become a focal point for infrastructure investment, with numerous roads, bridges, schools, and healthcare facilities under construction or renovation.",
@@ -102,8 +104,9 @@ const newsArticles = [
     },    {
       id: 3,
       title: "Nyati Cement Donates Cement Bags for School Construction",
+      seoTitle: "Nyati Cement Donates 400 Bags for a School",
       title_sw: "Nyati Cement Yachangia Mifuko ya Saruji kwa Ujenzi wa Shule",
-      excerpt: "Nyati Cement Donates 400 bags to the Bagamoyo District Commissioner for the construction of School. Showing our commitment to CSR and support for education infrastructure development in local communities.",
+      excerpt: "Nyati Cement donated 400 bags of cement to the Bagamoyo District Commissioner for school construction, showing our commitment to CSR and support for education infrastructure development in local communities.",
       excerpt_sw: "Nyati Cement imechangia mifuko 400 kwa Mkuu wa Wilaya ya Bagamoyo kwa ujenzi wa Shule. Ikionyesha dhamira yetu ya CSR na msaada kwa maendeleo ya miundombinu ya elimu katika jamii za mitaa.",
       fullContent: {
         intro: "In a significant demonstration of our commitment to education and community development, Nyati Cement has donated 400 bags of premium cement to support the construction of a new secondary school in Bagamoyo District. This donation will directly contribute to improving educational infrastructure in a community where access to quality learning facilities has been limited.",
@@ -117,15 +120,15 @@ const newsArticles = [
           "Mpango huu unaafikiana na mkakati mpana wa uwajibikaji wa shirika la Nyati Cement, ambao unazingatia maendeleo endelevu ya jamii kupitia uwekezaji uliolengwa katika elimu, afya, na miundombinu. Kwa kusaidia miundombinu ya elimu ya mitaa, kampuni inalenga kuchangia malengo ya maendeleo ya rasilimali watu ya Tanzania huku ikiimarisha uhusiano na jamii ambapo inafanya kazi."
         ],
         quote: {
-          text: "Access to quality education facilities is fundamental to improving learning outcomes for our children. This is genourous investment and commitment to our community's future.",
+          text: "Access to quality education facilities is fundamental to improving learning outcomes for our children. This is a generous investment and commitment to our community's future.",
           text_sw: "Upatikanaji wa vifaa bora vya elimu ni muhimu kwa kuboresha matokeo ya kujifunza kwa watoto wetu. Huu ni uwekezaji mkubwa na dhamira kwa mustakabali wa jamii yetu.",
-          author: "IPN Pathak, Lake Cement Stategic Business Head",
+          author: "IPN Pathak, Lake Cement Strategic Business Head",
           author_sw: "IPN Pathak, Mkuu wa Biashara wa Kimkakati wa Lake Cement"
         },
         additionalContent: [
           "Beyond the material donation, Nyati Cement has also provided technical support for the construction project, with company engineers offering guidance on optimal cement application techniques to ensure building durability. This knowledge transfer component enhances the long-term impact of the donation by building local capacity for quality construction.",
           "The School project represents a collaborative effort between private sector, government, and local communities. While Nyati Cement has provided essential building materials, community members are contributing labor, and the district government is overseeing implementation to ensure adherence to national education infrastructure standards.",
-          "Education remains one of the primary focus areas for Nyati Cement's corporate social responsibility initiatives"
+          "Education remains one of the primary focus areas for Nyati Cement's corporate social responsibility initiatives."
         ],
         additionalContent_sw: [
           "Zaidi ya utoaji wa vifaa, Nyati Cement pia imetoa msaada wa kiufundi kwa mradi wa ujenzi, ambapo wahandisi wa kampuni wanatoa mwongozo wa mbinu bora za matumizi ya saruji kuhakikisha jengo linakuwa imara. Kipengele hiki cha uhamisho wa maarifa kinaongeza athari za muda mrefu za mchango kwa kujenga uwezo wa mitaa kwa ujenzi wa ubora.",
@@ -133,7 +136,7 @@ const newsArticles = [
           "Elimu inabaki kuwa moja ya maeneo ya msingi ya kuzingatia kwa mpango wa uwajibikaji wa kijamii wa kampuni ya Nyati Cement"
         ],
         conclusion: "The cement donation to Bagamoyo District exemplifies Nyati Cement's philosophy of investing in tangible, sustainable development initiatives that address real community needs. By supporting education infrastructure, we're not just building classrooms – we're helping build Tanzania's future through improved access to quality education facilities.",
-        conclusion_sw: "Mchango wa saruji kwa Wilaya ya Bagamoyo ni mfano wa falsafa ya Nyati Cement ya kuwekeza katika miradi halisi na endelevu ya maendeleo inayoshughulikia mahitaji halisi ya jamii. Kwa kusaidia miundombinu ya elimu, hatujeng tu madarasa - tunasaidia kujenga mustakabali wa Tanzania kupitia upatikanaji bora wa vifaa vya elimu ya ubora."
+        conclusion_sw: "Mchango wa saruji kwa Wilaya ya Bagamoyo ni mfano wa falsafa ya Nyati Cement ya kuwekeza katika miradi halisi na endelevu ya maendeleo inayoshughulikia mahitaji halisi ya jamii. Kwa kusaidia miundombinu ya elimu, hatujengi tu madarasa - tunasaidia kujenga mustakabali wa Tanzania kupitia upatikanaji bora wa vifaa vya elimu ya ubora."
       },
       date: "2016-11-25",
       author: "Corporate Affairs Department",
@@ -141,9 +144,9 @@ const newsArticles = [
       mainImage: "/images/news/5.jpg",
       gallery: [
         "/images/news/5.jpg", 
-        "/images/news/6.jpg",
-        "/images/news/2.jpg",
-        "/images/news/11.jpg"
+        "/images/news/6.JPG",
+        "/images/news/2.JPG",
+        "/images/news/11.JPG"
       ],
       category: "csr",
       featured: true,
@@ -151,8 +154,9 @@ const newsArticles = [
     },        {
             id: 4,
             title: "Lake Cement Plants Trees in the Annual Ceremony",
+            seoTitle: "Lake Cement Annual Tree Planting Ceremony",
             title_sw: "Lake Cement Inapanda Miti katika Sherehe ya Kila Mwaka",
-            excerpt: "Lake Cement demonstrated its commitment to environmental sustainability through planting tress in the annual ceremony, which also featured employee recognition awards and team-building activities at the company's factory at Kimbiji.",
+            excerpt: "Lake Cement demonstrated its commitment to environmental sustainability through planting trees in the annual ceremony, which also featured employee recognition awards and team-building activities at the company's factory at Kimbiji.",
             excerpt_sw: "Lake Cement imeonyesha dhamira yake ya uhifadhi wa mazingira kupitia upandaji wa miti katika sherehe ya kila mwaka, ambayo pia ilijumuisha tuzo za kutambua wafanyakazi na shughuli za kujenga timu katika kiwanda cha kampuni huko Kimbiji.",
             fullContent: {
               intro: "Lake Cement recently held its annual ceremony where employees and management planted trees around the company's manufacturing facility in Kigamboni. The event, which has become a cherished tradition at the company, combined environmental conservation efforts with employee recognition and team-building activities.",
@@ -170,7 +174,7 @@ const newsArticles = [
               quote: {
                 text: "Our annual tree planting ceremony represents our philosophy that sustainability isn't just about reducing negative impacts—it's about creating positive ones. Each tree we plant today symbolizes our shared commitment to building a sustainable future for our company, our communities, and Tanzania as a whole.",
                 text_sw: "Sherehe yetu ya kila mwaka ya upandaji wa miti inawakilisha falsafa yetu kwamba uendelevu sio tu kuhusu kupunguza athari hasi—ni kuhusu kuunda athari chanya. Kila mti tunaopanda leo unaashiria dhamira yetu ya pamoja ya kujenga mustakabali endelevu kwa kampuni yetu, jamii zetu, na Tanzania kwa ujumla.",
-                author: "Kush Patel,  Director, Lake Cement",
+                author: "Kush Patel, Director, Lake Cement",
                 author_sw: "Kush Patel, Mkurugenzi, Lake Cement"
               },
               additionalContent: [
@@ -197,6 +201,7 @@ const newsArticles = [
           },{
         id: 5,
         title: "Lake Cement Leads Blood Donation Drive to Save Lives",
+        seoTitle: "Lake Cement Leads Blood Donation Drive",
         title_sw: "Lake Cement Yaongoza Kampeni ya Kuchangia Damu Kuokoa Maisha",
         excerpt: "Lake Cement has demonstrated corporate social responsibility through an impactful blood donation drive at our factory. The initiative aims to address the critical shortage of blood supplies in Tanzania's healthcare system and highlights our dedication to community health and wellbeing.",
         excerpt_sw: "Lake Cement imeonyesha uwajibikaji wa shirika kupitia kampeni yenye athari ya kuchangia damu katika kiwanda chetu. Mpango huu unalenga kushughulikia upungufu mkubwa wa vifaa vya damu katika mfumo wa afya wa Tanzania na unasisitiza kujitolea kwetu kwa afya na ustawi wa jamii.",
@@ -248,6 +253,7 @@ const newsArticles = [
     },    {
       id: 6,
       title: "Prime Minister Majaliwa Assures Lake Cement of Government Support",
+      seoTitle: "PM Majaliwa Assures Lake Cement of Support",
       title_sw: "Waziri Mkuu Majaliwa Ahakikishia Lake Cement Msaada wa Serikali",
       excerpt: "During his visit to Lake Cement's state-of-the-art factory, Prime Minister Kassim Majaliwa praised our production quality and affirmed the government's commitment to supporting local manufacturers. The PM emphasized the importance of private sector investment in strengthening Tanzania's industrial capacity.",
       excerpt_sw: "Wakati wa ziara yake kwenye kiwanda cha kisasa cha Lake Cement, Waziri Mkuu Kassim Majaliwa alisifu ubora wa uzalishaji wetu na kuthibitisha kujitolea kwa serikali kusaidia wazalishaji wa ndani. Waziri Mkuu alisisitizia umuhimu wa uwekezaji wa sekta binafsi katika kuimarisha uwezo wa viwanda wa Tanzania.",
@@ -289,8 +295,9 @@ const newsArticles = [
       category: "company",
       externalLink: "https://www.thecitizen.co.tz/tanzania/business/majaliwa-assures-investors-of-government-cooperation-2596696",
       relatedArticles: [1, 2, 4]
-    },    {        id: 8,        title: "Nyati Cement Engages with contractors at the 2025 ACM organized by Contractors Registration Board",
-        title_sw: "Nyati Cement Washiriki na Makandarasi kwenye ACM 2025 iliyoandaliwa na Bodi ya Usajili wa Makandarasi",
+    },    {        id: 8,        title: "Nyati Cement Engages Contractors at the 2025 Annual Consultative Meeting (ACM) of the Contractors Registration Board",
+        seoTitle: "Nyati Cement at CRB Contractors Meeting 2025",
+        title_sw: "Nyati Cement Yashiriki na Makandarasi kwenye ACM 2025 iliyoandaliwa na Bodi ya Usajili wa Makandarasi",
         excerpt: "The ACM & Exhibition served as a strategic platform for Nyati Cement to showcase our commitment to quality and innovation in cement manufacturing. The event facilitated direct engagement with contractors and stakeholders in the construction industry.",
         excerpt_sw: "ACM & Maonyesho ilitumika kama jukwaa la kimkakati kwa Nyati Cement kuonyesha dhamira yetu ya ubora na uvumbuzi katika uzalishaji wa saruji. Tukio hilo liliwezesha ushirikiano wa moja kwa moja na makandarasi na wadau katika sekta ya ujenzi.",
         fullContent: {
@@ -298,7 +305,7 @@ const newsArticles = [
           intro_sw: "",
           paragraphs: [
             "The ACM & Exhibition served as a strategic platform for Nyati Cement to showcase our commitment to quality and innovation in cement manufacturing. The event facilitated direct engagement with contractors and stakeholders, enabling us to better understand their needs while gathering valuable insights into market trends and regional distribution challenges.",
-            "During the exhibition, footfall at Nyati Cement booth was noticiable due to very informative and engaging booth activities.",
+            "During the exhibition, the Nyati Cement booth drew strong footfall thanks to its informative, engaging activities.",
           ],
           paragraphs_sw: [
             "ACM & Maonyesho ilitumika kama jukwaa la kimkakati kwa Nyati Cement kuonyesha dhamira yetu ya ubora na uvumbuzi katika uzalishaji wa saruji. Tukio hilo liliwezesha ushirikiano wa moja kwa moja na makandarasi na wadau, kutuwezesha kuelewa vyema mahitaji yao huku tukikusanya maoni muhimu kuhusu mienendo ya soko na changamoto za usambazaji wa kikanda.",
@@ -331,29 +338,45 @@ const newsArticles = [
     },
     {
         id: 7,        title: "Nyati Cement Hands Over Geza Kigamboni Bus Terminal, Citizens Urged to Embrace Opportunities",
+        seoTitle: "Geza Kigamboni Bus Terminal Handed Over",
         title_sw: "Nyati Cement Yakabidhi Stendi ya Geza Kigamboni, Wananchi Wahimizwa Kutumia Fursa",
         excerpt: "Nyati Cement has officially handed over the newly constructed Kigamboni Bus Terminal to the District Commissioner. The company invested 46 million shillings in this infrastructure project, demonstrating its commitment to supporting President Samia Suluhu Hassan's efforts to bring essential services closer to citizens.",
         excerpt_sw: "Nyati Cement imekabidhi rasmi kituo kipya cha mabasi cha Kigamboni kwa Mkuu wa Wilaya. Kampuni hiyo iliwekeza shilingi milioni 46 katika mradi huu wa miundombinu, ikionyesha dhamira yake ya kusaidia juhudi za Rais Samia Suluhu Hassan za kuleta huduma muhimu karibu na wananchi.",
         fullContent: {
           intro: "In a significant community development initiative, Nyati Cement has officially handed over the newly constructed Kigamboni Bus Terminal to the District Commissioner of Kigamboni, Dar es Salaam on November 8, 2022. This infrastructure project represents another milestone in the company's ongoing commitment to supporting local communities and enhancing public transportation infrastructure.",
+          intro_sw: "Katika mpango muhimu wa maendeleo ya jamii, Nyati Cement imekabidhi rasmi Kituo kipya cha Mabasi cha Kigamboni kwa Mkuu wa Wilaya ya Kigamboni, Dar es Salaam, tarehe 8 Novemba 2022. Mradi huu wa miundombinu ni hatua nyingine muhimu katika dhamira endelevu ya kampuni ya kusaidia jamii za maeneo inayofanyia kazi na kuboresha miundombinu ya usafiri wa umma.",
           paragraphs: [
             "Speaking during the handover ceremony, Nyati Cement's Chief Plant Operations Officer, Biswajeet Mallik, revealed that the company invested 46 million Tanzanian shillings in the construction of the terminal. He emphasized that this initiative aligns with the company's mission to support President Samia Suluhu Hassan's efforts to bring essential services closer to citizens and improve infrastructure across Tanzania.",
             "Mr. Mallik highlighted that beyond this Geza Bus terminal, Nyati Cement has contributed to multiple sectors including healthcare, education, and infrastructure development in the Kigamboni area. In the healthcare sector, they have supported the Kimbiji Health Center, while their educational contributions include renovating classrooms at Golani School and Kimbiji Secondary School. The company has also provided cement for the construction of the CCM (Chama Cha Mapinduzi) office in Kigamboni.",
-            "Mr. Mallik  further noted that Nyati Cement products are being used in major national infrastructure projects, including the Standard Gauge Railway (SGR) construction and the Julius Nyerere Hydropower Project (JNHPP-MW2115) at the Rufiji River basin, showcasing the company's role in Tanzania's most significant development initiatives."
+            "Mr. Mallik further noted that Nyati Cement products are being used in major national infrastructure projects, including the Standard Gauge Railway (SGR) construction and the Julius Nyerere Hydropower Project (JNHPP-MW2115) at the Rufiji River basin, showcasing the company's role in Tanzania's most significant development initiatives."
+          ],
+          paragraphs_sw: [
+            "Akizungumza wakati wa hafla ya makabidhiano, Afisa Mkuu wa Uendeshaji wa Kiwanda wa Nyati Cement, Biswajeet Mallik, alieleza kuwa kampuni iliwekeza shilingi milioni 46 za Kitanzania katika ujenzi wa kituo hicho. Alisisitiza kuwa mpango huu unaendana na dhamira ya kampuni ya kuunga mkono juhudi za Rais Samia Suluhu Hassan za kusogeza huduma muhimu karibu na wananchi na kuboresha miundombinu kote Tanzania.",
+            "Bw. Mallik alibainisha kuwa mbali na kituo hiki cha mabasi cha Geza, Nyati Cement imechangia katika sekta mbalimbali zikiwemo afya, elimu na maendeleo ya miundombinu katika eneo la Kigamboni. Katika sekta ya afya, kampuni imesaidia Kituo cha Afya cha Kimbiji, huku michango yake katika elimu ikijumuisha ukarabati wa madarasa katika Shule ya Golani na Shule ya Sekondari Kimbiji. Kampuni pia imetoa saruji kwa ajili ya ujenzi wa ofisi ya CCM (Chama Cha Mapinduzi) Kigamboni.",
+            "Bw. Mallik aliongeza kuwa bidhaa za Nyati Cement zinatumika katika miradi mikubwa ya kitaifa ya miundombinu, ikiwemo ujenzi wa Reli ya Kisasa (SGR) na Mradi wa Kufua Umeme wa Julius Nyerere (JNHPP-MW2115) katika bonde la Mto Rufiji, jambo linaloonyesha nafasi ya kampuni katika miradi muhimu zaidi ya maendeleo nchini Tanzania."
           ],
           quote: {
             text: "Nyati Cement has helped us create this terminal, and we welcome and invite other stakeholders to continue collaborating with us to develop projects for the benefit of our citizens and the people of Kigamboni. We have received this bus terminal with gratitude, and we will continue to give it special attention.",
-            author: "Fatma Almas Nyangasa, Kigamboni District Commissioner"
+            text_sw: "Nyati Cement imetusaidia kujenga kituo hiki, na tunawakaribisha na kuwaalika wadau wengine kuendelea kushirikiana nasi kuanzisha miradi kwa manufaa ya wananchi wetu na watu wa Kigamboni. Tumekipokea kituo hiki cha mabasi kwa shukrani, na tutaendelea kukipa uangalizi maalum.",
+            author: "Fatma Almas Nyangasa, Kigamboni District Commissioner",
+            author_sw: "Fatma Almas Nyangasa, Mkuu wa Wilaya ya Kigamboni"
           },
           additionalContent: [
             "The Kigamboni District Commissioner, Fatma Almas Nyangasa, upon receiving the terminal, emphasized that this facility should be viewed as an opportunity for Kigamboni residents to advance both individual and national development. She affirmed that the district government is ready to collaborate with all stakeholders to ensure rapid, positive changes that bring meaningful economic and social development to the people of Kigamboni.",
             "Ms. Nyangasa directed the Kigamboni Municipal Council to work closely with supportive partners and use internal revenue to further improve the terminal area, with the goal of developing it into a major bus terminal for Kigamboni. She expressed confidence that this would become a distinctive terminal for the district and encouraged collaboration to ensure the facility operates efficiently.",
             "Regarding public transportation, the District Commissioner instructed leaders to ensure that buses with permits begin operating from this new terminal. She emphasized that proper regulations would be established to enforce compliance, noting that the area currently being used is not an official terminal space, and that area should be released to its owners for other investments."
           ],
-          conclusion: "The handover of the Geza Bus Terminal by Nyati Cement exemplifies how public-private partnerships can effectively contribute to community infrastructure development. As representatives from the Land Transport Regulatory Authority (LATRA) begin issuing permits for the new terminal, this facility is expected to significantly improve public transportation in Kigamboni while creating new economic opportunities for local residents and businesses in the area."
+          additionalContent_sw: [
+            "Akipokea kituo hicho, Mkuu wa Wilaya ya Kigamboni, Fatma Almas Nyangasa, alisisitiza kuwa kituo hiki kinapaswa kuonekana kama fursa kwa wakazi wa Kigamboni kujiletea maendeleo yao binafsi na ya taifa. Alithibitisha kuwa serikali ya wilaya iko tayari kushirikiana na wadau wote kuhakikisha mabadiliko chanya ya haraka yanayoleta maendeleo ya maana ya kiuchumi na kijamii kwa watu wa Kigamboni.",
+            "Bi. Nyangasa aliielekeza Halmashauri ya Manispaa ya Kigamboni kushirikiana kwa karibu na wadau wanaounga mkono na kutumia mapato ya ndani kuboresha zaidi eneo la kituo, kwa lengo la kukiendeleza kuwa kituo kikuu cha mabasi cha Kigamboni. Alieleza imani yake kuwa kitakuwa kituo cha kipekee kwa wilaya hiyo na alihimiza ushirikiano ili kuhakikisha kituo kinafanya kazi kwa ufanisi.",
+            "Kuhusu usafiri wa umma, Mkuu wa Wilaya aliwaagiza viongozi kuhakikisha kuwa mabasi yenye vibali yanaanza kufanya kazi kutoka kituo hiki kipya. Alisisitiza kuwa kanuni madhubuti zitawekwa ili kusimamia uzingatiaji, akibainisha kuwa eneo linalotumika sasa si eneo rasmi la kituo, na kwamba eneo hilo linapaswa kurudishwa kwa wamiliki wake kwa ajili ya uwekezaji mwingine."
+          ],
+          conclusion: "The handover of the Geza Bus Terminal by Nyati Cement exemplifies how public-private partnerships can effectively contribute to community infrastructure development. As representatives from the Land Transport Regulatory Authority (LATRA) begin issuing permits for the new terminal, this facility is expected to significantly improve public transportation in Kigamboni while creating new economic opportunities for local residents and businesses in the area.",
+          conclusion_sw: "Makabidhiano ya Kituo cha Mabasi cha Geza na Nyati Cement ni mfano wa jinsi ushirikiano kati ya sekta ya umma na sekta binafsi unavyoweza kuchangia kwa ufanisi maendeleo ya miundombinu ya jamii. Wawakilishi wa Mamlaka ya Udhibiti wa Usafiri wa Ardhini (LATRA) wanapoanza kutoa vibali kwa kituo hiki kipya, kituo hiki kinatarajiwa kuboresha kwa kiasi kikubwa usafiri wa umma Kigamboni huku kikifungua fursa mpya za kiuchumi kwa wakazi na wafanyabiashara wa eneo hilo."
         },
         date: "2022-11-08",
-        author: "Corporate Affairs Department",        mainImage: "/images/news/Geza Bus Station.webp",        gallery: [
+        author: "Corporate Affairs Department",
+        author_sw: "Idara ya Masuala ya Shirika",        mainImage: "/images/news/Geza Bus Station.webp",        gallery: [
           "/images/news/bs3.webp",
           "/images/news/bs2.webp",
           "/images/news/bs5.webp",
@@ -371,9 +394,10 @@ const newsArticles = [
  {
  id: 9,
 title: "Lake Cement Strengthens Community Commitment with Successful Blood Donation Drive",
+seoTitle: "Lake Cement Hosts 2025 Blood Donation Drive",
 title_sw: "Lake Cement Yaendeleza Utamaduni wa Kuchangia Damu",
 excerpt: "Lake Cement Limited reaffirmed its dedication to social responsibility by hosting a two-day blood donation camp at its Kimbiji plant in partnership with the National Blood Transfusion Service, continuing its eight-year tradition of supporting public health.",
-excerpt_sw: "Lake Cement Limited imeendeleza dhamira yake ya uwajibikaji wa kijamii kwa kuandaa kambi ya kuchangia damu ya siku mbili katika kiwanda chake cha Kimbiji kwa kushirikiana na Huduma ya Kitaifa ya Kuhamisha Damu.",
+excerpt_sw: "Lake Cement Limited imeendeleza dhamira yake ya uwajibikaji wa kijamii kwa kuandaa kambi ya kuchangia damu ya siku mbili katika kiwanda chake cha Kimbiji kwa kushirikiana na Huduma ya Kitaifa ya Kuhamisha Damu, ikiendeleza utamaduni wake wa miaka minane wa kusaidia afya ya umma.",
 fullContent: {
   intro: "Kigamboni, Tanzania – August 29, 2025 – Lake Cement Limited reaffirmed its dedication to social responsibility by hosting a two-day blood donation camp at its Kimbiji plant on August 28–29, in partnership with the National Blood Transfusion Service (NBTS). The event underscored the company's ongoing commitment to supporting public health and saving lives through regular blood donation initiatives.",
   intro_sw: "Kigamboni, Tanzania – Agosti 29, 2025 – Lake Cement Limited imeendeleza dhamira yake ya uwajibikaji wa kijamii kwa kuandaa kambi ya kuchangia damu ya siku mbili katika kiwanda chake cha Kimbiji mnamo Agosti 28-29, kwa kushirikiana na Huduma ya Kitaifa ya Kuhamisha Damu (NBTS). Tukio hili lilisisitiza dhamira endelevu ya kampuni ya kusaidia afya ya umma na kuokoa maisha kupitia mipango ya kuchangia damu mara kwa mara.",
@@ -385,9 +409,9 @@ fullContent: {
   ],
   paragraphs_sw: [
     "Kampeni hii iliona ushiriki mkubwa wa wafanyakazi na wanajamii wa eneo hilo, kuonyesha roho ya pamoja ya ukarimu na utunzaji. Mwakilishi wa NBTS alisisitiza umuhimu mkubwa wa juhudi hizi, akibainisha lengo la shirika la kukusanya vitengo 15,000 vya damu kila mwaka ili kukidhi mahitaji ya afya ya Tanzania.",
-    "Msaada endelevu kutoka mashirika kama Lake Cement ni muhimu katika kudumisha uhifadhi thabiti wa damu kwa dharura na matibabu ya daktari katika mfumo wa afya wa nchi.",
+    "Msaada endelevu kutoka mashirika kama Lake Cement ni muhimu katika kudumisha uhifadhi thabiti wa damu kwa dharura na matibabu katika mfumo wa afya wa nchi.",
     "Zaidi ya jukumu lake kama mtengenezaji mkuu wa saruji, Lake Cement inaendelea kuwekeza katika mipango inayohamasisha afya, mazingira endelevu, na ustawi wa kijamii. Kambi hii ya kuchangia damu ni mojawapo ya juhudi nyingi ambazo kampuni inazitumia kutimiza lengo lake la kuinua jamii zinazohudumia.",
-    "Kwa kuunganisha maadili ya shirika na vitendo vya vitendo, Lake Cement inaendelea kuwa mfano wa jinsi biashara zinavyoweza kuchukua jukumu muhimu katika kushughulikia changamoto za kijamii na kusaidia maendeleo ya kitaifa."
+    "Kwa kuunganisha maadili ya shirika na vitendo halisi, Lake Cement inaendelea kuwa mfano wa jinsi biashara zinavyoweza kuchukua jukumu muhimu katika kushughulikia changamoto za kijamii na kusaidia maendeleo ya kitaifa."
   ],
   quote: {
     text: "Donating blood is a simple yet powerful act of humanity. It costs nothing but means everything to those in need. We are proud to continue our eight-year tradition of hosting blood donation drives and contributing to the well-being of our community.",

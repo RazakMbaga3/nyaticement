@@ -3,13 +3,14 @@
 
 import { useRef, useEffect, useState } from 'react'
 import { motion, useInView, useMotionValue, useSpring, useTransform, useReducedMotion } from 'framer-motion'
+import { useLanguage } from '@/app/contexts/LanguageContext'
+import homeEn from '@/app/translations/home-sections-en.json'
+import homeSw from '@/app/translations/home-sections-sw.json'
 
 const stats = [
   {
+    key: 'grades',
     value: 4,
-    suffix: '',
-    label: 'Cement Grades',
-    sub: 'For every build',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
@@ -17,10 +18,8 @@ const stats = [
     ),
   },
   {
+    key: 'capacity',
     value: 1500,
-    suffix: 'T/day',
-    label: 'Production Capacity',
-    sub: 'Consistent daily output',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
@@ -28,10 +27,9 @@ const stats = [
     ),
   },
   {
+    key: 'dealers',
     value: 100,
     suffix: '+',
-    label: 'Dealers Nationwide',
-    sub: 'Across all regions',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -40,10 +38,9 @@ const stats = [
     ),
   },
   {
+    key: 'years',
     value: 10,
     suffix: '+',
-    label: 'Years of Excellence',
-    sub: 'Trusted by builders',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
@@ -100,12 +97,18 @@ export default function StatsStrip() {
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
   const prefersReducedMotion = mounted && reducedMotionPreference
+  const { language } = useLanguage()
+  const copy = (language === 'sw' ? homeSw : homeEn).statsStrip
 
   return (
     <section ref={ref} className="bg-nyati-navy border-t border-white/10">
       <div className="container mx-auto px-6 max-w-7xl">
         <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-y lg:divide-y-0 divide-white/10">
-          {stats.map((stat, i) => (
+          {stats.map((stat, i) => {
+            const text = copy[stat.key]
+            // Unit suffixes (T/day) are language-specific; '+' is not
+            const suffix = text.suffix ?? stat.suffix
+            return (
             <motion.div
               key={i}
               initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
@@ -118,20 +121,21 @@ export default function StatsStrip() {
                 <span className="text-3xl lg:text-4xl font-bold text-white tabular-nums font-display">
                   <AnimatedCounter value={stat.value} suffix="" active={isInView} delay={i * 0.07} />
                 </span>
-                {stat.suffix && (
-                  <span className="text-nyati-orange text-lg lg:text-xl font-bold">{stat.suffix}</span>
+                {suffix && (
+                  <span className="text-nyati-orange text-lg lg:text-xl font-bold">{suffix}</span>
                 )}
               </div>
 
               {/* Label */}
               <div className="text-white font-bold text-sm uppercase tracking-wider mt-3">
-                {stat.label}
+                {text.label}
               </div>
 
               {/* Sub */}
-              <div className="text-white/50 text-xs mt-1">{stat.sub}</div>
+              <div className="text-white/50 text-xs mt-1">{text.sub}</div>
             </motion.div>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>

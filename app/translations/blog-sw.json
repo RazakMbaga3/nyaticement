@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Blogu | Saruji ya Nyati",
+    "title": "Blogu | Nyati Cement",
     "description": "Soma makala zetu za hivi karibuni juu ya ujenzi, teknolojia ya saruji na maelezo ya tasnia."
   },
   "breadcrumbs": {
@@ -8,7 +8,7 @@
     "blog": "Blogu"
   },
   "hero": {
-    "title": "Blogu ya Saruji ya Nyati",
+    "title": "Blogu ya Nyati Cement",
     "subtitle": "Maelezo ya wataalamu, vidokezo vya ujenzi, na habari za tasnia"
   },
   "categories": {
@@ -38,7 +38,7 @@
     },
     "customerSpotlights": {
       "name": "Taarifa za Wateja",
-      "description": "Hadithi za mafanikio na tafiti za kesi zinazojumuisha bidhaa za Saruji ya Nyati"
+      "description": "Hadithi za mafanikio na tafiti za kesi zinazojumuisha bidhaa za Nyati Cement"
     }
   },
   "ui": {
@@ -60,60 +60,60 @@
   },
   "posts": {
     "buildingYourDreamHome": {
-      "title": "Kujenga Nyumba ya Ndoto Yako kwa Saruji ya Nyati: Mwongozo wa Hatua kwa Hatua",
-      "excerpt": "Jifunze mchakato kamili wa ujenzi wa nyumba kutoka msingi hadi kumalizia na bidhaa za ubora za Saruji ya Nyati.",
+      "title": "Kujenga Nyumba ya Ndoto Yako kwa Nyati Cement: Mwongozo wa Hatua kwa Hatua",
+      "excerpt": "Jifunze mchakato kamili wa ujenzi wa nyumba kutoka msingi hadi kumalizia na bidhaa za ubora za Nyati Cement.",
       "meta": {
-        "title": "Kujenga Nyumba Yako ya Ndoto na Saruji ya Nyati | Blogu ya Saruji ya Nyati",
-        "description": "Jifunze mchakato wa hatua kwa hatua wa kujenga nyumba ya kudumu kwa kutumia bidhaa za Saruji ya Nyati, kutoka msingi hadi kazi za kumalizia."
+        "title": "Kujenga Nyumba Yako ya Ndoto na Nyati Cement | Blogu ya Nyati Cement",
+        "description": "Jifunze mchakato wa hatua kwa hatua wa kujenga nyumba ya kudumu kwa kutumia bidhaa za Nyati Cement, kutoka msingi hadi kazi za kumalizia."
       },
-      "lead": "Kujenga nyumba yako mwenyewe ni moja ya mafanikio yanayolipa zaidi maishani. Kwa vifaa vya ubora kama Saruji ya Nyati na mipango ya makini, unaweza kuunda muundo ambao utasimama imara kwa vizazi. Mwongozo huu wa kina unakupitisha hatua muhimu za ujenzi wa nyumba, kwa kuzingatia matumizi sahihi ya saruji kwa matokeo bora."
+      "lead": "Kujenga nyumba yako mwenyewe ni moja ya mafanikio yanayolipa zaidi maishani. Kwa vifaa vya ubora kama Nyati Cement na mipango ya makini, unaweza kuunda muundo ambao utasimama imara kwa vizazi. Mwongozo huu wa kina unakupitisha hatua muhimu za ujenzi wa nyumba, kwa kuzingatia matumizi sahihi ya saruji kwa matokeo bora."
     },
     "understandingCementGrades": {
-      "title": "Kuelewa Daraja (Grade) za Saruji: Kuchagua Saruji ya Nyati Sahihi kwa Mradi Wako",
+      "title": "Kuelewa Daraja (Grade) za Saruji: Kuchagua Aina Sahihi ya Nyati Cement kwa Mradi Wako",
       "excerpt": "Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina.",
       "meta": {
-        "title": "Kuelewa Daraja za Saruji | Blogu ya Saruji ya Nyati",
+        "title": "Kuelewa Daraja za Saruji | Blogu ya Nyati Cement",
         "description": "Jifunze jinsi ya kuchagua daraja kamili la saruji kwa mahitaji yako maalum ya ujenzi kupitia mwongozo wetu wa kina."
       }
     },
     "waterCementRatio": {
-      "title": "Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege",
-      "excerpt": "Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.",
+      "title": "Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege",
+      "excerpt": "Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.",
       "meta": {
-        "title": "Uwiano wa Maji-Saruji katika Udhabiti wa Zege | Blogu ya Saruji ya Nyati",
-        "description": "Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla katika miradi ya ujenzi."
+        "title": "Uwiano wa Maji-Saruji katika Uimara wa Zege | Blogu ya Nyati Cement",
+        "description": "Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla katika miradi ya ujenzi."
       }
     },
     "concreteCuring": {
-      "title": "Kuelewa Uimarishaji wa Zege: Mbinu Bora kwa Nguvu ya Juu",
-      "excerpt": "Kuwa mtaalamu wa sanaa ya utiaji dawa sahihi wa zege ili kupata nguvu bora na udhabiti katika miradi yako ya ujenzi.",
+      "title": "Kuelewa Utunzaji wa Zege (Curing): Mbinu Bora kwa Nguvu ya Juu",
+      "excerpt": "Kuwa mtaalamu wa utunzaji (kumwagilia) sahihi wa zege ili kupata nguvu bora na uimara katika miradi yako ya ujenzi.",
       "meta": {
-        "title": "Mbinu Bora za Uimarishaji wa Zege | Blogu ya Saruji ya Nyati",
-        "description": "Kuwa mtaalamu wa sanaa ya utiaji dawa sahihi wa zege ili kupata nguvu bora na udhabiti katika miradi yako ya ujenzi."
+        "title": "Mbinu Bora za Utunzaji wa Zege | Blogu ya Nyati Cement",
+        "description": "Kuwa mtaalamu wa utunzaji (kumwagilia) sahihi wa zege ili kupata nguvu bora na uimara katika miradi yako ya ujenzi."
       }
     },
     "compressiveStrengthTesting": {
-      "title": "Upimaji wa Nguvu za Kushindilia: Kuhakikisha Ubora katika Kila Mfuko wa Saruji ya Nyati",
-      "excerpt": "Jifunze kuhusu mbinu zetu madhubuti za upimaji ambazo zinahakikisha nguvu na uthabiti wa bidhaa za Saruji ya Nyati.",
+      "title": "Upimaji wa Nguvu ya Kubana: Kuhakikisha Ubora katika Kila Mfuko wa Nyati Cement",
+      "excerpt": "Jifunze kuhusu mbinu zetu madhubuti za upimaji ambazo zinahakikisha nguvu na uthabiti wa bidhaa za Nyati Cement.",
       "meta": {
-        "title": "Upimaji wa Nguvu za Kushindilia | Blogu ya Saruji ya Nyati",
-        "description": "Jifunze kuhusu mbinu zetu madhubuti za upimaji ambazo zinahakikisha nguvu na uthabiti wa bidhaa za Saruji ya Nyati."
+        "title": "Upimaji wa Nguvu ya Kubana | Blogu ya Nyati Cement",
+        "description": "Jifunze kuhusu mbinu zetu madhubuti za upimaji ambazo zinahakikisha nguvu na uthabiti wa bidhaa za Nyati Cement."
       }
     },
     "tanzaniaInfrastructureBoom": {
       "title": "Msukumo wa Miundombinu ya Tanzania: Jukumu la Saruji Bora",
-      "excerpt": "Jinsi Saruji ya Nyati inavyochangia miradi ya miundombinu inayopanuka kwa kasi ya Tanzania na ukuaji wa kiuchumi.",
+      "excerpt": "Jinsi Nyati Cement inavyochangia miradi ya miundombinu inayopanuka kwa kasi ya Tanzania na ukuaji wa kiuchumi.",
       "meta": {
-        "title": "Msukumo wa Miundombinu ya Tanzania | Blogu ya Saruji ya Nyati",
-        "description": "Jinsi Saruji ya Nyati inavyochangia miradi ya miundombinu inayopanuka kwa kasi ya Tanzania na ukuaji wa kiuchumi."
+        "title": "Msukumo wa Miundombinu ya Tanzania | Blogu ya Nyati Cement",
+        "description": "Jinsi Nyati Cement inavyochangia miradi ya miundombinu inayopanuka kwa kasi ya Tanzania na ukuaji wa kiuchumi."
       }
     },
     "monsoonConstruction": {
-      "title": "Changamoto za Ujenzi wa Mvua: Kujenga na Saruji ya Nyati katika Hali ya Unyevu",
+      "title": "Changamoto za Ujenzi Msimu wa Mvua: Kujenga na Nyati Cement katika Hali ya Unyevu",
       "excerpt": "Vidokezo vya wataalamu kwa kudumisha ubora wa ujenzi na maendeleo wakati wa misimu ya mvua ya Afrika Mashariki.",
       "meta": {
-        "title": "Changamoto za Ujenzi wa Mvua | Blogu ya Saruji ya Nyati",
-        "description": "Vidokezo vya wataalamu kwa kudumisha ubora wa ujenzi na maendeleo wakati wa misimu ya mvua ya Afrika Mashariki kwa kutumia Saruji ya Nyati."
+        "title": "Changamoto za Ujenzi Msimu wa Mvua | Blogu ya Nyati Cement",
+        "description": "Vidokezo vya wataalamu kwa kudumisha ubora wa ujenzi na maendeleo wakati wa misimu ya mvua ya Afrika Mashariki kwa kutumia Nyati Cement."
       }
     }
   }

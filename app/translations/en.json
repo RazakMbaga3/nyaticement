@@ -19,7 +19,7 @@
   "hero": {
     "title": "Innovative Technology",
     "subtitle": "Trusted Cement for",
-    "description": "Lake Cement produces cement that is stronger and lasts longer. Our Nyati Cement brand is a leading cement brand in Tanzania and neighboring countries.",
+    "description": "Lake Cement produces cement that is stronger and lasts longer. Nyati Cement is a leading cement brand in Tanzania and neighboring countries.",
     "cta": "Contact Us",
     "badges": {
       "ownClinker": "Own Clinker",
@@ -28,7 +28,8 @@
     },
     "strongDurable": "Strong & Durable",
     "construction": "Construction",
-    "certifications": "Tests and Statutory Certifications",
+    "eyebrow": "Quality & Certifications",
+    "certifications": "Our Certifications",
     "productCard": {
       "title": "Nyati Cement",
       "description": "Tanzania's #1 choice for strength and durability"
@@ -44,7 +45,7 @@
     "description": "We offer a comprehensive range of cement products suitable for all construction needs.",
     "viewAll": "View All Products",
     "sliderTitle": "Nyati Cement Product Portfolio",
-    "sliderDescription": "Our Cement products are ideal for a wide range of applications ranging from dry-lean mixes and general-purpose ready-mixes to high strength precast and pre-stressed concrete. Explore our wide range of specialized cements to find the perfect fit for every construction job.",
+    "sliderDescription": "Our cement products are ideal for a wide range of applications ranging from dry-lean mixes and general-purpose ready-mixes to high-strength precast and pre-stressed concrete. Explore our wide range of specialized cements to find the perfect fit for every construction job.",
     "navigation": {
       "previous": "Previous product",
       "next": "Next product",
@@ -80,7 +81,7 @@
       },
       "325n": {
         "name": "Nyati Max 32 (CEM II B-L 32.5N)",
-        "description": "Economic solution for general masonry work",
+        "description": "Economical solution for general masonry work",
         "specs": {
           "1": "Mortar and plaster works",
           "2": "Cost-effective",
@@ -110,7 +111,7 @@
         "assured": "Quality Assured"
       }
     },
-    "intro": "The quality of our products, is of paramount importance to us. Our stringent standards are governed by our Quality Policy.",
+    "intro": "The quality of our products is of paramount importance to us. Our stringent standards are governed by our Quality Policy.",
     "policy": {
       "title": "QUALITY POLICY",
       "policies": [
@@ -124,10 +125,10 @@
         }
       ]
     },
-    "technologies": "In order to embed quality across our production process, we have introduced following technologies at our Plant.",
+    "technologies": "In order to embed quality across our production process, we have introduced the following technologies at our plant.",
     "features": [
       {
-        "text": "A state-of-the-art dry process technology for producing cement. It is monitored by a <strong>round-the-clock automated video surveillance</strong> at the burning zone.",
+        "text": "A state-of-the-art dry process technology for producing cement. It is monitored by <strong>round-the-clock automated video surveillance</strong> at the burning zone.",
         "image": "/images/quality/quality-img1.svg"
       },
       {
@@ -139,7 +140,7 @@
         "image": "/images/quality/quality-img3.svg"
       },
       {
-        "text": "<strong>High efficiency classifiers</strong> have been installed at the raw material (roller) and cement mills. They give more accurate separation and thereby reduce over-grinding and enhance the mill's energy efficiency.",
+        "text": "<strong>High efficiency classifiers</strong> have been installed at the raw material (vertical roller) mill and the cement mills. They give more accurate separation and thereby reduce over-grinding and enhance the mill's energy efficiency.",
         "image": "/images/quality/quality-img4.svg"
       }
     ],
@@ -430,11 +431,6 @@
       "title": "Nyati Super 42",
       "description": "Rapid-hardening cement for fast-track construction",
       "features": "Excellent early strength development for quick form removal and fast construction"
-    },
-    "nyati53": {
-      "title": "Nyati 53",
-      "description": "High-strength cement for specialized construction",
-      "features": "Ultimate strength for high-performance concrete and specialized applications"
     }
   },
   "careersPage": {

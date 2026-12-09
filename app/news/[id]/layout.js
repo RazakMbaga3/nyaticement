@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
   const image = typeof article.mainImage === 'string' ? `/${article.mainImage.replace(/^\//, '')}` : undefined;
   return buildMetadata({
     path: `/news/${article.id}`,
-    title: article.title,
+    title: article.seoTitle || article.title,
     description: plain(article.excerpt),
     image,
     type: 'article',

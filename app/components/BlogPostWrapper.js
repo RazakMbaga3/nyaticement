@@ -82,7 +82,7 @@ const blogPostsData = {
           <div className="mr-4">
             <Link 
               href="/blog" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -93,7 +93,7 @@ const blogPostsData = {
           <div className="ml-auto">
             <Link 
               href="/products" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               Explore our cement products
               <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -119,8 +119,8 @@ const blogPostsData = {
           readTime: '3 Dakika za Kusoma'
         },
         {
-          title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+          title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
           date: 'Machi 26, 2025',
           category: 'Ujuzi wa Kiufundi',
           slug: '/blog/water-cement-ratio',
@@ -177,7 +177,7 @@ const blogPostsData = {
           <div className="mr-4">
             <Link 
               href="/blog" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -188,7 +188,7 @@ const blogPostsData = {
           <div className="ml-auto">
             <Link 
               href="/products" 
-              className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+              className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
             >
               Chunguza bidhaa zetu za saruji
               <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -230,12 +230,6 @@ const blogPostsData = {
             When embarking on any construction project, selecting the appropriate cement grade is crucial for ensuring structural integrity, durability, and cost-effectiveness. Nyati Cement, manufactured by Lake Cement Ltd., offers multiple cement grades designed for specific applications. This guide will help you understand cement grades and select the right Nyati product for your construction needs.
           </p>
 
-          <div className="my-8 rounded-sm overflow-hidden relative aspect-w-16 aspect-h-9 bg-gray-100">
-            <div className="absolute inset-0 flex items-center justify-center bg-nyati-orange/10">
-              <span className="text-nyati-orange font-bold">[Featured Image: Various cement grades being used in construction]</span>
-            </div>
-          </div>
-
           <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">What Do Cement Grade Numbers Mean?</h2>
           <p>
             The numbers in cement grades (such as 32.5N or 42.5R) indicate the minimum compressive strength in megapascals (MPa) the cement will achieve after 28 days of curing. The letter indicates the rate of strength development:
@@ -256,7 +250,7 @@ const blogPostsData = {
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -267,7 +261,7 @@ const blogPostsData = {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Have questions?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -286,8 +280,8 @@ const blogPostsData = {
       readTime: "7 dakika za kusoma",
       relatedPosts: [
         {
-          title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+          title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
           category: 'Ujuzi wa Kiufundi',
           date: 'Machi 26, 2025',
           readTime: '6 dakika za kusoma',
@@ -295,7 +289,7 @@ const blogPostsData = {
         },
         {
           title: 'Kwanini Nguvu ya Shinikizo la Saruji ni Muhimu: Viwango vya Upimaji vya Saruji ya Nyati',
-          excerpt: 'Elewa umuhimu wa upimaji wa nguvu za kushindilia na jinsi Nyati inavyohakikisha ubora endelevu.',
+          excerpt: 'Elewa umuhimu wa upimaji wa nguvu ya kubana na jinsi Nyati inavyohakikisha ubora endelevu.',
           category: 'Ujuzi wa Kiufundi',
           date: 'Aprili 10, 2025',
           readTime: '5 dakika za kusoma',
@@ -305,18 +299,12 @@ const blogPostsData = {
       content: (
         <>
           <p className="lead text-xl mb-6">
-            Unapoanza mradi wowote wa ujenzi, kuchagua daraja sahihi la saruji ni muhimu kwa kuhakikisha uadilifu wa muundo, udhabiti, na ufanisi wa gharama. Saruji ya Nyati, inayotengenezwa na Lake Cement Ltd., inatoa daraja nyingi za saruji zilizoundwa kwa matumizi maalum. Mwongozo huu utakusaidia kuelewa daraja za saruji na kuchagua bidhaa sahihi ya Nyati kwa mahitaji yako ya ujenzi.
+            Unapoanza mradi wowote wa ujenzi, kuchagua daraja sahihi la saruji ni muhimu kwa kuhakikisha uadilifu wa muundo, uimara, na ufanisi wa gharama. Saruji ya Nyati, inayotengenezwa na Lake Cement Ltd., inatoa daraja nyingi za saruji zilizoundwa kwa matumizi maalum. Mwongozo huu utakusaidia kuelewa daraja za saruji na kuchagua bidhaa sahihi ya Nyati kwa mahitaji yako ya ujenzi.
           </p>
-
-          <div className="my-8 rounded-sm overflow-hidden relative aspect-w-16 aspect-h-9 bg-gray-100">
-            <div className="absolute inset-0 flex items-center justify-center bg-nyati-orange/10">
-              <span className="text-nyati-orange font-bold">[Picha ya Sifa: Daraja mbalimbali za saruji zikitumika katika ujenzi]</span>
-            </div>
-          </div>
 
           <h2 className="text-2xl font-bold text-nyati-navy mt-8 mb-4">Namba za Daraja la Saruji Zina Maana Gani?</h2>
           <p>
-            Namba katika daraja za saruji (kama vile 32.5N au 42.5R) zinaonyesha nguvu ya juu ya kushindilia katika megapascals (MPa) ambayo saruji itafikia baada ya siku 28 za kutiwa dawa. Herufi inaonyesha kiwango cha maendeleo ya nguvu:
+            Namba katika daraja za saruji (kama vile 32.5N au 42.5R) zinaonyesha nguvu ya chini ya kubana katika megapascals (MPa) ambayo saruji itafikia baada ya siku 28 za utunzaji (kumwagilia) wa zege. Herufi inaonyesha kiwango cha maendeleo ya nguvu:
           </p>
           <ul className="list-disc pl-6 mt-3 mb-6">
             <li><strong>N</strong> (Kawaida): Maendeleo ya kawaida ya nguvu za mapema</li>
@@ -334,7 +322,7 @@ const blogPostsData = {
             <div className="mr-4">
               <Link 
                 href="/blog" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -345,7 +333,7 @@ const blogPostsData = {
             <div className="ml-auto">
               <Link 
                 href="/contact" 
-                className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+                className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
               >
                 Una maswali?
                 <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -384,7 +372,7 @@ const blogPostsData = {
       ]
     },
     sw: {
-      title: "Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege",
+      title: "Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege",
       date: "Machi 26, 2025",
       category: "Ujuzi wa Kiufundi",
       readTime: "6 dakika za kusoma",
@@ -399,7 +387,7 @@ const blogPostsData = {
         },
         {
           title: 'Kuelewa Kutibu Zege: Mbinu Bora kwa Nguvu ya Juu',
-          excerpt: 'Jifunze mbinu sahihi za kutibu zege ili kuongeza nguvu na udhabiti katika miradi yako ya ujenzi.',
+          excerpt: 'Jifunze mbinu sahihi za kutibu zege ili kuongeza nguvu na uimara katika miradi yako ya ujenzi.',
           category: 'Mbinu Bora za Ujenzi',
           date: 'Aprili 15, 2025',
           readTime: '6 dakika za kusoma',
@@ -424,7 +412,7 @@ const blogPostsData = {
           slug: '/blog/water-cement-ratio'
         },
         {
-          title: 'Monsoon Construction Guide: Building with Cement During Rainy Seasons',
+          title: 'Rainy Season Construction Guide: Building with Cement in Wet Conditions',
           excerpt: 'Essential tips for ensuring quality construction during Tanzania\'s rainy seasons.',
           category: 'Construction Best Practices',
           date: 'April 25, 2025',
@@ -479,7 +467,7 @@ const blogPostsData = {
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
             <p className="font-bold text-nyati-navy mb-2">Pro Tip:</p>
-            <p>For Nyati Cement 42.5N and 42.5R products, water curing for a minimum of 7 days produces optimal results, especially in hot climates.</p>
+            <p>For Nyati Super 42 and Nyati Duramax 42, water curing for a minimum of 7 days produces optimal results, especially in hot climates.</p>
           </div>
           
           <h3>2. Membrane Curing</h3>
@@ -511,16 +499,16 @@ const blogPostsData = {
       readTime: "6 dakika za kusoma",
       relatedPosts: [
         {
-          title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, udhabiti, na utendaji wa jumla.',
+          title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+          excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu ya zege, uimara, na utendaji wa jumla.',
           category: 'Ujuzi wa Kiufundi',
           date: 'Machi 26, 2025',
           readTime: '6 dakika za kusoma',
           slug: '/blog/water-cement-ratio'
         },
         {
-          title: 'Mwongozo wa Ujenzi wa Masika: Kujenga kwa Saruji Wakati wa Msimu wa Mvua',
-          excerpt: 'Vidokezo muhimu kwa ujenzi bora wakati wa masika Tanzania.',
+          title: 'Mwongozo wa Ujenzi wa Msimu wa Mvua: Kujenga kwa Saruji Wakati wa Mvua',
+          excerpt: 'Vidokezo muhimu kwa ujenzi bora wakati wa msimu wa mvua Tanzania.',
           category: 'Mbinu Bora za Ujenzi',
           date: 'Aprili 25, 2025',
           readTime: '9 dakika za kusoma',
@@ -540,7 +528,7 @@ const blogPostsData = {
           </div>
           
           <p className="lead">
-            Kutibu zege ipasavyo ni moja ya vipengele muhimu zaidi lakini mara nyingi huachwa katika ujenzi. Mchakato wa kutibu unaathiri moja kwa moja nguvu ya mwisho, udhabiti, na utendaji wa jumla wa miundo ya zege. Mwongozo huu unachunguza mbinu bora za kutibu zege ukitumia bidhaa za Saruji ya Nyati ili kupata nguvu na maisha marefu.
+            Kutibu zege ipasavyo ni moja ya vipengele muhimu zaidi lakini mara nyingi huachwa katika ujenzi. Mchakato wa kutibu unaathiri moja kwa moja nguvu ya mwisho, uimara, na utendaji wa jumla wa miundo ya zege. Mwongozo huu unachunguza mbinu bora za kutibu zege ukitumia bidhaa za Saruji ya Nyati ili kupata nguvu na maisha marefu.
           </p>
           
           <h2>Kutibu Zege ni Nini?</h2>
@@ -553,11 +541,11 @@ const blogPostsData = {
             Wakati zege haitiliwi ipasavyo, matatizo kadhaa yanaweza kutokea:
           </p>
           <ul>
-            <li>Nguvu ya ushindiliaji iliyopunguzwa (hadi 40-60% upotezaji)</li>
+            <li>Nguvu ya kubana iliyopunguzwa (hadi 40-60% upotezaji)</li>
             <li>Upenya uliongezeka, unaoongoza kwa maji kupenya</li>
             <li>Upinzani duni wa kusugua</li>
             <li>Kupasuka kulikoongezeka kutokana na kujikunja kwa plastiki</li>
-            <li>Udhabiti uliopungua dhidi ya hali ya hewa na kemikali</li>
+            <li>Uimara uliopungua dhidi ya hali ya hewa na kemikali</li>
           </ul>
           
           <h2>Mbinu Bora za Kutibu kwa Bidhaa za Saruji ya Nyati</h2>
@@ -574,7 +562,7 @@ const blogPostsData = {
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
             <p className="font-bold text-nyati-navy mb-2">Dokezo la Mtaalamu:</p>
-            <p>Kwa bidhaa za Saruji ya Nyati 42.5N na 42.5R, kutibu kwa maji kwa angalau siku 7 hutoa matokeo bora, hasa katika hali ya hewa ya joto.</p>
+            <p>Kwa bidhaa za Nyati Super 42 na Nyati Duramax 42, kutibu kwa maji kwa angalau siku 7 hutoa matokeo bora, hasa katika hali ya hewa ya joto.</p>
           </div>
           
           <h3>2. Kutibu kwa Kiwambo</h3>
@@ -717,8 +705,8 @@ const blogPostsData = {
           slug: '/blog/understanding-cement-grades'
         },
         {
-          title: 'Athari ya Uwiano wa Maji na Saruji katika Udhabiti wa Zege',
-          excerpt: 'Jinsi kiasi cha maji kinavyoathiri nguvu na udhabiti wa zege.',
+          title: 'Athari ya Uwiano wa Maji na Saruji katika Uimara wa Zege',
+          excerpt: 'Jinsi kiasi cha maji kinavyoathiri nguvu na uimara wa zege.',
           category: 'Ujuzi wa Kiufundi',
           date: 'Machi 26, 2025',
           readTime: '6 dakika za kusoma',
@@ -730,7 +718,7 @@ const blogPostsData = {
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
               src="/images/blog/compression-test.jpg" 
-              alt="Vifaa vya kupima nguvu ya kushindilia" 
+              alt="Vifaa vya kupima nguvu ya kubana" 
               fill 
               className="object-cover"
               priority
@@ -738,24 +726,24 @@ const blogPostsData = {
           </div>
           
           <p className="lead">
-            Nguvu ya kushindilia ni sifa muhimu zaidi ya saruji na zege, ikiamuwa jinsi muundo unavyoweza kuhimili mizigo bila kushindwa. Katika Saruji ya Nyati, upimaji mkali unahakikisha bidhaa zetu zinatimiza au kuzidi viwango vya tasnia. Makala hii inaeleza kwa nini nguvu ya kushindilia ni muhimu na jinsi tunavyoipima.
+            Nguvu ya kubana ni sifa muhimu zaidi ya saruji na zege, ikiamuwa jinsi muundo unavyoweza kuhimili mizigo bila kushindwa. Katika Saruji ya Nyati, upimaji mkali unahakikisha bidhaa zetu zinatimiza au kuzidi viwango vya tasnia. Makala hii inaeleza kwa nini nguvu ya kubana ni muhimu na jinsi tunavyoipima.
           </p>
           
           <h2>Nguvu ya Kushindilia ni Nini?</h2>
           <p>
-            Nguvu ya kushindilia ni mzigo wa juu zaidi ambao nyenzo inaweza kubeba kabla ya kushindwa chini ya shinikizo. Kwa saruji na zege, kwa kawaida inapimwa katika Megapascals (MPa) au pauni kwa inchi ya mraba (psi) na kupimwa kwa vipindi maalum (kawaida siku 3, 7, na 28 baada ya kusubu).
+            Nguvu ya kubana ni mzigo wa juu zaidi ambao nyenzo inaweza kubeba kabla ya kushindwa chini ya shinikizo. Kwa saruji na zege, kwa kawaida inapimwa katika Megapascals (MPa) au pauni kwa inchi ya mraba (psi) na kupimwa kwa vipindi maalum (kawaida siku 3, 7, na 28 baada ya kusubu).
           </p>
           
           <h2>Kwa Nini Nguvu ya Kushindilia ni Muhimu</h2>
           
           <h3>1. Usalama wa Muundo</h3>
           <p>
-            Lengo kuu la kupima nguvu ya kushindilia ni kuhakikisha usalama wa muundo. Majengo, madaraja, na miundo mingine lazima ihimili mizigo iliyokusudiwa na kiwango cha usalama kinachofaa.
+            Lengo kuu la kupima nguvu ya kubana ni kuhakikisha usalama wa muundo. Majengo, madaraja, na miundo mingine lazima ihimili mizigo iliyokusudiwa na kiwango cha usalama kinachofaa.
           </p>
           
-          <h3>2. Kiashiria cha Udhabiti</h3>
+          <h3>2. Kiashiria cha Uimara</h3>
           <p>
-            Nguvu ya juu ya kushindilia kwa ujumla inahusiana na sifa zilizoimarishwa za udhabiti:
+            Nguvu ya juu ya kubana kwa ujumla inahusiana na sifa zilizoimarishwa za uimara:
           </p>
           <ul>
             <li>Upinzani bora kwa hali ya hewa</li>
@@ -793,7 +781,7 @@ const blogPostsData = {
           
           <h3>3. Utaratibu wa Upimaji</h3>
           <p>
-            Prism kwanza zinapimwa kwa nguvu ya kukunja, kisha nusu zinazotokana na hizo zinapimwa kwa nguvu ya kushindilia kwa kutumia mashine za kupima shinikizo zilizoratibiwa. Mzigo unatumika kwa kiwango kinachdhibitiwa hadi kushindwa kutokee.
+            Prism kwanza zinapimwa kwa nguvu ya kukunja, kisha nusu zinazotokana na hizo zinapimwa kwa nguvu ya kubana kwa kutumia mashine za kupima shinikizo zilizoratibiwa. Mzigo unatumika kwa kiwango kinachdhibitiwa hadi kushindwa kutokee.
           </p>
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
@@ -806,7 +794,7 @@ const blogPostsData = {
   },
   'monsoon-construction': {
     en: {
-      title: "Monsoon Construction Guide: Building with Cement During Rainy Seasons",
+      title: "Rainy Season Construction Guide: Building with Cement in Wet Conditions",
       date: "April 25, 2025",
       category: "Construction Best Practices",
       readTime: "9 min read",
@@ -841,7 +829,7 @@ const blogPostsData = {
           </div>
           
           <p className="lead">
-            Tanzania's rainy seasons present unique challenges for construction projects. Heavy rainfall, high humidity, and water saturation can significantly impact cement performance and overall build quality. This comprehensive guide provides essential strategies for successful construction with Nyati Cement during monsoon conditions.
+            Tanzania's rainy seasons present unique challenges for construction projects. Heavy rainfall, high humidity, and water saturation can significantly impact cement performance and overall build quality. This comprehensive guide provides essential strategies for successful construction with Nyati Cement during the rainy season.
           </p>
           
           <h2>Understanding the Challenges</h2>
@@ -875,14 +863,14 @@ const blogPostsData = {
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
             <p className="font-bold text-nyati-navy mb-2">Expert Tip:</p>
-            <p>For foundations, consider using Nyati Cement 42.5R, which offers faster setting time and higher early strength – ideal for making the most of dry intervals between rains.</p>
+            <p>For foundations, consider using Nyati Super 42, which offers faster setting time and higher early strength – ideal for making the most of dry intervals between rains.</p>
           </div>
           
           <h2>Material Storage and Handling</h2>
           
           <h3>Protecting Cement and Aggregates</h3>
           <p>
-            Proper storage is critical during monsoon construction:
+            Proper storage is critical during rainy season construction:
           </p>
           
           <ul>
@@ -901,14 +889,14 @@ const blogPostsData = {
       )
     },
     sw: {
-      title: "Mwongozo wa Ujenzi wa Masika: Kujenga kwa Saruji Wakati wa Msimu wa Mvua",
+      title: "Mwongozo wa Ujenzi wa Msimu wa Mvua: Kujenga kwa Saruji Wakati wa Mvua",
       date: "Aprili 25, 2025",
       category: "Mbinu Bora za Ujenzi",
       readTime: "9 dakika za kusoma",
       relatedPosts: [
         {
           title: 'Kuelewa Kutibu Zege: Mbinu Bora kwa Nguvu ya Juu',
-          excerpt: 'Kuwa mtaalamu wa mbinu sahihi za kutibu zege ili kupata nguvu na udhabiti bora katika miradi yako ya ujenzi.',
+          excerpt: 'Kuwa mtaalamu wa mbinu sahihi za kutibu zege ili kupata nguvu na uimara bora katika miradi yako ya ujenzi.',
           category: 'Mbinu Bora za Ujenzi',
           date: 'Aprili 15, 2025',
           readTime: '6 dakika za kusoma',
@@ -936,7 +924,7 @@ const blogPostsData = {
           </div>
           
           <p className="lead">
-            Misimu ya mvua ya Tanzania inaleta changamoto za kipekee kwa miradi ya ujenzi. Mvua kubwa, unyevu wa juu, na usaturesheni wa maji inaweza kuathiri sana utendaji wa saruji na ubora wa jumla wa ujenzi. Mwongozo huu kamili unatoa mikakati muhimu kwa ujenzi wenye mafanikio na Saruji ya Nyati wakati wa hali ya masika.
+            Misimu ya mvua ya Tanzania inaleta changamoto za kipekee kwa miradi ya ujenzi. Mvua kubwa, unyevu wa juu, na usaturesheni wa maji inaweza kuathiri sana utendaji wa saruji na ubora wa jumla wa ujenzi. Mwongozo huu kamili unatoa mikakati muhimu kwa ujenzi wenye mafanikio na Saruji ya Nyati wakati wa msimu wa mvua.
           </p>
           
           <h2>Kuelewa Changamoto</h2>
@@ -970,14 +958,14 @@ const blogPostsData = {
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
             <p className="font-bold text-nyati-navy mb-2">Dokezo la Mtaalamu:</p>
-            <p>Kwa misingi, fikiria kutumia Saruji ya Nyati 42.5R, ambayo inatoa muda wa haraka wa kuweka na nguvu za awali za juu - nzuri kwa kufanya muda wa kavu kati ya mvua.</p>
+            <p>Kwa misingi, fikiria kutumia Saruji ya Nyati Super 42, ambayo inatoa muda wa haraka wa kuweka na nguvu za awali za juu - nzuri kwa kufanya muda wa kavu kati ya mvua.</p>
           </div>
           
           <h2>Uhifadhi na Utunzaji wa Vifaa</h2>
           
           <h3>Kulinda Saruji na Mabomba</h3>
           <p>
-            Uhifadhi sahihi ni muhimu wakati wa ujenzi wa masika:
+            Uhifadhi sahihi ni muhimu wakati wa ujenzi wa msimu wa mvua:
           </p>
           
           <ul>
@@ -1061,15 +1049,15 @@ const blogPostsData = {
           </p>
           
           <ul>
-            <li><strong>Daraja za nguvu za juu:</strong> Miradi mingi ya kitaifa inataja mahitaji ya chini ya nguvu ya ushindiliaji ya MPa 42.5 au zaidi</li>
-            <li><strong>Udhabiti katika mazingira mbalimbali:</strong> Kutoka unyevu wa pwani hadi mabadiliko ya joto ya bara</li>
+            <li><strong>Daraja za nguvu za juu:</strong> Miradi mingi ya kitaifa inataja mahitaji ya chini ya nguvu ya kubana ya MPa 42.5 au zaidi</li>
+            <li><strong>Uimara katika mazingira mbalimbali:</strong> Kutoka unyevu wa pwani hadi mabadiliko ya joto ya bara</li>
             <li><strong>Uthabiti katika wingi wa uzalishaji mkubwa:</strong> Udhibiti wa ubora kwa kiwango ni muhimu</li>
             <li><strong>Aina maalum za saruji:</strong> Ikijumuisha saruji inayostahimili sulfate kwa miradi ya miundombinu ya maji</li>
           </ul>
           
           <div className="bg-gray-100 p-4 rounded-sm my-6">
             <p className="font-bold text-nyati-navy mb-2">Mfano wa Utafiti:</p>
-            <p>Mradi wa Umeme wa Maji wa Julius Nyerere unatumia zaidi ya tani 600,000 za saruji, pamoja na mahitaji makali ya usugu wa maji, udhibiti wa mali za joto, na udhabiti chini ya kujiloweka kwa maji mfululizo. Bidhaa za Nyati za Lake Cement zimechaguliwa kwa sehemu za mradi huu kutokana na ubora wao endelevu na kufuata kwa makini maelezo.</p>
+            <p>Mradi wa Umeme wa Maji wa Julius Nyerere unatumia zaidi ya tani 600,000 za saruji, pamoja na mahitaji makali ya usugu wa maji, udhibiti wa mali za joto, na uimara chini ya kujiloweka kwa maji mfululizo. Bidhaa za Nyati za Lake Cement zimechaguliwa kwa sehemu za mradi huu kutokana na ubora wao endelevu na kufuata kwa makini maelezo.</p>
           </div>
           
           <h2>Uzalishaji wa Ndani: Kukabiliana na Changamoto</h2>

@@ -18,7 +18,7 @@
           "label": "Wetu"
         },
         {
-          "value": "Klinker",
+          "value": "Klinka",
           "label": "Yetu"
         },
         {
@@ -27,7 +27,7 @@
         },
         {
           "value": "Uendelevu",
-          "label": "Uliboreshwa"
+          "label": "Ulioboreshwa"
         },
         {
           "value": "ISO",
@@ -35,12 +35,12 @@
         }
       ]
     },
-    "introduction": "Kitengo chetu cha uzalishaji wa sarumbali wa kilomita 45 tu kutoka katikati ya biashara ya jiji la biashara la Dar es Salaam.uji kina eneo la zaidi ya hekta 100, ni kiwanda cha kisasa zaidi, chenye mifumo ya kiotomatiki na kinachotumia nishati kwa ufanisi zaidi Afrika Mashariki. Kiwanda, chenye uwezo wa kuzalisha tani 1,000,000 kwa mwaka, kipo katika kijiji cha Kimbiji katika Wilaya ya Kigamboni; ",
+    "introduction": "Kiwanda chetu jumuishi cha saruji, kilichoenea katika eneo la zaidi ya hekta 100, ni kiwanda cha kisasa zaidi, chenye mifumo ya kiotomatiki na kinachotumia nishati kwa ufanisi Afrika Mashariki. Kiwanda hiki, chenye uwezo wa kuzalisha tani 1,000,000 kwa mwaka, kipo katika kijiji cha Kimbiji, Wilaya ya Kigamboni, umbali wa kilomita 45 tu kusini mwa katikati ya jiji la Dar es Salaam.",
     "features": [
       {
         "image": "/images/aboutus/the_plant-1.png",
         "title": "Mtambo wa Umeme wa 10 MW",
-        "description": "Kiwanda cha kwanza cha saruji Tanzania kuwa na mtambo wake wa umeme, kuhakikisha uzalishaji usiokatizwa na ubora thabiti na ufanisi wa vifaa uliboreshwa."
+        "description": "Kiwanda cha kwanza cha saruji Tanzania kuwa na mtambo wake wa umeme, kuhakikisha uzalishaji usiokatizwa na ubora thabiti na ufanisi wa vifaa ulioboreshwa."
       },
       {
         "image": "/images/aboutus/the_plant-2.png",
@@ -59,8 +59,8 @@
       },
       {
         "image": "/images/aboutus/the_plant-5.png",
-        "title": "Hifadhi ya Klinker",
-        "description": "Eneo la kuhifadhi klinker lililofungwa kwa ajili ya kuhifadhi tani 30,000 za klinker."
+        "title": "Hifadhi ya Klinka",
+        "description": "Eneo la kuhifadhi klinka lililofungwa kwa ajili ya kuhifadhi tani 30,000 za klinka."
       },
       {
         "image": "/images/aboutus/the_plant-6.png",

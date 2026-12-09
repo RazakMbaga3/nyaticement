@@ -2,7 +2,7 @@ import { buildMetadata } from '@/app/lib/seo';
 
 export const metadata = buildMetadata({
   path: '/blog/building-your-dream-home',
-  title: "Building Your Dream Home with Nyati Cement",
-  description: "Learn the step-by-step process of building a durable home using Nyati Cement products, from foundation to finishing work.",
+  title: "Building Your Dream Home: Step-by-Step Guide",
+  description: "A step-by-step guide to building a durable home in Tanzania with Nyati Cement, from foundations and columns to plastering, flooring and finishing work.",
   type: 'article',
 });

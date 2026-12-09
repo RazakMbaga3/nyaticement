@@ -11,37 +11,33 @@ const PAGES = {
   '/': {
     title: 'Nyati Cement | Strong, Durable Cement Made in Tanzania',
     description:
-      'Nyati Cement by Lake Cement Ltd: TBS-certified Super 42.5R, Duramax 42.5N, Premium OPC and Max 32.5N cement, made at our integrated plant in Kimbiji, Dar es Salaam.',
+      'Nyati Cement by Lake Cement Ltd: TBS-certified Super 42, Duramax 42, Premium OPC and Max 32 cement, made at our integrated plant in Kimbiji, Dar es Salaam.',
   },
   '/products': {
-    title: 'Cement Products: Super 42.5R, Duramax 42.5N, Premium OPC, Max 32.5N',
+    title: 'Super 42, Duramax 42, Max 32 & Premium OPC',
     description:
-      'Compare Nyati Cement grades and find the right one for precast, ready-mix, structural, masonry and general construction work. Specifications and TBS requirements for each grade.',
+      'Compare Nyati Super 42, Duramax 42, Premium OPC and Max 32 cement for precast, ready-mix, structural and masonry work in Tanzania, with grade specifications.',
   },
-  '/about': {
-    title: 'About Lake Cement',
-    description:
-      'Lake Cement Ltd manufactures Nyati Cement at a fully integrated plant in Kimbiji, Dar es Salaam, with its own limestone mines, clinker production and 10 MW captive power plant.',
-  },
+  // /about itself permanently redirects here (next.config.mjs), so it has no entry.
   '/about/about-us': {
-    title: 'About Us: Our Story, Mission and Values',
+    title: 'About Lake Cement Ltd: Story, Mission, Values',
     description:
       'The story, mission, vision and values of Lake Cement Ltd, maker of Nyati Cement, trusted by engineers, contractors and home builders across Tanzania.',
   },
   '/about/plant': {
-    title: 'Our Plant in Kimbiji, Dar es Salaam',
+    title: 'Our Cement Plant in Kimbiji, Dar es Salaam',
     description:
-      'Inside the Nyati Cement plant in Kigamboni: integrated mining, clinkerisation, vertical roller mill with five-stage preheater, 10 MW captive power and automated packing.',
+      'Inside the Nyati Cement plant in Kimbiji, Kigamboni: integrated clinker production, vertical roller mill, five-stage preheater and 10 MW captive power plant.',
   },
   '/about/certifications': {
-    title: 'Certifications, Test Certificates and Awards',
+    title: 'ISO, TBS and Cement Test Certificates',
     description:
       'Download Lake Cement ISO 9001, ISO 14001 and ISO 45001 certificates, the TBS licence, current cement test certificates, business licences and the MSDS.',
   },
   '/about/brochure': {
-    title: 'Company Brochure',
+    title: 'Company Brochure (Download)',
     description:
-      'Download the Nyati Cement brochure: our company, plant, product specifications, quality systems, distribution network and major projects.',
+      'Download the Nyati Cement brochure: the Lake Cement Ltd company profile, Kimbiji plant, cement grades and specifications, quality control and certifications.',
   },
   '/about/csr': {
     title: 'Corporate Social Responsibility',
@@ -49,52 +45,55 @@ const PAGES = {
       'How Lake Cement supports the communities around Kimbiji and Kigamboni through education, health, infrastructure and environmental projects.',
   },
   '/about/code-of-conduct': {
-    title: 'Code of Conduct',
+    title: 'Code of Conduct and Business Ethics',
     description:
-      'The standards of business conduct that guide Lake Cement Ltd employees, partners and suppliers, and how we ensure legal and ethical compliance.',
+      'The Lake Cement Ltd Code of Conduct for directors and senior management: conflicts of interest, confidentiality, legal compliance, workplace health and safety.',
   },
   '/quality-control': {
-    title: 'Quality Control',
+    title: 'Cement Quality Control and Testing',
     description:
       'How every bag of Nyati Cement is tested: XRF analysis, hourly sampling, automated process control and compliance with Tanzania Bureau of Standards requirements.',
   },
   '/distribution': {
-    title: 'Distribution and Becoming a Dealer',
+    title: 'Find a Dealer or Become a Distributor',
     description:
-      'Find Nyati Cement across Tanzania, order bulk cement by bulker for large projects, or apply to become an authorised Nyati Cement distributor.',
+      'Find Nyati Cement dealers across Tanzania, call our sales hotline, or apply to become an authorised Nyati Cement distributor in your region today.',
   },
   '/sustainability': {
-    title: 'Sustainability',
+    title: 'Sustainability and Environment',
     description:
-      'Lake Cement’s commitments to energy efficiency, emissions control, tree planting and responsible quarrying at the Nyati Cement plant.',
+      'How Lake Cement cuts energy use and emissions at the Nyati Cement plant: vertical roller mill, five-stage preheater, FBC boiler, bag filters and surface mining.',
   },
   '/careers': {
     title: 'Careers at Lake Cement',
-    description: 'Build your career with Lake Cement Ltd, maker of Nyati Cement. Explore our culture, benefits and current openings.',
+    description:
+      'Build your career with Lake Cement Ltd, maker of Nyati Cement, in Dar es Salaam. Learn about our culture and benefits, and send your CV to our recruitment team.',
   },
   '/contact': {
-    title: 'Contact Us',
+    title: 'Contact Lake Cement: Sales and Head Office',
     description:
       'Contact Lake Cement Ltd: head office in Dar es Salaam, the Kimbiji plant, and regional sales contacts for Nyati Cement across Tanzania.',
   },
   '/news': {
-    title: 'News and Updates',
+    title: 'Lake Cement News and Updates',
     description: 'The latest news from Lake Cement and Nyati Cement: company announcements, community projects, events and product updates.',
   },
   '/news/company': {
     title: 'Company News',
-    description: 'Company announcements and corporate updates from Lake Cement Ltd, maker of Nyati Cement.',
+    description:
+      'Company announcements, industry events and visits to our Kimbiji plant: the latest corporate news from Lake Cement Ltd, maker of Nyati Cement in Tanzania.',
   },
   '/news/csr': {
     title: 'Community and CSR News',
-    description: 'Stories from Lake Cement’s community and corporate social responsibility work in Kigamboni and across Tanzania.',
+    description:
+      'Stories from Lake Cement community work in Kigamboni and across Tanzania: blood donation drives, school support, tree planting and infrastructure projects.',
   },
   '/news/products': {
     title: 'Product News',
     description: 'Product launches, packaging updates and technical news about Nyati Cement.',
   },
   '/blog': {
-    title: 'Construction Knowledge Base',
+    title: 'Construction Guides and Cement Tips',
     description:
       'Practical guides from Nyati Cement on cement grades, concrete curing, water-cement ratio, rainy-season construction and building a durable home.',
   },
@@ -145,7 +144,7 @@ export const ORGANIZATION_JSON_LD = {
       logo: `${SITE_URL}/images/favicon/web-app-manifest-512x512.png`,
       email: 'info@lakecement.co.tz',
       telephone: '+255 22 2139610',
-      slogan: 'Hushika Haraka, Hudumu Zaidi',
+      slogan: 'HUSHIKA HARAKA HUDUMU ZAIDI',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'First Floor, ATC House, Plot 773/40, Ohio Street',

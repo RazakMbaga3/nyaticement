@@ -50,7 +50,7 @@ export default function Hero() {
     '/images/slideshow/3.jpeg',
     '/images/block1.jpg',
     '/images/slideshow/bulldozer.webp',
-    '/images/img/nyati92.jpg',
+    '/images/img/nyati92-opt.jpg',
     '/images/img/nyati113.jpg'
   ]
 
@@ -134,7 +134,7 @@ export default function Hero() {
             aria-hidden="true"
             fill
             priority
-            sizes="100vw"
+            sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
             className="object-cover"
           />
         </motion.div>
@@ -159,7 +159,7 @@ export default function Hero() {
               >
                 <span className="block w-7 h-0.5 bg-nyati-orange" />
                 <span className="text-nyati-orange text-xs font-bold tracking-[0.18em] uppercase">
-                  {t('hero.certifications')}
+                  {t('hero.eyebrow')}
                 </span>
               </motion.div>
 

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useRef } from 'react'
+import { use, useState, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion, useScroll, useTransform } from 'framer-motion'
@@ -93,7 +93,8 @@ export default function NewsArticlePage({ params }) {
   const y = useTransform(scrollYProgress, [0, 1], [0, -50])
   const opacity = useTransform(scrollYProgress, [0, 0.3, 1], [0.6, 1, 1])
   // Get article data
-  const articleId = parseInt(params.id)
+  const { id } = use(params)
+  const articleId = parseInt(id)
   const rawArticle = getNewsArticle(articleId)
   const article = getLocalizedArticleContent(rawArticle, language)
   const relatedArticles = article ? 
@@ -149,6 +150,7 @@ export default function NewsArticlePage({ params }) {
               alt={`${article.title} - ${pt('articlePage.heroImage.alt') || 'Hero image'}`}
               fill
               priority
+              sizes="(max-width: 767px) 200vw, (max-width: 1279px) 150vw, 100vw"
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-nyati-navy via-nyati-navy/85 to-nyati-navy/25 z-10"></div>

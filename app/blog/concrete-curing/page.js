@@ -28,7 +28,7 @@ const relatedPostsData = {
       readTime: '5 Minute Read'
     },
     {
-      title: 'Building During Monsoon Season: Tips and Best Practices',
+      title: 'Building During the Rainy Season: Tips and Best Practices',
       excerpt: 'Learn how to successfully manage construction projects during Tanzania\'s rainy season with these expert tips.',
       date: 'February 10, 2025',
       category: 'Construction Best Practices',
@@ -47,7 +47,7 @@ const relatedPostsData = {
     },
     {
       title: 'Uwiano wa Maji-Saruji: Ufunguo wa Zege Lenye Kudumu',
-      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu na udhabiti wa miundo ya zege yako.',
+      excerpt: 'Gundua jinsi uwiano wa maji-saruji unavyoathiri nguvu na uimara wa miundo ya zege yako.',
       date: 'Aprili 15, 2025',
       category: 'Ujuzi wa Kiufundi',
       slug: '/blog/water-cement-ratio',
@@ -84,7 +84,7 @@ export default function ConcreteCuringPage() {
         </p>
       ) : (
         <p className="lead text-xl mb-6">
-          Kuimarisha kwa usahihi ni kipengele muhimu zaidi lakini mara nyingi husahaulika katika ujenzi wa zege. Wakati umakini mwingi unatolewa kwa ubunifu wa mchanganyiko na uwekaji, ni mchakato wa kuimarisha ambao hatimaye huamua kama zege linafikia nguvu na udhabiti wake kamili. Mwongozo huu kamili unachunguza sayansi ya kuimarisha zege na kutoa mbinu za vitendo za kufikia matokeo bora katika hali mbalimbali za ujenzi.
+          Kuimarisha kwa usahihi ni kipengele muhimu zaidi lakini mara nyingi husahaulika katika ujenzi wa zege. Wakati umakini mwingi unatolewa kwa ubunifu wa mchanganyiko na uwekaji, ni mchakato wa kuimarisha ambao hatimaye huamua kama zege linafikia nguvu na uimara wake kamili. Mwongozo huu kamili unachunguza sayansi ya kuimarisha zege na kutoa mbinu za vitendo za kufikia matokeo bora katika hali mbalimbali za ujenzi.
         </p>
       )}
 
@@ -107,7 +107,7 @@ export default function ConcreteCuringPage() {
         </p>
       ) : (
         <p>
-          Kuimarisha zege ni mchakato wa kudumisha unyevu na hali ya joto inayofaa ili kuwezesha majimaji ya saruji baada ya kuweka zege. Tofauti na kukausha, ambako hudhofisha zege, kuimarisha kwa usahihi kunaruhusu mwelekeo wa kikemikali kati ya saruji na maji kuendelea, na kukuza nguvu na udhabiti.
+          Kuimarisha zege ni mchakato wa kudumisha unyevu na hali ya joto inayofaa ili kuwezesha majimaji ya saruji baada ya kuweka zege. Tofauti na kukausha, ambako hudhofisha zege, kuimarisha kwa usahihi kunaruhusu mwelekeo wa kikemikali kati ya saruji na maji kuendelea, na kukuza nguvu na uimara.
         </p>
       )}
       
@@ -137,7 +137,7 @@ export default function ConcreteCuringPage() {
               <strong>Ukuaji wa Nguvu:</strong> Zege lililoimarishwa ipasavyo linaweza kuwa imara zaidi kuliko zege lisilomarishwa vizuri lililofanywa kwa muundo sawa wa mchanganyiko. Wasiliana na mhandisi wa miundo kuamua mahitaji ya nguvu ya matumizi yako mahususi.
             </li>
             <li>
-              <strong>Kuimarisha Udhabiti:</strong> Kuimarisha kunaboresha kwa kiasi kikubwa ugumu wa uso, ukinzani dhidi ya msuguano, na kutoruhusu maji kupita.
+              <strong>Kuimarisha Uimara:</strong> Kuimarisha kunaboresha kwa kiasi kikubwa ugumu wa uso, ukinzani dhidi ya msuguano, na kutoruhusu maji kupita.
             </li>
             <li>
               <strong>Kuzuia Nyufa:</strong> Kuimarisha kwa kutosha hupunguza nyufa zinazotokana na upungufu wa haraka wa unyevu.
@@ -263,7 +263,7 @@ export default function ConcreteCuringPage() {
         <div className="flex flex-col md:flex-row gap-6">
           <div className="md:w-1/3 flex flex-col items-center justify-center">
             <div className="w-24 h-24 rounded-full bg-nyati-orange/20 flex items-center justify-center mb-3">
-              <span className="text-2xl font-bold text-nyati-orange">{language === 'en' ? 'Start' : 'Anza'}</span>
+              <span className="text-2xl font-bold text-nyati-orange-dark">{language === 'en' ? 'Start' : 'Anza'}</span>
             </div>
             <h4 className="font-bold text-nyati-navy mb-2 text-center">{language === 'en' ? 'As Early As Possible' : 'Mapema Iwezekanavyo'}</h4>
             <p className="text-sm text-nyati-dark-grey text-center">
@@ -275,7 +275,7 @@ export default function ConcreteCuringPage() {
           </div>
           <div className="md:w-1/3 flex flex-col items-center justify-center">
             <div className="w-24 h-24 rounded-full bg-nyati-orange/20 flex items-center justify-center mb-3">
-              <span className="text-2xl font-bold text-nyati-orange">{language === 'en' ? 'Critical' : 'Muhimu'}</span>
+              <span className="text-2xl font-bold text-nyati-orange-dark">{language === 'en' ? 'Critical' : 'Muhimu'}</span>
             </div>
             <h4 className="font-bold text-nyati-navy mb-2 text-center">{language === 'en' ? 'Early Period' : 'Kipindi cha Mwanzo'}</h4>
             <p className="text-sm text-nyati-dark-grey text-center">
@@ -287,7 +287,7 @@ export default function ConcreteCuringPage() {
           </div>
           <div className="md:w-1/3 flex flex-col items-center justify-center">
             <div className="w-24 h-24 rounded-full bg-nyati-orange/20 flex items-center justify-center mb-3">
-              <span className="text-2xl font-bold text-nyati-orange">{language === 'en' ? 'Full' : 'Kamili'}</span>
+              <span className="text-2xl font-bold text-nyati-orange-dark">{language === 'en' ? 'Full' : 'Kamili'}</span>
             </div>
             <h4 className="font-bold text-nyati-navy mb-2 text-center">{language === 'en' ? 'Project-Specific Duration' : 'Muda Maalum wa Mradi'}</h4>
             <p className="text-sm text-nyati-dark-grey text-center">
@@ -502,7 +502,7 @@ export default function ConcreteCuringPage() {
           </div>
         </div>
       </div>      <div className="bg-nyati-navy text-white p-6 rounded-sm my-8">
-        <h3 className="text-xl font-bold mb-3">
+        <h3 className="text-xl font-bold text-white mb-3">
           {language === 'en' ? 'Method Selection Guidance:' : 'Mwongozo wa Kuchagua Mbinu:'}
         </h3>
         <p>
@@ -524,7 +524,7 @@ export default function ConcreteCuringPage() {
             <>
               <li>Asili na eneo la kipengele cha zege</li>
               <li>Hali za joto na unyevu wa mazingira</li>
-              <li>Mahitaji ya nguvu na vipimo vya udhabiti</li>
+              <li>Mahitaji ya nguvu na vipimo vya uimara</li>
               <li>Rasilimali zilizopo na vikwazo vya eneo</li>
               <li>Kama matibabu ya uso yatatumika baadaye</li>
             </>
@@ -591,7 +591,7 @@ export default function ConcreteCuringPage() {
                 <li>Consult with an engineer to determine minimum concrete temperature requirements</li>
                 <li>Use insulating blankets or heated enclosures as recommended by professionals</li>
                 <li>Extend curing period based on engineering advice</li>
-                <li>Use Nyati CEM II A-L 42.5R for better cold weather performance</li>
+                <li>Use Nyati Super 42 (CEM II A-L 42.5R) for better cold weather performance</li>
                 <li>Protect from freezing as advised by your engineer</li>
                 <li>Remove forms only when concrete has sufficient strength as determined by qualified professionals</li>
               </>
@@ -600,7 +600,7 @@ export default function ConcreteCuringPage() {
                 <li>Wasiliana na mhandisi kuamua mahitaji ya kiwango cha chini cha joto la zege</li>
                 <li>Tumia blanketi za kujikinga au vyumba vilivyochomwa moto kama inavyopendekezwa na wataalamu</li>
                 <li>Ongeza kipindi cha kuimarisha kulingana na ushauri wa kihandisi</li>
-                <li>Tumia Nyati CEM II A-L 42.5R kwa utendaji bora zaidi katika hali ya baridi</li>
+                <li>Tumia Nyati Super 42 (CEM II A-L 42.5R) kwa utendaji bora zaidi katika hali ya baridi</li>
                 <li>Linda dhidi ya kuganda kama inavyoshauriwa na mhandisi wako</li>
                 <li>Ondoa fomu tu wakati zege lina nguvu ya kutosha kama inavyoamuliwa na wataalamu wenye sifa</li>
               </>
@@ -737,7 +737,7 @@ export default function ConcreteCuringPage() {
                 'Kuanza kuimarisha kwa kuchelewa sana huruhusu upotezaji muhimu wa unyevu katika kipindi cha awali cha majimaji. Mara zote anzisha kuimarisha haraka iwezekanavyo mara tu zege linapoweza kustahimili uharibifu wa uso.'
               }
             </p>
-            <p className="text-sm text-nyati-orange mt-3 italic font-medium">
+            <p className="text-sm text-nyati-orange-dark mt-3 italic font-medium">
               {language === 'en' ? 
                 'Correction: Plan curing methods before placement, and have all materials ready for immediate application after finishing.' : 
                 'Marekebisho: Panga mbinu za kuimarisha kabla ya uwekaji, na uwe na vifaa vyote tayari kwa matumizi ya haraka baada ya kumalizia.'
@@ -756,7 +756,7 @@ export default function ConcreteCuringPage() {
                 'Kuruhusu baadhi ya maeneo kukauka wakati mengine yanabaki na unyevu husababisha kunyauka kusiyo sawa na uwezekano wa kufa nyufa. Nyuso zote za zege lazima zimarishwe kwa usawa.'
               }
             </p>
-            <p className="text-sm text-nyati-orange mt-3 italic font-medium">
+            <p className="text-sm text-nyati-orange-dark mt-3 italic font-medium">
               {language === 'en' ? 
                 'Correction: Ensure complete coverage with adequate overlaps for curing blankets or plastic sheeting; apply curing compounds at the rate specified by your engineer.' : 
                 'Marekebisho: Hakikisha ufunikaji kamili na maeneo ya kutosha ya kuingiliana kwa blanketi za kuimarisha au karatasi za plastiki; tumia viungo vya kuimarisha kwa kiwango kilichobainishwa na mhandisi wako.'
@@ -773,10 +773,10 @@ export default function ConcreteCuringPage() {
             <p className="text-nyati-dark-grey">
               {language === 'en' ? 
                 'Ending curing too early stops the hydration process before concrete has developed adequate strength, resulting in reduced durability and performance.' : 
-                'Kumaliza kuimarisha mapema mno husimamisha mchakato wa majimaji kabla zege halijajenga nguvu ya kutosha, na husababisha kupungua kwa udhabiti na utendaji.'
+                'Kumaliza kuimarisha mapema mno husimamisha mchakato wa majimaji kabla zege halijajenga nguvu ya kutosha, na husababisha kupungua kwa uimara na utendaji.'
               }
             </p>
-            <p className="text-sm text-nyati-orange mt-3 italic font-medium">
+            <p className="text-sm text-nyati-orange-dark mt-3 italic font-medium">
               {language === 'en' ? 
                 'Correction: Follow recommended curing periods as determined by qualified professionals based on cement type, element type, and environmental conditions.' : 
                 'Marekebisho: Fuata vipindi vilivyopendekezwa vya kuimarisha kama vilivyoamuliwa na wataalamu wenye sifa kulingana na aina ya saruji, aina ya kipengele, na hali ya mazingira.'
@@ -796,7 +796,7 @@ export default function ConcreteCuringPage() {
                 'Kulenga tu uhifadhi wa unyevu huku ukipuuza udhibiti wa joto, hasa katika hali kali za hewa, kunaweza kusababisha majimaji yasiyo sahihi.'
               }
             </p>
-            <p className="text-sm text-nyati-orange mt-3 italic font-medium">
+            <p className="text-sm text-nyati-orange-dark mt-3 italic font-medium">
               {language === 'en' ? 
                 'Correction: Implement appropriate temperature control measures along with moisture retention, especially in hot or cold weather conditions, as advised by qualified professionals.' : 
                 'Marekebisho: Tekeleza hatua zinazofaa za kudhibiti joto pamoja na uhifadhi wa unyevu, hasa katika hali za hewa ya joto au baridi, kama inavyoshauriwa na wataalamu wenye sifa.'
@@ -829,7 +829,7 @@ export default function ConcreteCuringPage() {
                 Steam curing can significantly accelerate strength development compared to normal curing conditions, making it valuable for manufacturing efficiency. The process requires careful temperature control and gradual heating/cooling to prevent thermal stresses.
               </p>
               <p className="text-nyati-dark-grey mt-3">
-                This technique is particularly effective with Nyati CEM I OPC 42.5N cement, which responds well to elevated temperature curing. Consult with specialized precast engineering professionals for specific parameters.
+                This technique is particularly effective with Nyati Premium OPC (CEM I OPC 42.5N) cement, which responds well to elevated temperature curing. Consult with specialized precast engineering professionals for specific parameters.
               </p>
             </>
           ) : (
@@ -841,7 +841,7 @@ export default function ConcreteCuringPage() {
                 Kuimarisha kwa mvuke kunaweza kuharakisha kwa kiasi kikubwa ukuaji wa nguvu ikilinganishwa na hali za kawaida za kuimarisha, na kuifanya iwe ya thamani kwa ufanisi wa uzalishaji. Mchakato unahitaji udhibiti makini wa joto na upashaji joto/kupoza polepole kuzuia msongo wa joto.
               </p>
               <p className="text-nyati-dark-grey mt-3">
-                Mbinu hii ni yenye ufanisi hasa na saruji ya Nyati CEM I OPC 42.5N, ambayo inaitikia vizuri kuimarisha kwa joto la juu. Wasiliana na wataalamu wa uhandisi wa kutengeneza kabla kwa vigezo maalum.
+                Mbinu hii ni yenye ufanisi hasa na saruji ya Nyati Premium OPC (CEM I OPC 42.5N), ambayo inaitikia vizuri kuimarisha kwa joto la juu. Wasiliana na wataalamu wa uhandisi wa kutengeneza kabla kwa vigezo maalum.
               </p>
             </>
           )}
@@ -859,7 +859,7 @@ export default function ConcreteCuringPage() {
                 This approach is particularly valuable for high-performance concrete with low water-cement ratios, where traditional external curing may not provide adequate moisture to interior portions. The internally stored water releases gradually as hydration progresses.
               </p>
               <p className="text-nyati-dark-grey mt-3">
-                When used with Nyati CEM II A-L 42.5R, internal curing can significantly enhance strength development and reduce autogenous shrinkage. Consult with concrete mix design professionals for appropriate internal curing agent dosages for your specific application.
+                When used with Nyati Super 42 (CEM II A-L 42.5R), internal curing can significantly enhance strength development and reduce autogenous shrinkage. Consult with concrete mix design professionals for appropriate internal curing agent dosages for your specific application.
               </p>
             </>
           ) : (
@@ -871,7 +871,7 @@ export default function ConcreteCuringPage() {
                 Mbinu hii ni yenye thamani hasa kwa zege la hali ya juu lenye uwiano mdogo wa maji-saruji, ambapo kuimarisha kwa nje kwa njia ya jadi kunaweza kusitoa unyevu wa kutosha kwa sehemu za ndani. Maji yaliyohifadhiwa ndani huachiliwa polepole kadiri majimaji yanavyoendelea.
               </p>
               <p className="text-nyati-dark-grey mt-3">
-                Inapotumika na Nyati CEM II A-L 42.5R, kuimarisha kwa ndani kunaweza kuboresha kwa kiasi kikubwa ukuaji wa nguvu na kupunguza kunyauka kwa kujiendeleza. Wasiliana na wataalamu wa kubuni mchanganyiko wa zege kwa viwango sahihi vya wakala wa kuimarisha kwa ndani kwa matumizi yako maalum.
+                Inapotumika na Nyati Super 42 (CEM II A-L 42.5R), kuimarisha kwa ndani kunaweza kuboresha kwa kiasi kikubwa ukuaji wa nguvu na kupunguza kunyauka kwa kujiendeleza. Wasiliana na wataalamu wa kubuni mchanganyiko wa zege kwa viwango sahihi vya wakala wa kuimarisha kwa ndani kwa matumizi yako maalum.
               </p>
             </>
           )}
@@ -886,20 +886,21 @@ export default function ConcreteCuringPage() {
           <table className="min-w-full border-collapse bg-white shadow-sm rounded-sm overflow-hidden">
             <thead>
               <tr className="bg-nyati-navy text-white">
-                <th className="border border-gray-300 px-4 py-2 text-left">
+                <th className="border border-gray-300 px-4 py-2 text-left text-white">
                   {language === 'en' ? 'Method' : 'Mbinu'}
                 </th>
-                <th className="border border-gray-300 px-4 py-2 text-left">
+                <th className="border border-gray-300 px-4 py-2 text-left text-white">
                   {language === 'en' ? 'Application' : 'Matumizi'}
                 </th>
-                <th className="border border-gray-300 px-4 py-2 text-left">
+                <th className="border border-gray-300 px-4 py-2 text-left text-white">
                   {language === 'en' ? 'Benefits' : 'Manufaa'}
                 </th>
-                <th className="border border-gray-300 px-4 py-2 text-left">
+                <th className="border border-gray-300 px-4 py-2 text-left text-white">
                   {language === 'en' ? 'Considerations' : 'Mazingatio'}
                 </th>
               </tr>
-            </thead>            <tbody>
+            </thead>
+            <tbody>
               <tr>
                 <td className="border border-gray-300 px-4 py-2 font-medium">
                   {language === 'en' ? 'Electrical Curing' : 'Kuimarisha kwa Umeme'}
@@ -971,7 +972,7 @@ export default function ConcreteCuringPage() {
           ) : (
             <>
               <p className="text-nyati-dark-grey">
-                Kipimo cha moja kwa moja zaidi cha ufanisi wa kuimarisha. Silinda zilizoimarishwa kwenye eneo au vitovu vilivyochukuliwa kutoka kwa muundo vinaweza kupimwa kwa nguvu ya kushindilia na kulinganishwa na sampuli zilizoimarishwa maabara.
+                Kipimo cha moja kwa moja zaidi cha ufanisi wa kuimarisha. Silinda zilizoimarishwa kwenye eneo au vitovu vilivyochukuliwa kutoka kwa muundo vinaweza kupimwa kwa nguvu ya kubana na kulinganishwa na sampuli zilizoimarishwa maabara.
               </p>
               <p className="text-nyati-dark-grey mt-3">
                 Mhandisi aliyehitimu au maabara ya upimaji inapaswa kuweka vigezo vya nguvu lengwa kwa matumizi yako maalum na kuamua ikiwa zege lililoimarishwa limefikia viwango vya nguvu vinavyofaa.
@@ -1023,7 +1024,7 @@ export default function ConcreteCuringPage() {
                 Jaribio la upenya maji au upenya haraka wa kloridi hutathmini jinsi kuimarisha kulivyopunguza uwazi na uwezo wa zege kupenyeza.
               </p>
               <p className="text-nyati-dark-grey mt-3">
-                Vipimo hivi ni muhimu hasa kwa miundo iliyowekwa kwenye mazingira magumu au shinikizo la maji. Wasiliana na wataalamu wa udhabiti kuamua mbinu zinazofaa za upimaji na vigezo vya ukubalifu kwa matumizi yako maalum.
+                Vipimo hivi ni muhimu hasa kwa miundo iliyowekwa kwenye mazingira magumu au shinikizo la maji. Wasiliana na wataalamu wa uimara kuamua mbinu zinazofaa za upimaji na vigezo vya ukubalifu kwa matumizi yako maalum.
               </p>
             </>
           )}
@@ -1082,7 +1083,7 @@ export default function ConcreteCuringPage() {
         <div className="mr-4">
           <Link 
             href="/blog" 
-            className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+            className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
           >
             <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -1093,7 +1094,7 @@ export default function ConcreteCuringPage() {
         <div className="ml-auto">
           <Link 
             href="/products" 
-            className="flex items-center text-nyati-navy hover:text-nyati-orange transition-colors"
+            className="flex items-center text-nyati-navy hover:text-nyati-orange-dark transition-colors"
           >
             {language === 'en' ? 'Explore our cement products' : 'Chunguza bidhaa zetu za saruji'}
             <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
