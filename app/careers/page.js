@@ -80,7 +80,7 @@ export default function CareersPage() {
       alt: 'Careers at Lake Cement'
     },
     {
-      image: '/images/career2.jpg',
+      image: '/images/career6.jpg',
       title: 'Build Your Career',
       alt: 'Career Development'
     },

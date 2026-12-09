@@ -436,7 +436,7 @@ const blogPostsData = {
         <>
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
-              src="/images/blog/concrete-curing.webp" 
+              src="/images/blog/concrete-curing.jpg" 
               alt="Concrete curing process" 
               fill 
               className="object-cover"
@@ -531,7 +531,7 @@ const blogPostsData = {
         <>
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
-              src="/images/blog/concrete-curing.webp" 
+              src="/images/blog/concrete-curing.jpg" 
               alt="Mchakato wa kutibu zege" 
               fill 
               className="object-cover"
@@ -628,7 +628,7 @@ const blogPostsData = {
         <>
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
-              src="/images/blog/compressive-strength.webp" 
+              src="/images/blog/compression-test.jpg" 
               alt="Compressive strength testing equipment" 
               fill 
               className="object-cover"
@@ -729,7 +729,7 @@ const blogPostsData = {
         <>
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
-              src="/images/blog/compressive-strength.webp" 
+              src="/images/blog/compression-test.jpg" 
               alt="Vifaa vya kupima nguvu ya kushindilia" 
               fill 
               className="object-cover"
@@ -1022,7 +1022,7 @@ const blogPostsData = {
         <>
           <div className="relative h-96 w-full mb-8 rounded-sm overflow-hidden">
             <Image 
-              src="/images/blog/infrastructure.webp" 
+              src="/images/blog/nyereredam.webp" 
               alt="Mradi wa kisasa wa miundombinu Tanzania" 
               fill 
               className="object-cover"

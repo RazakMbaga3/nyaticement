@@ -219,7 +219,7 @@ const ApplicationCard = ({ application, index }) => {
           />
         ) : (
           <Image
-            src={application.fallbackImage || '/images/products/fallback.jpg'}
+            src={application.fallbackImage || '/images/products/construction.jpg'}
             alt={application.title}
             fill
             className="object-cover"
@@ -479,7 +479,7 @@ export default function ProductsPage() {
                     title: item.title,
                     description: item.description,
                     image: applications[index]?.image || '',
-                    fallbackImage: '/images/products/fallback.jpg'
+                    fallbackImage: '/images/products/construction.jpg'
                   }} 
                   index={index} 
                 />
