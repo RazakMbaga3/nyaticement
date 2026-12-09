@@ -23,7 +23,7 @@ export default function Footer() {
               />
             </Link>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2 text-xs">
+            <div className="flex flex-col gap-2 text-xs">
               <div className="flex items-center space-x-2 group">
                 <div className="w-8 h-8 bg-white/10 border border-white/10 flex items-center justify-center flex-shrink-0">
                   <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">

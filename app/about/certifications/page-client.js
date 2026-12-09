@@ -365,7 +365,7 @@ export default function CertificationsClient({ certifications }) {
         </div>
 
         <div className="container mx-auto px-4 h-full relative z-10">
-          <div className="flex flex-col justify-end h-full max-w-4xl pb-14">
+          <div className="flex flex-col justify-end h-full max-w-4xl pt-12 lg:pt-16 pb-14">
             <motion.h1
               className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4"
               initial={{ opacity: 0, y: 20 }}
