@@ -126,7 +126,7 @@ export const COLLECTIONS = {
       published,
       { name: 'summary', type: 'textarea', label: 'Short summary', sw: true, required: true, section: 'Description', help: 'One or two sentences shown in the list of openings.' },
       { name: 'body', type: 'markdown', label: 'Full description', sw: true, required: true, help: 'Responsibilities, qualifications, what we offer.' },
-      { name: 'applyEmail', type: 'email', label: 'Send applications to', default: 'career@lakecement.co.tz', section: 'How to apply' },
+      { name: 'applyEmail', type: 'email', label: 'Send applications to', help: 'Separate several addresses with commas.', default: 'career@lakecement.co.tz', section: 'How to apply' },
       { name: 'applyUrl', type: 'url', label: 'Or apply online at', help: 'Optional. A link to an application form.' },
       { name: 'howToApply', type: 'markdown', label: 'Application instructions', sw: true, help: 'Optional. What to include, reference number, etc.' },
       { name: 'attachment', type: 'file', label: 'Job advert (PDF)', help: 'Optional. The official advert to download.' },
@@ -290,7 +290,7 @@ export function validateItem(key, item) {
     if (!isEmpty(v)) {
       if (f.type === 'date' && !/^\d{4}-\d{2}-\d{2}$/.test(v)) errors.push(`${f.label} must be a date.`);
       if (f.type === 'url' && !/^https?:\/\//i.test(v)) errors.push(`${f.label} must start with http:// or https://.`);
-      if (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) errors.push(`${f.label} must be an email address.`);
+      if (f.type === 'email' && !String(v).split(',').every((e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e.trim()))) errors.push(`${f.label} must be an email address (separate several with commas).`);
       if ((f.type === 'image' || f.type === 'file') && !/^(\/|https?:\/\/)/.test(v)) errors.push(`${f.label} must be an uploaded file or a link.`);
       if (f.type === 'select' && !f.options.some((o) => o.value === v)) errors.push(`${f.label} has an unknown value.`);
     }

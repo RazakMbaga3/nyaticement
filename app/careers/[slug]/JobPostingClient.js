@@ -104,7 +104,7 @@ export default function JobPostingClient({ job }) {
                   <>
                     <p className="text-sm text-gray-700 mb-3">
                       {c.emailNote}{' '}
-                      <span className="font-semibold text-nyati-navy break-all">{job.applyEmail}</span>
+                      <span className="font-semibold text-nyati-navy break-all">{job.applyEmail.split(',').join(', ')}</span>
                     </p>
                     <a
                       href={`mailto:${job.applyEmail}?subject=${subject}`}
